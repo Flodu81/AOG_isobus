@@ -401,9 +401,13 @@ static void isoQueue(uint8_t slot, uint32_t id, bool extended,
 static void isoDispatch(uint32_t id, bool extended, const uint8_t *data, uint8_t dlc,
                         int8_t originSlot)
 {
- if (originSlot == ISO_FROM_WIRE) isoTractorOnFrame(id, extended, data, dlc);
+  if (originSlot == ISO_FROM_WIRE)
   {
-    if (isoCanWrite(id, extended, data, dlc)) isoCanTx++;
+    isoTractorOnFrame(id, extended, data, dlc);      // trame lue sur la CAN : on la decode
+  }
+  else
+  {
+    if (isoCanWrite(id, extended, data, dlc)) isoCanTx++;   // trame d'un client UDP : on l'emet
     else                                      isoCanTxDropped++;
   }
 

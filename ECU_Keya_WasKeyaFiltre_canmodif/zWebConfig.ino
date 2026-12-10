@@ -571,11 +571,9 @@ void webConfigLoop()
   bool     headersDone = false;
   String   line        = "";
 
-<<<<<<< Updated upstream
+
   while (client.connected() && (millis() - t < 200))
-=======
-   while (client.connected() && (millis() - t < 100))
->>>>>>> Stashed changes
+
   {
     if (!client.available()) continue;
     char ch = client.read();

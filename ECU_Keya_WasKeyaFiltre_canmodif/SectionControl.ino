@@ -332,8 +332,7 @@ void pollCANMessages()
 #if (SC_OUTPUT_MODE == SC_CAN)
     CAN_message_t rx;
     while (Sc_Bus.read(rx))
-    isoOnFrame(rx);
-    {
+        {
         if (rx.id == SC_CAN_ID_READ_INPUTS)
         {
             canInputStates  = rx.buf[0]; // IN1-IN8
@@ -341,6 +340,16 @@ void pollCANMessages()
         }
         // Les autres messages (ACK relais etc.) sont simplement ignorés
     }
+#endif
+}
+
+void scOnCanFrame(uint32_t id, bool ext, const uint8_t *d, uint8_t len)
+{
+#if (SC_OUTPUT_MODE == SC_CAN)
+  if (!ext && id == SC_CAN_ID_READ_INPUTS && len >= 2) {
+    canInputStates  = d[0];
+    canInputStates2 = d[1];
+  }
 #endif
 }
 

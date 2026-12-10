@@ -231,12 +231,9 @@ void setup()
   Serial.println("\r\nStarting Ethernet...");
   EthernetStart();
 
-<<<<<<< Updated upstream
-  isoSetup(); 
-=======
   isoSetup(); //Isobus udp
-  isoTractorSetup();
->>>>>>> Stashed changes
+  isoTractorSetup(); //Lecture TECU
+
 
   Serial.println("\r\nStarting IMU...");
   //test if CMPS working
