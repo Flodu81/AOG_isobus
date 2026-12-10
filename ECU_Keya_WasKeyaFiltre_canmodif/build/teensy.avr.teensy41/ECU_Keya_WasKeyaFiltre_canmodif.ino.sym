@@ -1,0 +1,2922 @@
+
+C:\Users\ftiss\AppData\Local\arduino\sketches\03CEE3EF8914683E98FFC25EBF36547D/ECU_Keya_WasKeyaFiltre_canmodif.ino.elf:     file format elf32-littlearm
+
+SYMBOL TABLE:
+60000000 l    d  .text.headers	00000000 .text.headers
+60001400 l    d  .text.code	00000000 .text.code
+60023978 l    d  .text.progmem	00000000 .text.progmem
+00000000 l    d  .text.itcm	00000000 .text.itcm
+0002bee0 l    d  .fini	00000000 .fini
+0002bee4 l    d  .ARM.exidx	00000000 .ARM.exidx
+20000000 l    d  .data	00000000 .data
+2000c6c0 l    d  NonCacheable	00000000 NonCacheable
+2000ecdc l    d  .bss	00000000 .bss
+20200000 l    d  .bss.dma	00000000 .bss.dma
+70000000 l    d  .bss.extram	00000000 .bss.extram
+6006b13c l    d  .text.csf	00000000 .text.csf
+00000000 l    d  .ARM.attributes	00000000 .ARM.attributes
+00000000 l    d  .comment	00000000 .comment
+00000000 l    d  .debug_info	00000000 .debug_info
+00000000 l    d  .debug_abbrev	00000000 .debug_abbrev
+00000000 l    d  .debug_line	00000000 .debug_line
+00000000 l    d  .debug_frame	00000000 .debug_frame
+00000000 l    d  .debug_str	00000000 .debug_str
+00000000 l    d  .debug_loc	00000000 .debug_loc
+00000000 l    d  .debug_aranges	00000000 .debug_aranges
+00000000 l    d  .debug_ranges	00000000 .debug_ranges
+00000000 l    df *ABS*	00000000 bootdata.c
+00000000 l    df *ABS*	00000000 startup.c
+60001400 l     F .text.code	00000016 memory_copy
+60001418 l     F .text.code	00000010 memory_clear
+00000000 l    df *ABS*	00000000 aes.c
+60023978 l     O .text.progmem	00000028 RCON
+600239a0 l     O .text.progmem	00000100 FSb
+60023aa0 l     O .text.progmem	00000400 RT0
+60023ea0 l     O .text.progmem	00000400 RT3
+600242a0 l     O .text.progmem	00000400 RT1
+600246a0 l     O .text.progmem	00000400 RT2
+60024aa0 l     O .text.progmem	00000400 FT0
+60024ea0 l     O .text.progmem	00000400 FT3
+600252a0 l     O .text.progmem	00000400 FT1
+600256a0 l     O .text.progmem	00000400 FT2
+60025aa0 l     O .text.progmem	00000100 RSb
+60025ba0 l     O .text.progmem	00000040 aes_test_cfb128_pt
+60025be0 l     O .text.progmem	00000030 aes_test_ecb_dec
+60025c10 l     O .text.progmem	00000030 aes_test_ecb_enc
+60025c40 l     O .text.progmem	00000030 aes_test_cbc_dec
+60025c70 l     O .text.progmem	00000030 aes_test_cbc_enc
+60025ca0 l     O .text.progmem	00000010 aes_test_cfb128_iv
+60025cb0 l     O .text.progmem	00000060 aes_test_cfb128_key
+60025d10 l     O .text.progmem	000000c0 aes_test_cfb128_ct
+60025dd0 l     O .text.progmem	00000030 aes_test_ctr_nonce_counter
+60025e00 l     O .text.progmem	00000030 aes_test_ctr_key
+60025e30 l     O .text.progmem	0000000c aes_test_ctr_len
+60025e3c l     O .text.progmem	00000090 aes_test_ctr_ct
+60025ecc l     O .text.progmem	00000090 aes_test_ctr_pt
+00000000 l    df *ABS*	00000000 asn1parse.c
+00000000 l    df *ABS*	00000000 asn1write.c
+00000000 l    df *ABS*	00000000 base64.c
+60003480 l     F .text.code	00000144 mbedtls_base64_encode.part.0
+60025f5c l     O .text.progmem	00000040 base64_enc_map
+60025f9c l     O .text.progmem	00000080 base64_dec_map
+6002601c l     O .text.progmem	00000040 base64_test_dec
+6002605c l     O .text.progmem	00000059 base64_test_enc
+00000000 l    df *ABS*	00000000 bignum.c
+60003820 l     F .text.code	0000005a mpi_sub_hlp
+6000387c l     F .text.code	000002e0 mpi_mul_hlp
+60003b5c l     F .text.code	00000052 mbedtls_mpi_mod_int.part.3
+60004264 l     F .text.code	000000fc mpi_montmul.isra.2
+60004ef8 l     F .text.code	00000096 mpi_write_hlp
+600050b8 l     F .text.code	00000068 mpi_check_small_factors
+60005500 l     F .text.code	000002d6 mpi_miller_rabin
+600260b8 l     O .text.progmem	000002a0 small_prime
+60026358 l     O .text.progmem	00000024 gcd_pairs
+00000000 l    df *ABS*	00000000 camellia.c
+6000637c l     F .text.code	00000098 camellia_feistel
+6002637c l     O .text.progmem	00000100 FSb3
+6002647c l     O .text.progmem	00000100 FSb
+6002657c l     O .text.progmem	00000100 FSb4
+6002667c l     O .text.progmem	00000100 FSb2
+6002677c l     O .text.progmem	00000030 SIGMA_CHARS
+600267ac l     O .text.progmem	00000020 shifts
+600267cc l     O .text.progmem	000000a0 indexes
+6002686c l     O .text.progmem	00000028 transposes
+60026894 l     O .text.progmem	000000c0 camellia_test_ecb_key
+60026954 l     O .text.progmem	00000060 camellia_test_ecb_cipher
+600269b4 l     O .text.progmem	00000020 camellia_test_ecb_plain
+600269d4 l     O .text.progmem	00000010 camellia_test_cbc_iv
+600269e4 l     O .text.progmem	00000060 camellia_test_cbc_key
+60026a44 l     O .text.progmem	00000090 camellia_test_cbc_cipher
+60026ad4 l     O .text.progmem	00000030 camellia_test_cbc_plain
+60026b04 l     O .text.progmem	00000030 camellia_test_ctr_nonce_counter
+60026b34 l     O .text.progmem	00000030 camellia_test_ctr_key
+60026b64 l     O .text.progmem	00000090 camellia_test_ctr_ct
+60026bf4 l     O .text.progmem	00000090 camellia_test_ctr_pt
+60026c84 l     O .text.progmem	0000000c camellia_test_ctr_len
+00000000 l    df *ABS*	00000000 ccm.c
+600070a8 l     F .text.code	00000354 ccm_auth_crypt
+60026c90 l     O .text.progmem	00000010 key
+60026ca0 l     O .text.progmem	0000000c iv_len
+60026cac l     O .text.progmem	0000000c add_len
+60026cb8 l     O .text.progmem	0000000c msg_len
+60026cc4 l     O .text.progmem	0000000c tag_len
+60026cd0 l     O .text.progmem	00000060 res
+60026d30 l     O .text.progmem	0000000c iv
+60026d3c l     O .text.progmem	00000018 msg
+60026d54 l     O .text.progmem	00000014 ad
+00000000 l    df *ABS*	00000000 cipher.c
+600076d8 l     F .text.code	0000001e add_pkcs_padding
+600076f8 l     F .text.code	00000068 get_pkcs_padding
+60007760 l     F .text.code	00000024 add_one_and_zeros_padding
+60007784 l     F .text.code	00000028 add_zeros_and_len_padding
+600077ac l     F .text.code	00000064 get_zeros_and_len_padding
+60007810 l     F .text.code	00000014 add_zeros_padding
+60007824 l     F .text.code	00000018 get_no_padding
+6000783c l     F .text.code	0000005c get_one_and_zeros_padding
+60007898 l     F .text.code	00000048 get_zeros_padding
+200200f0 l     O .bss	00000004 supported_init
+00000000 l    df *ABS*	00000000 cipher_wrap.c
+6000806c l     F .text.code	00000004 aes_crypt_ecb_wrap
+60008070 l     F .text.code	0000000a aes_crypt_cbc_wrap
+6000807c l     F .text.code	00000008 aes_crypt_cfb128_wrap
+60008084 l     F .text.code	00000008 aes_crypt_ctr_wrap
+6000808c l     F .text.code	00000004 aes_setkey_dec_wrap
+60008090 l     F .text.code	00000004 aes_setkey_enc_wrap
+60008094 l     F .text.code	0000000a gcm_aes_setkey_wrap
+600080a0 l     F .text.code	0000000a ccm_aes_setkey_wrap
+600080ac l     F .text.code	00000004 camellia_crypt_ecb_wrap
+600080b0 l     F .text.code	0000000a camellia_crypt_cbc_wrap
+600080bc l     F .text.code	00000008 camellia_crypt_cfb128_wrap
+600080c4 l     F .text.code	00000008 camellia_crypt_ctr_wrap
+600080cc l     F .text.code	00000004 camellia_setkey_dec_wrap
+600080d0 l     F .text.code	00000004 camellia_setkey_enc_wrap
+600080d4 l     F .text.code	0000000a gcm_camellia_setkey_wrap
+600080e0 l     F .text.code	0000000a ccm_camellia_setkey_wrap
+600080ec l     F .text.code	00000008 des_crypt_ecb_wrap
+600080f4 l     F .text.code	00000008 des3_crypt_ecb_wrap
+600080fc l     F .text.code	0000000a des_crypt_cbc_wrap
+60008108 l     F .text.code	0000000a des3_crypt_cbc_wrap
+60008114 l     F .text.code	00000004 des_setkey_dec_wrap
+60008118 l     F .text.code	00000004 des_setkey_enc_wrap
+6000811c l     F .text.code	00000004 des3_set2key_dec_wrap
+60008120 l     F .text.code	00000004 des3_set2key_enc_wrap
+60008124 l     F .text.code	00000004 des3_set3key_dec_wrap
+60008128 l     F .text.code	00000004 des3_set3key_enc_wrap
+6000812c l     F .text.code	00000012 des3_ctx_free
+60008140 l     F .text.code	00000012 des_ctx_free
+60008154 l     F .text.code	00000012 ccm_ctx_free
+60008168 l     F .text.code	00000012 gcm_ctx_free
+6000817c l     F .text.code	00000012 camellia_ctx_free
+60008190 l     F .text.code	00000012 aes_ctx_free
+600081a4 l     F .text.code	00000018 des3_ctx_alloc
+600081bc l     F .text.code	00000016 des_ctx_alloc
+600081d4 l     F .text.code	00000016 ccm_ctx_alloc
+600081ec l     F .text.code	00000018 gcm_ctx_alloc
+60008204 l     F .text.code	00000018 camellia_ctx_alloc
+6000821c l     F .text.code	00000018 aes_ctx_alloc
+6002bcf4 l     O .text.progmem	0000001c aes_128_ecb_info
+6002bcd8 l     O .text.progmem	0000001c aes_192_ecb_info
+6002bcbc l     O .text.progmem	0000001c aes_256_ecb_info
+6002bca0 l     O .text.progmem	0000001c aes_128_cbc_info
+6002bc84 l     O .text.progmem	0000001c aes_192_cbc_info
+6002bc68 l     O .text.progmem	0000001c aes_256_cbc_info
+6002bc4c l     O .text.progmem	0000001c aes_128_cfb128_info
+6002bc30 l     O .text.progmem	0000001c aes_192_cfb128_info
+6002bc14 l     O .text.progmem	0000001c aes_256_cfb128_info
+6002bbf8 l     O .text.progmem	0000001c aes_128_ctr_info
+6002bbdc l     O .text.progmem	0000001c aes_192_ctr_info
+6002bbc0 l     O .text.progmem	0000001c aes_256_ctr_info
+6002bb80 l     O .text.progmem	0000001c aes_128_gcm_info
+6002bb64 l     O .text.progmem	0000001c aes_192_gcm_info
+6002bb48 l     O .text.progmem	0000001c aes_256_gcm_info
+6002bb08 l     O .text.progmem	0000001c aes_128_ccm_info
+6002baec l     O .text.progmem	0000001c aes_192_ccm_info
+6002bad0 l     O .text.progmem	0000001c aes_256_ccm_info
+6002ba90 l     O .text.progmem	0000001c camellia_128_ecb_info
+6002ba74 l     O .text.progmem	0000001c camellia_192_ecb_info
+6002ba58 l     O .text.progmem	0000001c camellia_256_ecb_info
+6002ba3c l     O .text.progmem	0000001c camellia_128_cbc_info
+6002ba20 l     O .text.progmem	0000001c camellia_192_cbc_info
+6002ba04 l     O .text.progmem	0000001c camellia_256_cbc_info
+6002b9e8 l     O .text.progmem	0000001c camellia_128_cfb128_info
+6002b9cc l     O .text.progmem	0000001c camellia_192_cfb128_info
+6002b9b0 l     O .text.progmem	0000001c camellia_256_cfb128_info
+6002b994 l     O .text.progmem	0000001c camellia_128_ctr_info
+6002b978 l     O .text.progmem	0000001c camellia_192_ctr_info
+6002b95c l     O .text.progmem	0000001c camellia_256_ctr_info
+6002b91c l     O .text.progmem	0000001c camellia_128_gcm_info
+6002b900 l     O .text.progmem	0000001c camellia_192_gcm_info
+6002b8e4 l     O .text.progmem	0000001c camellia_256_gcm_info
+6002b8a4 l     O .text.progmem	0000001c camellia_128_ccm_info
+6002b888 l     O .text.progmem	0000001c camellia_192_ccm_info
+6002b86c l     O .text.progmem	0000001c camellia_256_ccm_info
+6002b82c l     O .text.progmem	0000001c des_ecb_info
+6002b7d0 l     O .text.progmem	0000001c des_ede_ecb_info
+6002b774 l     O .text.progmem	0000001c des_ede3_ecb_info
+6002b810 l     O .text.progmem	0000001c des_cbc_info
+6002b7b4 l     O .text.progmem	0000001c des_ede_cbc_info
+6002b758 l     O .text.progmem	0000001c des_ede3_cbc_info
+6002b790 l     O .text.progmem	00000024 des_ede3_info
+6002b7ec l     O .text.progmem	00000024 des_ede_info
+6002b848 l     O .text.progmem	00000024 des_info
+6002b8c0 l     O .text.progmem	00000024 ccm_camellia_info
+6002b938 l     O .text.progmem	00000024 gcm_camellia_info
+6002baac l     O .text.progmem	00000024 camellia_info
+6002bb24 l     O .text.progmem	00000024 ccm_aes_info
+6002bb9c l     O .text.progmem	00000024 gcm_aes_info
+6002bd10 l     O .text.progmem	00000024 aes_info
+00000000 l    df *ABS*	00000000 ctr_drbg.c
+60008234 l     F .text.code	000001b4 block_cipher_df
+600083e8 l     F .text.code	00000096 ctr_drbg_update_internal
+60008480 l     F .text.code	00000020 ctr_drbg_self_test_entropy
+6002bd34 l     O .text.progmem	00000010 nonce_pers_pr
+6002bd44 l     O .text.progmem	00000060 entropy_source_pr
+6002bda4 l     O .text.progmem	00000010 result_pr
+6002bdb4 l     O .text.progmem	00000010 nonce_pers_nopr
+6002bdc4 l     O .text.progmem	00000040 entropy_source_nopr
+6002be04 l     O .text.progmem	00000010 result_nopr
+20020100 l     O .bss	00000004 test_offset
+00000000 l    df *ABS*	00000000 des.c
+60009554 l     F .text.code	00000070 des3_set2key
+60009604 l     F .text.code	0000006a des3_set3key
+6002be14 l     O .text.progmem	00000080 odd_parity_table
+6002be94 l     O .text.progmem	00000080 weak_key_table
+6002bf14 l     O .text.progmem	00000100 SB8
+6002c014 l     O .text.progmem	00000100 SB7
+6002c114 l     O .text.progmem	00000100 SB6
+6002c214 l     O .text.progmem	00000100 SB4
+6002c314 l     O .text.progmem	00000100 SB2
+6002c414 l     O .text.progmem	00000100 SB5
+6002c514 l     O .text.progmem	00000100 SB3
+6002c614 l     O .text.progmem	00000100 SB1
+6002c714 l     O .text.progmem	00000040 LHs
+6002c754 l     O .text.progmem	00000040 RHs
+6002c794 l     O .text.progmem	00000008 des3_test_buf
+6002c79c l     O .text.progmem	00000018 des3_test_keys
+6002c7b4 l     O .text.progmem	00000018 des3_test_ecb_dec
+6002c7cc l     O .text.progmem	00000018 des3_test_ecb_enc
+6002c7e4 l     O .text.progmem	00000008 des3_test_iv
+6002c7ec l     O .text.progmem	00000018 des3_test_cbc_enc
+6002c804 l     O .text.progmem	00000018 des3_test_cbc_dec
+00000000 l    df *ABS*	00000000 dhm.c
+60009a2c l     F .text.code	00000040 dhm_read_bignum
+60009a6c l     F .text.code	00000064 dhm_check_range
+6002c81c l     O .text.progmem	000000fb mbedtls_test_dhm_params
+00000000 l    df *ABS*	00000000 ecdh.c
+00000000 l    df *ABS*	00000000 ecdsa.c
+6000a408 l     F .text.code	00000056 derive_mpi
+00000000 l    df *ABS*	00000000 ecp.c
+6000a9f4 l     F .text.code	00000084 ecp_modp
+6000aa78 l     F .text.code	00000104 ecp_normalize_jac
+6000ab7c l     F .text.code	00000048 ecp_safe_invert_jac
+6000abc4 l     F .text.code	00000538 ecp_double_jac
+6000b0fc l     F .text.code	0000024c ecp_normalize_jac_many
+6000b348 l     F .text.code	0000005e ecp_select_comb.constprop.11
+6000b5bc l     F .text.code	00000480 ecp_add_mixed
+6000be88 l     F .text.code	00000410 mbedtls_ecp_mul.part.6
+6000c320 l     F .text.code	0000007c mbedtls_ecp_mul_shortcuts
+6002c918 l     O .text.progmem	0000003c ecp_supported_curves
+2001b92c l     O .bss	00000004 init_done.8307
+2001b274 l     O .bss	00000004 dbl_count
+2001fbf0 l     O .bss	00000004 mul_count
+2001b4e8 l     O .bss	00000005 ecp_supported_grp_id
+2001b100 l     O .bss	00000004 add_count
+00000000 l    df *ABS*	00000000 ecp_curves.c
+6000c8ec l     F .text.code	000001a4 ecp_mod_p192
+6000ca90 l     F .text.code	00000586 ecp_mod_p384
+6000d018 l     F .text.code	00000240 ecp_mod_p224
+6000d258 l     F .text.code	0000040c ecp_mod_p256
+6002c954 l     O .text.progmem	00000018 secp192r1_p
+6002c96c l     O .text.progmem	00000018 secp192r1_b
+6002c984 l     O .text.progmem	00000018 secp192r1_n
+6002c99c l     O .text.progmem	00000018 secp192r1_gx
+6002c9b4 l     O .text.progmem	00000018 secp192r1_gy
+6002c9cc l     O .text.progmem	00000020 secp224r1_p
+6002c9ec l     O .text.progmem	0000001c secp224r1_b
+6002ca08 l     O .text.progmem	0000001c secp224r1_n
+6002ca24 l     O .text.progmem	0000001c secp224r1_gx
+6002ca40 l     O .text.progmem	0000001c secp224r1_gy
+6002ca5c l     O .text.progmem	00000020 secp256r1_p
+6002ca7c l     O .text.progmem	00000020 secp256r1_b
+6002ca9c l     O .text.progmem	00000020 secp256r1_n
+6002cabc l     O .text.progmem	00000020 secp256r1_gx
+6002cadc l     O .text.progmem	00000020 secp256r1_gy
+6002cafc l     O .text.progmem	00000030 secp384r1_p
+6002cb2c l     O .text.progmem	00000030 secp384r1_b
+6002cb5c l     O .text.progmem	00000030 secp384r1_n
+6002cb8c l     O .text.progmem	00000030 secp384r1_gx
+6002cbbc l     O .text.progmem	00000030 secp384r1_gy
+2000c244 l     O .data	00000004 one.7456
+00000000 l    df *ABS*	00000000 entropy.c
+6000d774 l     F .text.code	0000007c entropy_update
+6000d7f0 l     F .text.code	000000a4 entropy_gather_internal
+6000d894 l     F .text.code	00000014 entropy_dummy_source
+00000000 l    df *ABS*	00000000 gcm.c
+6000dbac l     F .text.code	00000184 gcm_mult
+6002d7c8 l     O .text.progmem	00000018 key_index
+6002d7c8 l     O .text.progmem	00000018 pt_index
+6002cbf0 l     O .text.progmem	00000080 last4
+6002cc70 l     O .text.progmem	00000120 tag
+6002cd90 l     O .text.progmem	00000480 ct
+6002d210 l     O .text.progmem	000000c0 key
+6002d2d0 l     O .text.progmem	00000018 pt_len
+6002d2e8 l     O .text.progmem	00000180 iv
+6002d468 l     O .text.progmem	00000018 iv_index
+6002d480 l     O .text.progmem	00000018 iv_len
+6002d498 l     O .text.progmem	00000180 additional
+6002d618 l     O .text.progmem	00000018 add_index
+6002d630 l     O .text.progmem	00000018 add_len
+6002d648 l     O .text.progmem	00000180 pt
+00000000 l    df *ABS*	00000000 hmac_drbg.c
+6000e7e8 l     F .text.code	00000020 hmac_drbg_self_test_entropy
+6002d7e0 l     O .text.progmem	00000038 entropy_pr
+6002d818 l     O .text.progmem	00000050 result_pr
+6002d868 l     O .text.progmem	00000028 entropy_nopr
+6002d890 l     O .text.progmem	00000050 result_nopr
+20020104 l     O .bss	00000004 test_offset
+00000000 l    df *ABS*	00000000 md.c
+6002d8e0 l     O .text.progmem	0000001c supported_digests
+20000638 l     O .data	00000018 CSWTCH.2
+00000000 l    df *ABS*	00000000 md5.c
+6000f918 l     F .text.code	0000007c mbedtls_md5_update_ret.part.0
+6002d8fc l     O .text.progmem	0000001c md5_test_buflen
+6002d918 l     O .text.progmem	00000070 md5_test_sum
+6002d988 l     O .text.progmem	00000237 md5_test_buf
+00000000 l    df *ABS*	00000000 md_wrap.c
+6000fbc4 l     F .text.code	00000004 md5_starts_wrap
+6000fbc8 l     F .text.code	00000004 md5_update_wrap
+6000fbcc l     F .text.code	00000004 md5_finish_wrap
+6000fbd0 l     F .text.code	00000004 md5_clone_wrap
+6000fbd4 l     F .text.code	00000004 md5_process_wrap
+6000fbd8 l     F .text.code	00000004 sha1_starts_wrap
+6000fbdc l     F .text.code	00000004 sha1_update_wrap
+6000fbe0 l     F .text.code	00000004 sha1_finish_wrap
+6000fbe4 l     F .text.code	00000004 sha1_clone_wrap
+6000fbe8 l     F .text.code	00000004 sha1_process_wrap
+6000fbec l     F .text.code	00000006 sha224_starts_wrap
+6000fbf4 l     F .text.code	00000004 sha224_update_wrap
+6000fbf8 l     F .text.code	00000004 sha224_finish_wrap
+6000fbfc l     F .text.code	00000006 sha224_wrap
+6000fc04 l     F .text.code	00000004 sha224_clone_wrap
+6000fc08 l     F .text.code	00000004 sha224_process_wrap
+6000fc0c l     F .text.code	00000006 sha256_starts_wrap
+6000fc14 l     F .text.code	00000006 sha256_wrap
+6000fc1c l     F .text.code	00000006 sha384_starts_wrap
+6000fc24 l     F .text.code	00000004 sha384_update_wrap
+6000fc28 l     F .text.code	00000004 sha384_finish_wrap
+6000fc2c l     F .text.code	00000006 sha384_wrap
+6000fc34 l     F .text.code	00000004 sha384_clone_wrap
+6000fc38 l     F .text.code	00000004 sha384_process_wrap
+6000fc3c l     F .text.code	00000006 sha512_starts_wrap
+6000fc44 l     F .text.code	00000006 sha512_wrap
+6000fc4c l     F .text.code	00000012 md5_ctx_free
+6000fc60 l     F .text.code	00000012 sha1_ctx_free
+6000fc74 l     F .text.code	00000012 sha224_ctx_free
+6000fc88 l     F .text.code	00000012 sha384_ctx_free
+6000fc9c l     F .text.code	00000016 md5_ctx_alloc
+6000fcb4 l     F .text.code	00000016 sha1_ctx_alloc
+6000fccc l     F .text.code	00000016 sha224_ctx_alloc
+6000fce4 l     F .text.code	00000016 sha384_ctx_alloc
+00000000 l    df *ABS*	00000000 oid.c
+6000fcfc l     F .text.code	00000034 oid_sig_alg_from_asn1
+6002dce0 l     O .text.progmem	00000118 oid_sig_alg
+6002ddf8 l     O .text.progmem	00000078 oid_x509_ext
+6002de70 l     O .text.progmem	00000190 oid_x520_attr_type
+6002e000 l     O .text.progmem	00000050 oid_pk_alg
+6002e050 l     O .text.progmem	00000064 oid_ecp_grp
+6002e0b4 l     O .text.progmem	0000008c oid_md_alg
+6002e140 l     O .text.progmem	00000078 oid_md_hmac
+6002e1b8 l     O .text.progmem	00000070 oid_ext_key_usage
+6002e228 l     O .text.progmem	0000003c oid_cipher_alg
+6002e264 l     O .text.progmem	0000003c oid_pkcs12_pbe_alg
+00000000 l    df *ABS*	00000000 pem.c
+600101a8 l     F .text.code	00000064 pem_get_iv
+6001020c l     F .text.code	000000e6 pem_pbkdf1
+600102f4 l     F .text.code	00000060 pem_des3_decrypt
+60010354 l     F .text.code	00000062 pem_aes_decrypt
+00000000 l    df *ABS*	00000000 pk.c
+20000660 l     O .data	00000010 CSWTCH.6
+00000000 l    df *ABS*	00000000 pk_wrap.c
+60010bf0 l     F .text.code	0000000e rsa_can_do
+60010c00 l     F .text.code	0000000a rsa_get_bitlen
+60010c0c l     F .text.code	0000004c rsa_verify_wrap
+60010c58 l     F .text.code	0000003c rsa_sign_wrap
+60010c94 l     F .text.code	00000050 rsa_decrypt_wrap
+60010ce4 l     F .text.code	00000048 rsa_encrypt_wrap
+60010d2c l     F .text.code	00000004 rsa_check_pair_wrap
+60010d30 l     F .text.code	00000028 rsa_debug
+60010d58 l     F .text.code	0000000c eckey_can_do
+60010d64 l     F .text.code	00000004 eckey_get_bitlen
+60010d68 l     F .text.code	00000024 ecdsa_verify_wrap
+60010d8c l     F .text.code	00000008 ecdsa_sign_wrap
+60010d94 l     F .text.code	00000044 eckey_verify_wrap
+60010dd8 l     F .text.code	0000004a eckey_sign_wrap
+60010e24 l     F .text.code	00000004 eckey_check_pair
+60010e28 l     F .text.code	00000014 eckey_debug
+60010e3c l     F .text.code	0000000c eckeydh_can_do
+60010e48 l     F .text.code	0000000c ecdsa_can_do
+60010e54 l     F .text.code	0000000c rsa_alt_can_do
+60010e60 l     F .text.code	0000000c rsa_alt_get_bitlen
+60010e6c l     F .text.code	0000004a rsa_alt_sign_wrap
+60010eb8 l     F .text.code	00000040 rsa_alt_decrypt_wrap
+60010ef8 l     F .text.code	00000012 rsa_free_wrap
+60010f0c l     F .text.code	00000012 eckey_free_wrap
+60010f20 l     F .text.code	00000012 ecdsa_free_wrap
+60010f34 l     F .text.code	00000014 rsa_alt_free_wrap
+60010f48 l     F .text.code	0000001a rsa_alloc_wrap
+60010f64 l     F .text.code	00000016 eckey_alloc_wrap
+60010f7c l     F .text.code	00000016 ecdsa_alloc_wrap
+60010f94 l     F .text.code	00000008 rsa_alt_alloc_wrap
+60010f9c l     F .text.code	00000084 rsa_alt_check_pair
+00000000 l    df *ABS*	00000000 pkcs12.c
+00000000 l    df *ABS*	00000000 pkcs5.c
+6002e390 l     O .text.progmem	00000018 plen
+6002e3a8 l     O .text.progmem	00000018 slen
+6002e3c0 l     O .text.progmem	00000018 it_cnt
+6002e3d8 l     O .text.progmem	00000018 key_len
+6002e3f0 l     O .text.progmem	000000c0 result_key
+6002e4b0 l     O .text.progmem	000000c0 password
+6002e570 l     O .text.progmem	000000f0 salt
+00000000 l    df *ABS*	00000000 pkparse.c
+60011814 l     F .text.code	000000cc pk_get_rsapubkey
+600118e0 l     F .text.code	00000204 pk_parse_key_pkcs1_der
+60011ae4 l     F .text.code	000002dc pk_use_ecparams
+60011dc0 l     F .text.code	00000058 pk_get_pk_alg
+60011e18 l     F .text.code	0000019c pk_parse_key_sec1_der
+60011fb4 l     F .text.code	000000e8 pk_parse_key_pkcs8_unencrypted_der
+6001209c l     F .text.code	00000114 pk_parse_key_pkcs8_encrypted_der
+00000000 l    df *ABS*	00000000 platform_util.c
+2000c23c l     O .data	00000004 memset_func
+00000000 l    df *ABS*	00000000 rsa.c
+60012628 l     F .text.code	000000a4 mgf_mask
+600126cc l     F .text.code	0000013c rsa_rsassa_pkcs1_v15_encode
+60012808 l     F .text.code	0000001c myrand
+60012824 l     F .text.code	000000bc rsa_check_context.isra.0
+00000000 l    df *ABS*	00000000 rsa_internal.c
+00000000 l    df *ABS*	00000000 sha1.c
+60016078 l     F .text.code	0000007c mbedtls_sha1_update_ret.part.0
+6002e660 l     O .text.progmem	0000003c sha1_test_sum
+6002e69c l     O .text.progmem	000000ab sha1_test_buf
+6002e748 l     O .text.progmem	0000000c sha1_test_buflen
+00000000 l    df *ABS*	00000000 sha256.c
+60016d0c l     F .text.code	0000007c mbedtls_sha256_update_ret.part.0
+6002e754 l     O .text.progmem	00000100 K
+6002e854 l     O .text.progmem	000000c0 sha256_test_sum
+6002e914 l     O .text.progmem	0000000c sha256_test_buflen
+6002e920 l     O .text.progmem	000000ab sha256_test_buf
+00000000 l    df *ABS*	00000000 sha512.c
+60018518 l     F .text.code	00000090 mbedtls_sha512_update_ret.part.0
+6002e9d0 l     O .text.progmem	00000280 K
+6002ec50 l     O .text.progmem	00000180 sha512_test_sum
+6002edd0 l     O .text.progmem	0000000c sha512_test_buflen
+6002eddc l     O .text.progmem	00000153 sha512_test_buf
+00000000 l    df *ABS*	00000000 ssl_cache.c
+00000000 l    df *ABS*	00000000 ssl_ciphersuites.c
+6002ef30 l     O .text.progmem	00001060 ciphersuite_definitions
+6002ff90 l     O .text.progmem	00000340 ciphersuite_preference
+2001fee4 l     O .bss	0000020c supported_ciphersuites
+200200f4 l     O .bss	00000004 supported_init
+00000000 l    df *ABS*	00000000 ssl_cli.c
+60018d68 l     F .text.code	00000030 ssl_check_server_ecdh_params
+60018d98 l     F .text.code	000000e8 ssl_write_encrypted_pms
+00000000 l    df *ABS*	00000000 ssl_srv.c
+6001a7d0 l     F .text.code	000000d8 ssl_parse_client_psk_identity
+6001a8a8 l     F .text.code	00000044 ssl_parse_client_dh_public.isra.19
+6001a8ec l     F .text.code	00000190 ssl_parse_encrypted_pms
+00000000 l    df *ABS*	00000000 ssl_tls.c
+6001c5e4 l     F .text.code	00000040 ssl_update_checksum_start
+6001c624 l     F .text.code	00000024 ssl_update_checksum_md5sha1
+6001c648 l     F .text.code	0000004e ssl_calc_verify_tls
+6001c698 l     F .text.code	00000098 ssl_calc_finished_tls
+6001c730 l     F .text.code	0000000a ssl_update_checksum_sha256
+6001c73c l     F .text.code	0000002c ssl_calc_verify_tls_sha256
+6001c768 l     F .text.code	00000074 ssl_calc_finished_tls_sha256
+6001c7dc l     F .text.code	0000000a ssl_update_checksum_sha384
+6001c7e8 l     F .text.code	0000002c ssl_calc_verify_tls_sha384
+6001c814 l     F .text.code	00000074 ssl_calc_finished_tls_sha384
+6001c888 l     F .text.code	00000008 ssl_cookie_write_dummy
+6001c890 l     F .text.code	00000008 ssl_cookie_check_dummy
+6001c898 l     F .text.code	0000003c ssl_append_key_cert
+6001c8d4 l     F .text.code	0000001e ssl_flight_free
+6001c8f4 l     F .text.code	00000068 ssl_swap_epochs
+6001c95c l     F .text.code	00000144 tls_prf_generic
+6001caa0 l     F .text.code	00000022 tls_prf_sha256
+6001cac4 l     F .text.code	00000022 tls_prf_sha384
+6001cae8 l     F .text.code	00000210 tls1_prf
+6001ccf8 l     F .text.code	0000001e mbedtls_ssl_write_version.part.13
+6001d608 l     F .text.code	00000070 ssl_session_copy
+6001d7c8 l     F .text.code	00000170 ssl_handshake_init
+6001d9f8 l     F .text.code	000000fc ssl_session_reset_int
+6001daf8 l     F .text.code	00000044 ssl_start_renegotiation
+6001dbe4 l     F .text.code	0000002a ssl_handshake_wrapup_free_hs_transform
+6001e7b8 l     F .text.code	0000005a ssl_resend_hello_request
+6001e8a8 l     F .text.code	00000066 ssl_check_ctr_renegotiate
+6001e910 l     F .text.code	0000005c ssl_write_real
+2000c278 l     O .data	0000000c ssl_preset_suiteb_hashes
+2000c268 l     O .data	0000000c ssl_preset_suiteb_ciphersuites
+2000c274 l     O .data	00000003 ssl_preset_suiteb_curves
+20000650 l     O .data	00000006 CSWTCH.216
+2000c250 l     O .data	00000018 ssl_preset_default_hashes
+20000658 l     O .data	00000006 CSWTCH.218
+20000628 l     O .data	00000010 CSWTCH.176
+20000670 l     O .data	00000010 CSWTCH.88
+00000000 l    df *ABS*	00000000 x509.c
+00000000 l    df *ABS*	00000000 x509_crt.c
+60021644 l     F .text.code	00000066 x509_crt_check_signature
+600216ac l     F .text.code	000000d0 x509_name_cmp
+6002177c l     F .text.code	00000052 x509_profile_check_key.isra.3
+600217d0 l     F .text.code	00000034 x509_get_uid
+60021804 l     F .text.code	000000b2 x509_crt_check_cn
+600218b8 l     F .text.code	0000003c mbedtls_x509_crt_check_key_usage.part.7
+600218f4 l     F .text.code	000000b0 x509_crt_find_parent_in
+600302d0 l     O .text.progmem	000000a8 x509_crt_verify_strings
+00000000 l    df *ABS*	00000000 WireIMXRT.cpp
+00000000 l    df *ABS*	00000000 analog.c
+20020184 l     O .bss	00000001 calibrating
+00000000 l    df *ABS*	00000000 tempmon.c
+2001fe30 l     O .bss	00000004 s_hotTemp
+2001fe34 l     O .bss	00000004 s_hot_ROOM
+2001fe38 l     O .bss	00000004 s_roomC_hotC
+2001fe2c l     O .bss	00000004 s_hotCount
+00000000 l    df *ABS*	00000000 usb.c
+0001e384 l     F .text.itcm	00000090 schedule_transfer
+0001e414 l     F .text.itcm	00000036 run_callbacks
+0001e44c l     F .text.itcm	000000a0 endpoint0_transmit.constprop.1
+2001b50c l     O .bss	00000004 endpointN_notify_mask
+200201b0 l     O .bss	00000001 sof_usage
+2001b508 l     O .bss	00000004 endpoint0_notify_mask
+200201ba l     O .bss	00000001 usb_reboot_timer
+2000eed8 l     O .bss	00000008 endpoint0_setupdata
+2001fddc l     O .bss	00000008 reply_buffer
+2001b500 l     O .bss	00000008 endpoint0_buffer
+00000000 l    df *ABS*	00000000 c:/users/ftiss/appdata/local/arduino15/packages/teensy/tools/teensy-compile/5.4.1/arm/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7e-m/fpu/fpv5-d16/crti.o
+00000000 l    df *ABS*	00000000 c:/users/ftiss/appdata/local/arduino15/packages/teensy/tools/teensy-compile/5.4.1/arm/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7e-m/fpu/fpv5-d16/crtn.o
+00000000 l    df *ABS*	00000000 crtstuff.c
+000000c0 l     F .text.itcm	00000000 __do_global_dtors_aux
+20010018 l       .bss	00000000 completed.8605
+000000e4 l     F .text.itcm	00000000 frame_dummy
+2001001c l       .bss	00000000 object.8610
+60023968 l     O .text.code	00000000 __frame_dummy_init_array_entry
+00000000 l    df *ABS*	00000000 ECU_Keya_WasKeyaFiltre_canmodif.ino.cpp
+000011d8 l     F .text.itcm	00000014 flexcan_isr_can1()
+000011ec l     F .text.itcm	00000014 flexcan_isr_can2()
+00001200 l     F .text.itcm	00000014 flexcan_isr_can3()
+00001708 l     F .text.itcm	000000a8 isoFlush(unsigned char)
+000017b0 l     F .text.itcm	000000a8 trExtract(String const&, char const*, float)
+00001858 l     F .text.itcm	00000038 applyOutputBaud()
+00001994 l     F .text.itcm	00000060 trAlive(unsigned long)
+000019f4 l     F .text.itcm	00000048 otaFrameOk(unsigned char const*, unsigned short)
+00001a3c l     F .text.itcm	00000030 getGpsDate(char*)
+00001a6c l     F .text.itcm	000001e8 isoTractorOnFrame(unsigned long, bool, unsigned char const*, unsigned char) [clone .part.16]
+00001c58 l     F .text.itcm	00000060 nmeaToDecimal(char*, char) [clone .part.21]
+00001cb8 l     F .text.itcm	00000080 imuHandler() [clone .part.33]
+00001d38 l     F .text.itcm	00000038 udpNtrip() [clone .part.35]
+00001d70 l     F .text.itcm	0000004c FlexCAN_T4<(CAN_DEV_TABLE)1075642368, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::mailboxOffset() [clone .isra.72] [clone .part.73]
+00001dbc l     F .text.itcm	0000004c FlexCAN_T4<(CAN_DEV_TABLE)1075675136, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::mailboxOffset() [clone .isra.75] [clone .part.76]
+00001e08 l     F .text.itcm	0000004c FlexCAN_T4<(CAN_DEV_TABLE)1075658752, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::mailboxOffset() [clone .isra.93] [clone .part.94]
+00001ef0 l     F .text.itcm	00000014 FlexCAN_T4<(CAN_DEV_TABLE)1075642368, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::writeIFLAGBit(unsigned char) [clone .isra.100] [clone .part.101]
+00001f04 l     F .text.itcm	00000014 FlexCAN_T4<(CAN_DEV_TABLE)1075675136, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::writeIFLAGBit(unsigned char) [clone .isra.104] [clone .part.105]
+00001f18 l     F .text.itcm	00000014 FlexCAN_T4<(CAN_DEV_TABLE)1075658752, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::writeIFLAGBit(unsigned char) [clone .isra.111] [clone .part.112]
+00001fd0 l     F .text.itcm	00000094 extractFloat(String const&, char const*, float) [clone .constprop.140]
+00002064 l     F .text.itcm	00000034 isoFindSlot(IPAddress const&, unsigned short) [clone .constprop.151]
+00002098 l     F .text.itcm	0000013c isoSendHelloAck(IPAddress const&, unsigned short, signed char) [clone .isra.13] [clone .constprop.154]
+000021d4 l     F .text.itcm	0000004c trPutNum(char*, int, int, float, float) [clone .constprop.138]
+00002220 l     F .text.itcm	0000003c printOnOff(char const*, bool)
+0000225c l     F .text.itcm	0000004c setBaudrate(long)
+000022a8 l     F .text.itcm	000000e4 trRowNum(Print&, char const*, char const*, float, int, char const*) [clone .constprop.148]
+0000238c l     F .text.itcm	000000a0 trRowToggle(Print&, char const*, char const*, unsigned char) [clone .constprop.147]
+00002448 l     F .text.itcm	00000108 trRowSel(Print&, char const*, char const*, unsigned char, char const* const*, unsigned char) [clone .constprop.149]
+00002550 l     F .text.itcm	00000530 handleEmaSerialCommand(String const&) [clone .part.34]
+00002acc l     F .text.itcm	0000007c otaAck(unsigned short, unsigned char)
+00003e2c l     F .text.itcm	0000002c sendFrame(int) [clone .part.20]
+00003e58 l     F .text.itcm	00000094 BuildVTG0183() [clone .part.23]
+00004128 l     F .text.itcm	000000b4 computeCorrectedPos()
+000041dc l     F .text.itcm	000000cc BuildGGA0183() [clone .part.22]
+000042a8 l     F .text.itcm	000000ac BuildRMC0183() [clone .part.24]
+00005340 l     F .text.itcm	00000034 openVG() [clone .part.30]
+00005374 l     F .text.itcm	00000034 closeVG() [clone .part.31]
+00007110 l     F .text.itcm	000000b8 isoStart() [clone .part.124]
+0000889c l     F .text.itcm	000001d4 isoDispatch(unsigned long, bool, unsigned char const*, unsigned char, signed char)
+00008a70 l     F .text.itcm	00000028 isoOnFrame(CAN_message_t const&) [clone .part.116]
+00009980 l     F .text.itcm	00000090 otaEnter(unsigned short) [clone .part.117]
+00009a70 l     F .text.itcm	000007e0 ReceiveUdp() [clone .part.118]
+0000f0e4 l     F .text.itcm	0000037c _GLOBAL__sub_I_Brand
+0000f460 l     F .text.itcm	0000005c sendOK(EthernetClient&, char const*) [clone .constprop.143]
+0000f4bc l     F .text.itcm	000000d4 rowToggle(EthernetClient&, char const*, char const*, unsigned char, char const*) [clone .constprop.145]
+0000f590 l     F .text.itcm	00000110 rowNum(EthernetClient&, char const*, char const*, float, int, char const*, char const*) [clone .constprop.146]
+20020168 l     O .bss	00000001 trHydState
+2001aa94 l     O .bss	00000004 autosteerLoop()::azCooldown
+200008f4 l     O .data	00000018 handleMenuLine(char const*)::STD_BAUDS
+20020171 l     O .bss	00000001 isoCanStarted
+200008c4 l     O .data	0000000c isoTractorHtml(Print&)::optHitch
+2002016c l     O .bss	00000001 azMenuChoice
+2001a89c l     O .bss	00000030 isoUdp
+2002014a l     O .bss	00000002 isoBusOffCount
+20020166 l     O .bss	00000001 emaGpsInit
+2001aaa4 l     O .bss	00000004 autosteerLoop()::azCount
+200008bc l     O .data	00000008 isoTractorHtml(Print&)::optComb
+2001aa1c l     O .bss	00000004 isoCanTx
+20020177 l     O .bss	00000001 trRawPrev
+2001a83c l     O .bss	00000004 isoJitterAccUs
+2001aa34 l     O .bss	00000004 isoLoopHz
+2001a7a4 l     O .bss	00000004 trRawSince
+20000680 l     O .data	00000028 azDefaults
+2001aa08 l     O .bss	00000010 lineBuf
+2001aa2c l     O .bss	00000004 emaRoll_f
+20020173 l     O .bss	00000001 trOut
+2001a840 l     O .bss	00000004 isoLastStatsMs
+2000eeb0 l     O .bss	00000008 autosteerLoop()::azAccum
+2001a8cc l     O .bss	0000013c trData
+2002016b l     O .bss	00000001 azMenuActive
+2001a824 l     O .bss	00000004 isoJitterUs
+200008e0 l     O .data	00000011 BuildChecksum0183(char*)::HEXD
+20020174 l     O .bss	00000001 lineLen
+2001aa9c l     O .bss	00000004 autosteerLoop()::azLastGpsHdg
+2001aa20 l     O .bss	00000004 isoTunRx
+2001a6e0 l     O .bss	00000004 isoSeqGaps
+200008d0 l     O .data	00000010 isoTractorHtml(Print&)::optHydSt
+2001a890 l     O .bss	00000004 emaYaw
+2001a894 l     O .bss	00000008 isoHdr
+2002017d l     O .bss	00000001 autosteerLoop()::azYawInit
+20020176 l     O .bss	00000001 menuState
+2001ab0c l     O .bss	00000588 isoServiceUdp()::buf
+2001a878 l     O .bss	00000016 trCfg
+20020165 l     O .bss	00000001 azMenuStep
+2001a82c l     O .bss	00000004 isoLoopCount
+2001a864 l     O .bss	00000004 _CAN1
+2001a868 l     O .bss	00000004 _CAN2
+2001a86c l     O .bss	00000004 _CAN3
+20020175 l     O .bss	00000001 trStatus
+2002016d l     O .bss	00000001 emaPitchInit
+2001900c l     O .bss	00000004 emaRoll_f2
+2001a858 l     O .bss	00000004 menuLastActivity
+2002016f l     O .bss	00000001 isoThrottled
+2001a820 l     O .bss	00000004 wasOffsetF
+2000090c l     O .data	00000200 MODBUS_CRC16_v3(unsigned char const*, unsigned int)::table
+200006a8 l     O .data	00000002 bno08xAddresses
+2001a84c l     O .bss	00000004 isoBadDatagrams
+2001aa24 l     O .bss	00000004 isoTunTx
+200008b0 l     O .data	0000000c isoTractorHtml(Print&)::optPto
+20020172 l     O .bss	00000001 isoUdpStarted
+2002017c l     O .bss	00000001 autosteerLoop()::azGpsInit
+20020169 l     O .bss	00000001 trPtoState
+2001aaa8 l     O .bss	00000004 autosteerLoop()::azLastYaw
+2002016e l     O .bss	00000001 isoBusOffNow
+2001a844 l     O .bss	00000004 pendingFreqIdx
+2000ee80 l     O .bss	00000030 gPos
+2001aa30 l     O .bss	00000004 isoConfig
+2001a854 l     O .bss	00000004 isoJitterStampMs
+2001aa98 l     O .bss	00000004 autosteerLoop()::azLastTime
+200008a0 l     O .data	00000008 isoTractorHtml(Print&)::optHyd
+2001aaa0 l     O .bss	00000004 autosteerLoop()::dbgLastPrint
+2001a834 l     O .bss	00000004 isoLastLoopUs
+20019008 l     O .bss	00000004 emaPitch_f
+2001a850 l     O .bss	00000004 isoCanTxDropped
+20000620 l     O .data	00000006 CSWTCH.1582
+20020167 l     O .bss	00000001 emaYawInit
+2001a870 l     O .bss	00000008 otaIp
+20020170 l     O .bss	00000001 trHitchState
+2001aa18 l     O .bss	00000004 isoCanRx
+2002016a l     O .bss	00000001 emaRollInit
+2002014c l     O .bss	00000002 otaPort
+2001a828 l     O .bss	00000004 stableStart
+2001a838 l     O .bss	00000004 isoTunDropped
+20019010 l     O .bss	000016d0 isoClients
+200008a8 l     O .data	00000008 isoTractorHtml(Print&)::optPol
+2001a830 l     O .bss	00000004 isoStartedMs
+00000000 l    df *ABS*	00000000 NativeEthernet.cpp
+00011768 l     F .text.itcm	0000002c _GLOBAL__sub_I__ZN13EthernetClass17_dnsServerAddressE
+20000b0c l     O .data	00000010 EthernetClass::begin(unsigned char*, unsigned long, unsigned long)::teensy_mutex_api
+2001b0a0 l     O .bss	00000010 EthernetClass::link_callback(void*, fnet_bool_t, void*)::dhcp_params
+20019004 l     O .bss	00000004 guard variable for EthernetClass::begin(unsigned char*, unsigned long, unsigned long)::_responseTimeout
+2001b0b0 l     O .bss	00000004 EthernetClass::begin(unsigned char*, unsigned long, unsigned long)::_responseTimeout
+20000b1c l     O .data	00000008 EthernetClass::begin(unsigned char*, unsigned long, unsigned long)::timer_api
+00000000 l    df *ABS*	00000000 Tone.cpp
+0001cc00 l     F .text.itcm	00000018 _GLOBAL__sub_I__Z4tonehtm
+2000c2c7 l     O .data	00000001 tone_pin
+2000b860 l     O .data	00000008 tone_timer
+2001aa28 l     O .bss	00000004 tone_reg
+2001a848 l     O .bss	00000004 tone_new_count
+2001aa38 l     O .bss	00000004 tone_mask
+2001a85c l     O .bss	00000004 tone_toggle_count
+2001aa3c l     O .bss	00000004 tone_usec
+00000000 l    df *ABS*	00000000 certs.c
+60029954 l     O .text.progmem	0000051b mbedtls_test_ca_crt_rsa_sha1
+60029e70 l     O .text.progmem	0000051b mbedtls_test_ca_crt_rsa_sha256
+00000000 l    df *ABS*	00000000 serialEvent3.cpp
+00000000 l    df *ABS*	00000000 serialEvent7.cpp
+00000000 l    df *ABS*	00000000 serialEvent8.cpp
+00000000 l    df *ABS*	00000000 usb_desc.c
+60030568 l     O .text.progmem	0000000a qualifier_descriptor
+2000bf64 l     O .data	00000012 device_descriptor
+00000000 l    df *ABS*	00000000 serialEvent.cpp
+00000000 l    df *ABS*	00000000 FlashTxx.c
+2001fbf4 l     O .bss	00000004 next_addr.7247
+2001b270 l     O .bss	00000004 buf_count.7246
+2001b26c l     O .bss	00000004 buf.7245
+00000000 l    df *ABS*	00000000 BNO08x_AOG.cpp
+00000148 l     F .text.itcm	00000068 BNO080::printHeader() [clone .part.6]
+000001b0 l     F .text.itcm	000001e4 BNO080::printPacket() [clone .part.5]
+00000000 l    df *ABS*	00000000 FXUtil.cpp
+2000eeb8 l     O .bss	00000020 update_firmware(Stream*, Stream*, unsigned long, unsigned long)::data
+2001aaac l     O .bss	00000060 update_firmware(Stream*, Stream*, unsigned long, unsigned long)::line
+00000000 l    df *ABS*	00000000 zADS1115.cpp
+00000000 l    df *ABS*	00000000 NativeDns.cpp
+00000000 l    df *ABS*	00000000 NativeEthernetClient.cpp
+2000c2ca l     O .data	00000001 EthernetClient::connect(char const*, unsigned short)::first_call
+2000c2c9 l     O .data	00000001 EthernetClient::connect(IPAddress, unsigned short)::first_call
+00000000 l    df *ABS*	00000000 NativeEthernetServer.cpp
+00000000 l    df *ABS*	00000000 NativeEthernetUdp.cpp
+2000c2c8 l     O .data	00000001 EthernetUDP::begin(unsigned short)::first_call
+00000000 l    df *ABS*	00000000 Nativesocket.cpp
+00000000 l    df *ABS*	00000000 fnet_cpu.c
+00000000 l    df *ABS*	00000000 fnet_mimxrt_eth.c
+00012e7c l     F .text.itcm	00000004 fnet_mimxrt_eth_phy_init
+00012e80 l     F .text.itcm	00000180 fnet_mimxrt_eth_init
+2000c054 l     O .data	0000011c fnet_mimxrt_eth0_if
+00000000 l    df *ABS*	00000000 fnet_mimxrt_isr.c
+00000000 l    df *ABS*	00000000 fnet_mimxrt_isr_inst.c
+00000000 l    df *ABS*	00000000 fnet_fec.c
+0001308c l     F .text.itcm	00000042 _fnet_fec_get_hw_addr
+000130d0 l     F .text.itcm	00000026 _fnet_fec_get_statistics
+000130f8 l     F .text.itcm	0000001e fnet_fec_isr_handler_top
+00013118 l     F .text.itcm	00000064 _fnet_fec_phy_read
+0001317c l     F .text.itcm	00000064 _fnet_fec_phy_write
+000131e0 l     F .text.itcm	00000080 _fnet_fec_set_hw_addr
+00013260 l     F .text.itcm	00000028 _fnet_fec_release
+00013288 l     F .text.itcm	000001c4 _fnet_fec_init
+000134e8 l     F .text.itcm	00000026 fnet_fec_isr_handler_bottom
+0001344c l     F .text.itcm	0000009a _fnet_fec_input
+00000000 l    df *ABS*	00000000 fnet_dhcp.c
+00000000 l    df *ABS*	00000000 fnet_dhcp_cln.c
+00013730 l     F .text.itcm	000001c6 _fnet_dhcp_cln_parse_options
+000138f8 l     F .text.itcm	000000e8 _fnet_dhcp_cln_receive_message
+000139e0 l     F .text.itcm	00000218 _fnet_dhcp_cln_send_message
+00013bf8 l     F .text.itcm	0000011e _fnet_dhcp_cln_set_state
+00013d18 l     F .text.itcm	00000056 _fnet_dhcp_cln_apply_params
+00013d70 l     F .text.itcm	00000018 fnet_dhcp_cln_release.part.1
+00013d88 l     F .text.itcm	00000204 _fnet_dhcp_cln_poll
+2000bff0 l     O .data	00000006 fnet_dhcp_cln_parameter_request_list
+2001b52c l     O .bss	000002cc fnet_dhcp_cln_if_list
+00000000 l    df *ABS*	00000000 fnet_dns.c
+000140ec l     F .text.itcm	00000066 _fnet_dns_cmp_name
+000143e4 l     F .text.itcm	000001ce _fnet_dns_poll
+2001b278 l     O .bss	00000270 dns_if_list
+00000000 l    df *ABS*	00000000 fnet_service.c
+2001b824 l     O .bss	00000090 fnet_poll_if
+2001b8b8 l     O .bss	00000004 fnet_service_mutex
+00000000 l    df *ABS*	00000000 fnet_link.c
+00014688 l     F .text.itcm	00000022 _fnet_link_poll
+2001b800 l     O .bss	00000018 fnet_link_if_list
+00000000 l    df *ABS*	00000000 fnet_tls.c
+00014700 l     F .text.itcm	0000002a _fnet_tls_mbedtls_entropy_poll
+0001472c l     F .text.itcm	00000034 _fnet_tls_mbedtls_recv
+00014760 l     F .text.itcm	00000034 _fnet_tls_mbedtls_send
+2000fd00 l     O .bss	00000318 fnet_tls_socket_if_list
+2000eee0 l     O .bss	00000e20 fnet_tls_if_list
+00000000 l    df *ABS*	00000000 fnet_arp.c
+00014b2c l     F .text.itcm	00000004 _fnet_arp_ip4_addr_conflict
+00014b30 l     F .text.itcm	00000044 _fnet_arp_timer
+00014b74 l     F .text.itcm	000000ce _fnet_arp_add_entry.isra.0
+00000000 l    df *ABS*	00000000 fnet_checksum.c
+0001500c l     F .text.itcm	000000e8 _fnet_checksum32_low
+000150f4 l     F .text.itcm	0000005c _fnet_checksum32_nb
+00000000 l    df *ABS*	00000000 fnet_error.c
+20020161 l     O .bss	00000001 FNET_ERR_NUMBER
+00000000 l    df *ABS*	00000000 fnet_eth.c
+2001b7f8 l     O .bss	00000004 fnet_eth_number
+00000000 l    df *ABS*	00000000 fnet_icmp4.c
+0001560c l     F .text.itcm	0000005e _fnet_icmp4_output
+0001566c l     F .text.itcm	0000008a _fnet_icmp4_notify_protocol
+000156f8 l     F .text.itcm	00000120 _fnet_icmp4_input
+00000000 l    df *ABS*	00000000 fnet_inet.c
+00015934 l     F .text.itcm	00000090 _fnet_inet_pton_ip4
+00000000 l    df *ABS*	00000000 fnet_ip.c
+00000000 l    df *ABS*	00000000 fnet_ip4.c
+00015ac4 l     F .text.itcm	00000060 _fnet_ip4_frag_list_free.part.1
+00015b24 l     F .text.itcm	00000038 _fnet_ip4_timer
+00015dac l     F .text.itcm	00000482 _fnet_ip4_input_low
+00016230 l     F .text.itcm	00000074 _fnet_ip4_netif_output
+20020150 l     O .bss	00000002 ip_id.9574
+2001b938 l     O .bss	00000008 ip_queue
+2001b940 l     O .bss	00000004 ip_timer_ptr
+2001b934 l     O .bss	00000004 ip_frag_list_head
+2001b930 l     O .bss	00000004 ip_event
+00000000 l    df *ABS*	00000000 fnet_isr.c
+2001b818 l     O .bss	00000004 fnet_locked
+2001b7fc l     O .bss	00000004 fnet_isr_table
+2000bff8 l     O .data	00000004 fnet_event_desc_last
+00000000 l    df *ABS*	00000000 fnet_mempool.c
+00000000 l    df *ABS*	00000000 fnet_netbuf.c
+00016b50 l     F .text.itcm	000000b2 _fnet_netbuf_trim.part.0
+2001b81c l     O .bss	00000004 fnet_mempool_main
+00000000 l    df *ABS*	00000000 fnet_netif.c
+2001b820 l     O .bss	00000004 fnet_netif_callback_ip4_addr_conflict
+00000000 l    df *ABS*	00000000 fnet_prot.c
+20001144 l     O .data	00000010 fnet_prot_if_list
+00000000 l    df *ABS*	00000000 fnet_raw.c
+00017778 l     F .text.itcm	00000018 _fnet_raw_attach
+00017790 l     F .text.itcm	00000030 _fnet_raw_shutdown
+000177c0 l     F .text.itcm	000000f6 _fnet_raw_snd
+000178b8 l     F .text.itcm	00000062 _fnet_raw_rcv
+0001791c l     F .text.itcm	00000034 _fnet_raw_connect
+00017950 l     F .text.itcm	0000001c _fnet_raw_detach
+0001796c l     F .text.itcm	0000001c _fnet_raw_release
+20001154 l     O .data	0000002c fnet_raw_socket_api
+00000000 l    df *ABS*	00000000 fnet_socket.c
+00017b10 l     F .text.itcm	0000003c _fnet_socket_desc_alloc
+00017b4c l     F .text.itcm	00000024 fnet_socket_addr_are_equal.part.1
+00017b70 l     F .text.itcm	00000014 _fnet_socket_addr_copy.part.3
+2000c2ba l     O .data	00000002 fnet_port_last
+2001b8bc l     O .bss	00000030 fnet_socket_desc
+00000000 l    df *ABS*	00000000 fnet_stack.c
+2001b0e8 l     O .bss	00000004 _fnet_mutex_api
+2001b8ec l     O .bss	00000004 fnet_stack_mutex
+00000000 l    df *ABS*	00000000 fnet_stdlib.c
+2001b8b4 l     O .bss	00000004 fnet_rand_seed
+00000000 l    df *ABS*	00000000 fnet_tcp.c
+00019014 l     F .text.itcm	00000058 _fnet_tcp_set_synopt
+0001906c l     F .text.itcm	00000080 _fnet_tcp_init_connection
+000190ec l     F .text.itcm	00000028 _fnet_tcp_del_cb
+00019114 l     F .text.itcm	00000080 _fnet_tcp_getsockopt
+00019194 l     F .text.itcm	00000034 _fnet_tcp_accept
+000191c8 l     F .text.itcm	0000005c _fnet_tcp_attach
+00019224 l     F .text.itcm	000000e0 _fnet_tcp_find_socket
+00019304 l     F .text.itcm	0000005a _fnet_tcp_process_fin.isra.0
+00019360 l     F .text.itcm	00000090 _fnet_tcp_get_opt.isra.4
+000193f0 l     F .text.itcm	00000090 _fnet_tcp_close_socket
+00019480 l     F .text.itcm	000000a2 _fnet_tcp_setsockopt
+00019524 l     F .text.itcm	00000078 _fnet_tcp_control_input
+0001959c l     F .text.itcm	00000068 _fnet_tcp_init
+00019b50 l     F .text.itcm	00000034 _fnet_tcp_fasttimo
+0001b108 l     F .text.itcm	0000005c _fnet_tcp_slowtimo
+00019604 l     F .text.itcm	0000019c _fnet_tcp_send_seg.constprop.13
+000197a0 l     F .text.itcm	0000015e _fnet_tcp_send_dataseg.constprop.12
+00019900 l     F .text.itcm	0000009a _fnet_tcp_send_rst.isra.5
+0001999c l     F .text.itcm	0000012a _fnet_tcp_send_headseg
+00019ac8 l     F .text.itcm	00000070 _fnet_tcp_send_ack
+00019b38 l     F .text.itcm	00000018 _fnet_tcp_fasttimosk
+00019b84 l     F .text.itcm	000000be _fnet_tcp_rcv
+00019c44 l     F .text.itcm	00000150 _fnet_tcp_send_anydata
+00019d94 l     F .text.itcm	00000062 _fnet_tcp_shutdown
+00019df8 l     F .text.itcm	0000050e _fnet_tcp_dataprocess
+0001a308 l     F .text.itcm	00000164 _fnet_tcp_snd
+0001a46c l     F .text.itcm	000000b8 _fnet_tcp_connect
+0001a524 l     F .text.itcm	000006e4 _fnet_tcp_input
+0001ac08 l     F .text.itcm	0000007a _fnet_tcp_send_rstsk
+0001ac84 l     F .text.itcm	00000048 _fnet_tcp_abort_socket
+0001accc l     F .text.itcm	0000005c _fnet_tcp_listen
+0001ad28 l     F .text.itcm	00000060 _fnet_tcp_drain
+0001ad88 l     F .text.itcm	000000d8 _fnet_tcp_close
+0001ae60 l     F .text.itcm	000002a6 _fnet_tcp_slowtimosk
+0001b164 l     F .text.itcm	00000050 _fnet_tcp_release
+2001b8f0 l     O .bss	00000004 fnet_tcp_fasttimer
+20001180 l     O .data	0000002c fnet_tcp_socket_api
+2001b0ec l     O .bss	00000004 _fnet_tcp_initial_seq_number
+2001b8f4 l     O .bss	00000004 fnet_tcp_slowtimer
+00000000 l    df *ABS*	00000000 fnet_timer.c
+2001b0f4 l     O .bss	00000004 _fnet_timer_head
+00000000 l    df *ABS*	00000000 fnet_udp.c
+0001b2c8 l     F .text.itcm	00000026 _fnet_udp_attach
+0001b2f0 l     F .text.itcm	00000030 _fnet_udp_shutdown
+0001b320 l     F .text.itcm	00000196 _fnet_udp_snd
+0001b4b8 l     F .text.itcm	00000060 _fnet_udp_rcv
+0001b518 l     F .text.itcm	0000002a _fnet_udp_connect
+0001b544 l     F .text.itcm	0000001c _fnet_udp_detach
+0001b560 l     F .text.itcm	0000001c _fnet_udp_release
+0001b57c l     F .text.itcm	000001e4 _fnet_udp_input
+0001b760 l     F .text.itcm	00000094 _fnet_udp_control_input
+200011ac l     O .data	0000002c fnet_udp_socket_api
+00000000 l    df *ABS*	00000000 EventResponder.cpp
+00000000 l    df *ABS*	00000000 HardwareSerial.cpp
+00000000 l    df *ABS*	00000000 HardwareSerial3.cpp
+2001a7a8 l     O .bss	00000028 tx_buffer3
+2000b868 l     O .data	00000064 UART2_Hardware
+2001a6e4 l     O .bss	00000040 rx_buffer3
+00000000 l    df *ABS*	00000000 HardwareSerial7.cpp
+2000b930 l     O .data	00000064 UART7_Hardware
+2001a7d0 l     O .bss	00000028 tx_buffer7
+2001a724 l     O .bss	00000040 rx_buffer7
+00000000 l    df *ABS*	00000000 HardwareSerial8.cpp
+2001a7f8 l     O .bss	00000028 tx_buffer8
+2000b8cc l     O .data	00000064 UART5_Hardware
+2001a764 l     O .bss	00000040 rx_buffer8
+00000000 l    df *ABS*	00000000 IPAddress.cpp
+00000000 l    df *ABS*	00000000 IntervalTimer.cpp
+0001c560 l     F .text.itcm	00000068 pit_isr()
+2000ece0 l     O .bss	00000010 funct_table
+00000000 l    df *ABS*	00000000 Print.cpp
+00000000 l    df *ABS*	00000000 Stream.cpp
+00000000 l    df *ABS*	00000000 WMath.cpp
+0001cc18 l     F .text.itcm	0000007c random(unsigned long) [clone .part.0]
+2001a860 l     O .bss	00000004 seed
+00000000 l    df *ABS*	00000000 WString.cpp
+0001cd70 l     F .text.itcm	0000001a String::operator=(char const*) [clone .part.2]
+00000000 l    df *ABS*	00000000 clockspeed.c
+00000000 l    df *ABS*	00000000 delay.c
+00000000 l    df *ABS*	00000000 digital.c
+0001d4a4 l     F .text.itcm	0000004c digitalWrite.part.0
+0001d4f0 l     F .text.itcm	0000001c digitalRead.part.1
+00000000 l    df *ABS*	00000000 eeprom.c
+0001d5a4 l     F .text.itcm	00000064 flash_wait
+2001fe40 l     O .bss	0000007e sector_index
+20020192 l     O .bss	00000001 initialized
+00000000 l    df *ABS*	00000000 main.cpp
+00000000 l    df *ABS*	00000000 memcpy-armv7m.S.o
+00000000 l    df *ABS*	00000000 new.cpp
+00000000 l    df *ABS*	00000000 nonstd.c
+00000000 l    df *ABS*	00000000 pwm.c
+00000000 l    df *ABS*	00000000 usb_inst.cpp
+00000000 l    df *ABS*	00000000 usb_serial.c
+0001ed0c l     F .text.itcm	0000006c rx_queue_transfer
+0001ed78 l     F .text.itcm	000000b4 rx_event
+0001ee2c l     F .text.itcm	00000098 usb_serial_flush_callback
+0001eec4 l     F .text.itcm	00000194 usb_serial_write.part.1
+2001fe10 l     O .bss	00000010 rx_index
+2002015e l     O .bss	00000002 tx_packet_size
+200201b5 l     O .bss	00000001 tx_noautoflush
+200201b4 l     O .bss	00000001 tx_head
+2000ed00 l     O .bss	00000100 rx_transfer
+200201ae l     O .bss	00000001 rx_tail
+2001fe20 l     O .bss	00000009 rx_list
+20020158 l     O .bss	00000002 rx_packet_size
+20200080 l     O .bss.dma	00001000 rx_buffer
+20201080 l     O .bss.dma	00002000 txbuffer
+2001fe00 l     O .bss	00000010 rx_count
+2001fdfc l     O .bss	00000004 rx_available
+200201ad l     O .bss	00000001 rx_head
+200201b3 l     O .bss	00000001 transmit_previous_timeout
+2002015c l     O .bss	00000002 tx_available
+2000ee00 l     O .bss	00000080 tx_transfer
+00000000 l    df *ABS*	00000000 yield.cpp
+2002017e l     O .bss	00000001 yield::running
+00000000 l    df *ABS*	00000000 rtc.c
+00000000 l    df *ABS*	00000000 sm_pool.c
+00000000 l    df *ABS*	00000000 s_cos.c
+00000000 l    df *ABS*	00000000 s_lround.c
+00000000 l    df *ABS*	00000000 s_sin.c
+00000000 l    df *ABS*	00000000 sf_lround.c
+00000000 l    df *ABS*	00000000 w_asin.c
+00000000 l    df *ABS*	00000000 w_atan2.c
+00000000 l    df *ABS*	00000000 w_pow.c
+00000000 l    df *ABS*	00000000 w_sqrt.c
+00000000 l    df *ABS*	00000000 e_asin.c
+00000000 l    df *ABS*	00000000 e_atan2.c
+00000000 l    df *ABS*	00000000 e_pow.c
+00000000 l    df *ABS*	00000000 e_rem_pio2.c
+20001220 l     O .data	00000080 npio2_hw
+2000ad24 l     O .data	00000108 two_over_pi
+00000000 l    df *ABS*	00000000 e_sqrt.c
+00000000 l    df *ABS*	00000000 k_cos.c
+00000000 l    df *ABS*	00000000 k_rem_pio2.c
+20001200 l     O .data	00000010 init_jk
+20000280 l     O .data	00000040 PIo2
+00000000 l    df *ABS*	00000000 k_sin.c
+00000000 l    df *ABS*	00000000 s_atan.c
+200003e0 l     O .data	00000020 atanlo
+200003c0 l     O .data	00000020 atanhi
+00000000 l    df *ABS*	00000000 s_fabs.c
+00000000 l    df *ABS*	00000000 s_finite.c
+00000000 l    df *ABS*	00000000 s_floor.c
+00000000 l    df *ABS*	00000000 s_matherr.c
+00000000 l    df *ABS*	00000000 s_nan.c
+00000000 l    df *ABS*	00000000 s_rint.c
+200002c0 l     O .data	00000010 TWO52
+00000000 l    df *ABS*	00000000 s_scalbn.c
+00000000 l    df *ABS*	00000000 s_copysign.c
+00000000 l    df *ABS*	00000000 atexit_arm.cc
+00000000 l    df *ABS*	00000000 _aeabi_ldivmod.o
+00000000 l    df *ABS*	00000000 _aeabi_uldivmod.o
+00000000 l    df *ABS*	00000000 libgcc2.c
+00000000 l    df *ABS*	00000000 _dvmd_tls.o
+00000000 l    df *ABS*	00000000 atof.c
+00000000 l    df *ABS*	00000000 atoi.c
+00000000 l    df *ABS*	00000000 atol.c
+00000000 l    df *ABS*	00000000 calloc.c
+00000000 l    df *ABS*	00000000 mallocr.c
+00000000 l    df *ABS*	00000000 cxa_atexit.c
+00000000 l    df *ABS*	00000000 efgcvt.c
+00000000 l    df *ABS*	00000000 errno.c
+00000000 l    df *ABS*	00000000 init.c
+00000000 l    df *ABS*	00000000 isalnum.c
+00000000 l    df *ABS*	00000000 islower.c
+00000000 l    df *ABS*	00000000 isspace.c
+00000000 l    df *ABS*	00000000 isupper.c
+00000000 l    df *ABS*	00000000 itoa.c
+00000000 l    df *ABS*	00000000 locale.c
+00021fdc l     F .text.itcm	00000018 __get_current_locale
+00000000 l    df *ABS*	00000000 malloc.c
+00000000 l    df *ABS*	00000000 mallocr.c
+00000000 l    df *ABS*	00000000 mbtowc_r.c
+00000000 l    df *ABS*	00000000 memcmp.c
+00000000 l    df *ABS*	00000000 memmove.c
+00000000 l    df *ABS*	00000000 memset.c
+00000000 l    df *ABS*	00000000 mlock.c
+00000000 l    df *ABS*	00000000 printf.c
+00000000 l    df *ABS*	00000000 putchar.c
+00000000 l    df *ABS*	00000000 puts.c
+00000000 l    df *ABS*	00000000 rand.c
+00000000 l    df *ABS*	00000000 realloc.c
+00000000 l    df *ABS*	00000000 mallocr.c
+00000000 l    df *ABS*	00000000 sbrkr.c
+00000000 l    df *ABS*	00000000 snprintf.c
+00000000 l    df *ABS*	00000000 sscanf.c
+00000000 l    df *ABS*	00000000 stdio.c
+00000000 l    df *ABS*	00000000 stpcpy.c
+00000000 l    df *ABS*	00000000 strchr.c
+00000000 l    df *ABS*	00000000 lib_a-strcmp.o
+00000000 l    df *ABS*	00000000 strcpy.c
+00000000 l    df *ABS*	00000000 lib_a-strlen.o
+00000000 l    df *ABS*	00000000 strncmp.c
+00000000 l    df *ABS*	00000000 strstr.c
+0002347c l     F .text.itcm	000000b8 critical_factorization
+00023534 l     F .text.itcm	000001fe two_way_long_needle
+00000000 l    df *ABS*	00000000 strtod.c
+00023954 l     F .text.itcm	00000034 sulp
+200011d8 l     O .data	00000014 fpi.6173
+200011ec l     O .data	00000014 fpinan.6209
+20000400 l     O .data	00000028 tinytens
+00000000 l    df *ABS*	00000000 strtol.c
+00024878 l     F .text.itcm	00000136 _strtol_l.isra.0
+00000000 l    df *ABS*	00000000 vfprintf.c
+2000ae98 l     O .data	00000010 zeroes.7258
+20000d60 l     O .data	00000010 blanks.7257
+00000000 l    df *ABS*	00000000 vfscanf.c
+20000d3c l     O .data	00000022 basefix.7328
+00000000 l    df *ABS*	00000000 utoa.c
+00000000 l    df *ABS*	00000000 vdprintf.c
+00000000 l    df *ABS*	00000000 vfprintf.c
+00028548 l     F .text.itcm	0000006a __sbprintf
+2000aea8 l     O .data	00000010 zeroes.7273
+20000d70 l     O .data	00000010 blanks.7272
+00000000 l    df *ABS*	00000000 wctomb_r.c
+00000000 l    df *ABS*	00000000 writer.c
+00000000 l    df *ABS*	00000000 wsetup.c
+00000000 l    df *ABS*	00000000 __atexit.c
+00000000 l    df *ABS*	00000000 closer.c
+00000000 l    df *ABS*	00000000 dtoa.c
+0002878c l     F .text.itcm	00000128 quorem
+00000000 l    df *ABS*	00000000 ecvtbuf.c
+00000000 l    df *ABS*	00000000 fflush.c
+00000000 l    df *ABS*	00000000 findfp.c
+0002978c l     F .text.itcm	000000f0 __sinit.part.1
+00000000 l    df *ABS*	00000000 mallocr.c
+00000000 l    df *ABS*	00000000 fvwrite.c
+00000000 l    df *ABS*	00000000 fwalk.c
+00000000 l    df *ABS*	00000000 gdtoa-gethex.c
+00029e54 l     F .text.itcm	000000a8 rshift
+00000000 l    df *ABS*	00000000 gdtoa-hexnan.c
+00000000 l    df *ABS*	00000000 iswspace.c
+00000000 l    df *ABS*	00000000 localeconv.c
+00000000 l    df *ABS*	00000000 lseekr.c
+00000000 l    df *ABS*	00000000 makebuf.c
+00000000 l    df *ABS*	00000000 mbrtowc.c
+00000000 l    df *ABS*	00000000 lib_a-memchr.o
+00000000 l    df *ABS*	00000000 mprec.c
+200012a0 l     O .data	0000000c p05.6087
+00000000 l    df *ABS*	00000000 putc.c
+00000000 l    df *ABS*	00000000 readr.c
+00000000 l    df *ABS*	00000000 sccl.c
+00000000 l    df *ABS*	00000000 sf_nan.c
+00000000 l    df *ABS*	00000000 sprintf.c
+00000000 l    df *ABS*	00000000 strtoll.c
+0002b230 l     F .text.itcm	000001ac _strtoll_l.isra.0
+00000000 l    df *ABS*	00000000 strtoul.c
+0002b400 l     F .text.itcm	00000168 _strtoul_l.isra.0
+00000000 l    df *ABS*	00000000 strtoull.c
+0002b58c l     F .text.itcm	000001ec _strtoull_l.isra.0
+00000000 l    df *ABS*	00000000 vfprintf.c
+00000000 l    df *ABS*	00000000 vfscanf.c
+00000000 l    df *ABS*	00000000 ungetc.c
+00000000 l    df *ABS*	00000000 vasnprintf.c
+00000000 l    df *ABS*	00000000 vfprintf.c
+0002bab8 l     F .text.itcm	00000078 __sprint_r.part.0
+00000000 l    df *ABS*	00000000 wbuf.c
+00000000 l    df *ABS*	00000000 fclose.c
+00000000 l    df *ABS*	00000000 fputwc.c
+00000000 l    df *ABS*	00000000 fstatr.c
+00000000 l    df *ABS*	00000000 isattyr.c
+00000000 l    df *ABS*	00000000 wcrtomb.c
+00000000 l    df *ABS*	00000000 ctype_.c
+00000000 l    df *ABS*	00000000 impure.c
+2000aec0 l     O .data	00000428 impure_data
+00000000 l    df *ABS*	00000000 s_lib_ver.c
+00000000 l    df *ABS*	00000000 reent.c
+00000000 l    df *ABS*	00000000 
+00000000 l       *UND*	00000000 __fini_array_end
+00000000 l       *UND*	00000000 __bss_start__
+6006c000 l       .text.csf	00000000 __text_csf_end
+00000000 l       *UND*	00000000 __bss_end__
+00000000 l       *UND*	00000000 software_init_hook
+00000000 l       *UND*	00000000 __fini_array_start
+00000000 l       *UND*	00000000 hardware_init_hook
+00000000 l       *UND*	00000000 __libc_fini
+00000000 l       *UND*	00000000 __stack
+0002bdd8 l     F .text.itcm	00000008 __mbedtls_pk_init_veneer
+0002bde0 l     F .text.itcm	00000008 ___ZN7TwoWire5beginEv_veneer
+0002bde8 l     F .text.itcm	00000008 __mbedtls_ssl_set_bio_veneer
+0002bdf0 l     F .text.itcm	00000008 __mbedtls_ctr_drbg_init_veneer
+0002bdf8 l     F .text.itcm	00000008 __mbedtls_ssl_cache_init_veneer
+0002be00 l     F .text.itcm	00000008 __mbedtls_ssl_setup_veneer
+0002be08 l     F .text.itcm	00000008 __mbedtls_ssl_close_notify_veneer
+0002be10 l     F .text.itcm	00000008 __mbedtls_ssl_write_veneer
+0002be18 l     F .text.itcm	00000008 __mbedtls_ssl_conf_own_cert_veneer
+0002be20 l     F .text.itcm	00000008 __mbedtls_ssl_conf_session_cache_veneer
+0002be28 l     F .text.itcm	00000008 __mbedtls_ssl_conf_authmode_veneer
+0002be30 l     F .text.itcm	00000008 __mbedtls_x509_crt_init_veneer
+0002be38 l     F .text.itcm	00000008 __mbedtls_ssl_cache_free_veneer
+0002be40 l     F .text.itcm	00000008 ___reboot_Teensyduino__veneer
+0002be48 l     F .text.itcm	00000008 __mbedtls_ssl_conf_rng_veneer
+0002be50 l     F .text.itcm	00000008 __mbedtls_pk_free_veneer
+0002be58 l     F .text.itcm	00000008 __mbedtls_ssl_config_free_veneer
+0002be60 l     F .text.itcm	00000008 __mbedtls_entropy_free_veneer
+0002be68 l     F .text.itcm	00000008 __mbedtls_ssl_config_defaults_veneer
+0002be70 l     F .text.itcm	00000008 __mbedtls_ssl_read_veneer
+0002be78 l     F .text.itcm	00000008 __mbedtls_ctr_drbg_free_veneer
+0002be80 l     F .text.itcm	00000008 ___init_veneer
+0002be88 l     F .text.itcm	00000008 __mbedtls_x509_crt_free_veneer
+0002be90 l     F .text.itcm	00000008 __mbedtls_ssl_handshake_veneer
+0002be98 l     F .text.itcm	00000008 __mbedtls_ctr_drbg_seed_veneer
+0002bea0 l     F .text.itcm	00000008 __mbedtls_entropy_add_source_veneer
+0002bea8 l     F .text.itcm	00000008 __mbedtls_ssl_free_veneer
+0002beb0 l     F .text.itcm	00000008 __mbedtls_ssl_conf_ca_chain_veneer
+0002beb8 l     F .text.itcm	00000008 __mbedtls_entropy_init_veneer
+0002bec0 l     F .text.itcm	00000008 __mbedtls_ssl_set_hostname_veneer
+0002bec8 l     F .text.itcm	00000008 __mbedtls_ssl_config_init_veneer
+0002bed0 l     F .text.itcm	00000008 __mbedtls_pk_parse_key_veneer
+0002bed8 l     F .text.itcm	00000008 __mbedtls_x509_crt_parse_veneer
+600238b8 l     F .text.code	00000008 __strcmp_veneer
+600238c0 l     F .text.code	00000008 ____libc_init_array_veneer
+600238c8 l     F .text.code	00000008 __delay_veneer
+600238d0 l     F .text.code	00000008 __memset_veneer
+600238d8 l     F .text.code	00000008 __memcpy_veneer
+600238e0 l     F .text.code	00000008 __printf_veneer
+600238e8 l     F .text.code	00000008 ____aeabi_uldivmod_veneer
+600238f0 l     F .text.code	00000008 __strlen_veneer
+600238f8 l     F .text.code	00000008 __rand_veneer
+60023900 l     F .text.code	00000008 __sm_set_pool_veneer
+60023908 l     F .text.code	00000008 __calloc_veneer
+60023910 l     F .text.code	00000008 __memmove_veneer
+60023918 l     F .text.code	00000008 __usb_init_serialnumber_veneer
+60023920 l     F .text.code	00000008 __putchar_veneer
+60023928 l     F .text.code	00000008 __memcmp_veneer
+60023930 l     F .text.code	00000008 __snprintf_veneer
+60023938 l     F .text.code	00000008 __main_veneer
+60023940 l     F .text.code	00000008 __set_arm_clock_veneer
+60023948 l     F .text.code	00000008 __strstr_veneer
+60023950 l     F .text.code	00000008 __puts_veneer
+60023958 l     F .text.code	00000008 __pwm_init_veneer
+60023960 l     F .text.code	00000008 __free_veneer
+60013578 g     F .text.code	00000150 mbedtls_rsa_rsaes_oaep_encrypt
+6002925c g     O .text.progmem	000006f6 mbedtls_test_ca_key_rsa
+60007b24 g     F .text.code	00000018 mbedtls_cipher_reset
+6001d568 g     F .text.code	0000006e mbedtls_ssl_config_free
+000227e0 g     F .text.itcm	00000014 putchar
+00022e40 g     F .text.itcm	0000004a stpcpy
+600084a0 g     F .text.code	0000000a mbedtls_ctr_drbg_init
+0000adc4  w    F .text.itcm	00000048 FlexCAN_T4<(CAN_DEV_TABLE)1075642368, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::read(CAN_message_t&)
+2000c284 g     O .data	0000000d steerConfig
+0001f294 g     F .text.itcm	00000014 usb_serial_available
+00000d54 g     F .text.itcm	0000000e BNO080::dataAvailable()
+6001f4a8 g     F .text.code	000001c0 mbedtls_ssl_fetch_input
+6002dcb0 g     O .text.progmem	00000030 mbedtls_md5_info
+0002b094 g     F .text.itcm	0000005e __any_on
+000127c8 g     F .text.itcm	0000009c EthernetClass::socketStatus(unsigned char)
+00009a10 g     F .text.itcm	00000060 otaEnter(unsigned short)
+0002bd5c g     F .text.itcm	00000024 _isatty_r
+600103c4 g     F .text.code	000003a0 mbedtls_pem_read_buffer
+00015310 g     F .text.itcm	00000014 _fnet_eth_release
+0002323c g     F .text.itcm	000000ba strcpy
+60011028 g     F .text.code	00000228 mbedtls_pkcs12_derivation
+2002015a g     O .bss	00000002 steeringPosition
+2001b4f8 g     O .bss	00000004 emaStopKmh
+000227f4 g     F .text.itcm	00000068 _puts_r
+600084c8 g     F .text.code	00000004 mbedtls_ctr_drbg_set_prediction_resistance
+0001250c  w    F .text.itcm	00000004 EthernetUDP::localPort()
+6001d130 g     F .text.code	0000000a mbedtls_ssl_conf_min_version
+0001cbc0 g     F .text.itcm	00000040 noTone(unsigned char)
+00011410  w    F .text.itcm	0000000c IntervalTimer::~IntervalTimer()
+0001c9dc g     F .text.itcm	000000b0 tone_interrupt()
+20000804 g     O .data	00000020 vtable for EthernetServer
+00017530 g     F .text.itcm	00000052 _fnet_netif_is_connected
+0001dad4 g     F .text.itcm	00000004 operator new[](unsigned int)
+60023148 g     F .text.code	00000002 startup_default_late_hook
+600088c0 g     F .text.code	0000000a mbedtls_des_free
+000216dc g     F .text.itcm	0000000e fabs
+0002a5f8 g     F .text.itcm	0000002c _lseek_r
+0000ebec  w    F .text.itcm	000001a8 FlexCAN_T4<(CAN_DEV_TABLE)1075658752, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::events()
+0001f474  w    F .text.itcm	000000f0 yield
+6001cde0 g     F .text.code	0000000a mbedtls_ssl_conf_ciphersuites
+60012c04 g     F .text.code	000000f0 mbedtls_rsa_export_raw
+00015bf8 g     F .text.itcm	0000000e _fnet_ip4_will_fragment
+0001fbf0 g     F .text.itcm	000000a8 sqrt
+60003be8 g     F .text.code	0000005e mbedtls_mpi_grow
+0000108c g     F .text.itcm	00000030 BNO080::softReset()
+20020199 g     O .bss	00000001 lowerTimer
+20020148 g     O .bss	00000002 EEread
+20020154 g     O .bss	00000002 pwmDisplay
+600173a8 g     F .text.code	00001170 mbedtls_internal_sha512_process
+6000ee58 g     F .text.code	00000014 mbedtls_md_starts
+2002010c g     O .bss	00000004 usb_timer1_callback
+000117f4 g     F .text.itcm	0000004c EthernetClient::connected()
+6002dc20 g     O .text.progmem	00000030 mbedtls_sha256_info
+6001ed18 g     F .text.code	00000018 mbedtls_ssl_md_alg_from_hash
+2002018c g     O .bss	00000001 goDown
+00011704 g     F .text.itcm	00000020 EthernetClass::linkStatus()
+60002c20 g     F .text.code	0000004a mbedtls_asn1_get_bitstring_null
+6000b464 g     F .text.code	00000020 mbedtls_ecp_point_init
+00018d5c g     F .text.itcm	00000018 _fnet_mutex_lock
+000047bc g     F .text.itcm	00000224 displayCurrentConfig()
+0001ce88 g     F .text.itcm	00000032 String::startsWith(String const&, unsigned int) const
+600304b4 g     O .text.progmem	00000018 usb_string_manufacturer_name_default
+00012a24 g     F .text.itcm	000000a4 EthernetClass::socketBeginMulticast(unsigned char, IPAddress, unsigned short)
+60023230 g     F .text.code	000003bc configure_external_ram
+600140a8 g     F .text.code	0000006e mbedtls_rsa_free
+000145b4 g     F .text.itcm	00000048 fnet_service_poll
+600088cc g     F .text.code	0000000a mbedtls_des3_init
+60008b8c g     F .text.code	000000b8 mbedtls_des_crypt_cbc
+00018918 g     F .text.itcm	0000003a _fnet_socket_buffer_append_record
+00017070 g     F .text.itcm	0000001c _fnet_heap_init
+000117b0  w    F .text.itcm	00000004 EthernetClient::localPort()
+2000b5e0 g     O .data	00000140 Wire1
+0001f858 g     F .text.itcm	00000064 lroundf
+00017bf8 g     F .text.itcm	00000084 _fnet_socket_conflict
+00003c10 g     F .text.itcm	00000074 eng()
+0000072c g     F .text.itcm	0000006c BNO080::waitForI2C()
+60002fcc g     F .text.code	00000024 mbedtls_asn1_write_tag
+000016f0  w    F .text.itcm	00000004 FlexCAN_T4<(CAN_DEV_TABLE)1075642368, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::write(CANFD_message_t const&)
+60008560 g     F .text.code	00000026 mbedtls_ctr_drbg_update
+6000a1cc g     F .text.code	0000000a mbedtls_ecdh_init
+00005318 g     F .text.itcm	00000028 applyVGRelay()
+000227b8 g     F .text.itcm	00000028 printf
+6000dd30 g     F .text.code	0000000a mbedtls_gcm_init
+2000c210 g     O .data	00000004 keyaTicksPerDeg
+60030499 g     O .text.progmem	00000001 _serialEvent7_default
+60002a34 g     F .text.code	0000009e mbedtls_asn1_get_len
+0002bd80 g     F .text.itcm	00000054 _wcrtomb_r
+6000ba50 g     F .text.code	00000034 mbedtls_ecp_point_cmp
+60014428 g     F .text.code	000002e0 mbedtls_rsa_self_test
+00015818 g     F .text.itcm	0000011c _fnet_icmp4_error
+60016468 g     F .text.code	000008a2 mbedtls_internal_sha256_process
+00012178 g     F .text.itcm	000000f0 EthernetServer::begin()
+60022ff0 g     F .text.code	00000038 TwoWire::configSDApin(unsigned char)
+6001d15c g     F .text.code	0000000e mbedtls_ssl_conf_extended_master_secret
+6001ea30 g     F .text.code	00000118 mbedtls_ssl_write_certificate
+60011508 g     F .text.code	000001f4 mbedtls_pkcs5_pbes2
+000054e8 g     F .text.itcm	000000ec processHydraulicLift()
+0001c710 g     F .text.itcm	00000020 Print::println()
+0001bbd4 g     F .text.itcm	000000b4 TwoWire::isr()
+00022e18 g     F .text.itcm	00000020 __sseek
+0002987c g     F .text.itcm	0000000a __sinit
+0001b1f8 g     F .text.itcm	00000050 _fnet_timer_poll
+0002953c g     F .text.itcm	000000d0 fcvtbuf
+0002bb44 g     F .text.itcm	000000ac __swbuf_r
+6002e330 g     O .text.progmem	00000030 mbedtls_eckey_info
+600202a4 g     F .text.code	000001f4 mbedtls_ssl_read
+6001daf4 g     F .text.code	00000004 mbedtls_ssl_session_reset
+6001cd80 g     F .text.code	00000006 mbedtls_ssl_conf_read_timeout
+0001cf98 g     F .text.itcm	0000000e String::substring(unsigned int) const
+60009ad8 g     F .text.code	0000005a mbedtls_dhm_read_params
+200201a2 g     O .bss	00000001 payloadIndex
+00008004  w    F .text.itcm	00000088 FlexCAN_T4<(CAN_DEV_TABLE)1075642368, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::writeTxMailbox(unsigned char, CAN_message_t const&)
+600019c4 g     F .text.code	000004b0 mbedtls_internal_aes_encrypt
+2001fde4 g     O .bss	00000007 rmcDate
+0001cc94 g     F .text.itcm	00000014 random(long, long)
+2001aa4c g     O .bss	00000004 EthernetClass::stack_heap_size
+60027b18 g     O .text.progmem	000006ab mbedtls_test_cli_key_rsa
+0001535c g     F .text.itcm	00000098 _fnet_eth_output_ip4
+60004034 g     F .text.code	0000004a mbedtls_mpi_write_binary
+000227b4 g     F .text.itcm	00000002 __malloc_unlock
+6000b538 g     F .text.code	00000020 mbedtls_ecp_keypair_free
+2000b31c g     O .data	00000004 GPZDA_FREQUENCY_HZ
+2000bf7c g     O .data	00000004 emaRollAlpha2
+2000bf5c g     O .data	00000004 baudNMEA
+000172f0 g     F .text.itcm	00000018 fnet_netif_set_ip4_dns
+600230e8 g     F .text.code	00000058 analog_init
+0001ca8c g     F .text.itcm	00000134 tone(unsigned char, unsigned short, unsigned long)
+60018cf8 g     F .text.code	0000001c mbedtls_ssl_ciphersuite_uses_ec
+6000c39c g     F .text.code	00000070 mbedtls_ecp_muladd
+000247f8 g     F .text.itcm	00000020 _strtod_r
+2001fd14 g     O .bss	00000090 parser
+60014708 g     F .text.code	000001fc mbedtls_rsa_deduce_primes
+00014080 g     F .text.itcm	00000034 fnet_dhcp_cln_get_by_netif
+00026e6c g     F .text.itcm	0000004a _vdprintf_r
+2000c2cf g     O .data	00000001 steerSwitch
+00015d44 g     F .text.itcm	00000068 _fnet_ip4_addr_is_broadcast
+2001b944 g     O .bss	00004268 isoCan
+6001d208 g     F .text.code	0000000e mbedtls_ssl_conf_renegotiation_period
+6001622c g     F .text.code	00000070 mbedtls_sha1_ret
+0001708c g     F .text.itcm	00000010 _fnet_free
+000110d8 g     F .text.itcm	00000030 check_flash_id
+2001b134 g     O .bss	00000004 azCorrAccum
+2001fd08 g     O .bss	00000004 nmeaZdaTimer
+0001cfa8 g     F .text.itcm	0000005a String::trim()
+60002d68 g     F .text.code	000000da mbedtls_asn1_get_alg
+6002a9a0 g     O .text.progmem	0000033d mbedtls_test_cli_crt_ec
+2000b320 g     O .data	00000004 GPZDA_INTERVAL_MS
+6000a460 g     F .text.code	000001b8 mbedtls_ecdsa_sign
+0001d608 g     F .text.itcm	00000048 eeprom_initialize
+00001890 g     F .text.itcm	00000104 VTG_Handler()
+6002a8b0 g     O .text.progmem	000000e9 mbedtls_test_cli_key_ec
+600046ac g     F .text.code	00000030 mbedtls_mpi_sub_int
+6001d1e0 g     F .text.code	0000000e mbedtls_ssl_conf_renegotiation
+2000b2fc g     O .data	00000004 F_CPU_ACTUAL
+0000ebb8  w    F .text.itcm	00000034 Circular_Buffer<unsigned char, (unsigned short)256, (unsigned short)24>::readBytes(unsigned char*, unsigned short)
+000149fc g     F .text.itcm	00000064 fnet_tls_socket
+60003298 g     F .text.code	0000005a mbedtls_asn1_write_ia5_string
+0002b95c g     F .text.itcm	00000082 _sfread_r
+0001467c g     F .text.itcm	0000000c fnet_service_mutex_unlock
+20018bf0 g     O .bss	00000004 READ_BNO_TIME
+0001cf50 g     F .text.itcm	00000048 String::substring(unsigned int, unsigned int) const
+200202a0 g     O .bss	000000ac mbedtls_cipher_supported
+6001d0b4 g     F .text.code	0000000a mbedtls_ssl_set_hs_own_cert
+0002264c g     F .text.itcm	000000c6 memmove
+60002afc g     F .text.code	00000054 mbedtls_asn1_get_bool
+00015b5c g     F .text.itcm	00000058 _fnet_ip4_init
+0001743c g     F .text.itcm	000000bc _fnet_netif_init
+0001be80 g     F .text.itcm	0000007a HardwareSerial::peek()
+00018038 g     F .text.itcm	0000007c fnet_socket_listen
+00022cc0 g     F .text.itcm	0000009c snprintf
+00022018 g     F .text.itcm	00000014 __locale_ctype_ptr
+60001660 g     F .text.code	0000000c mbedtls_aes_free
+00006b18 g     F .text.itcm	0000007c webConfigSetup()
+0002a810 g     F .text.itcm	0000004c _Balloc
+2000c2c0 g     O .data	00000001 PGN_237_Size
+20020198 g     O .bss	00000001 lastTrigger
+0002beec g       .ARM.exidx	00000000 __exidx_end
+600163b8 g     F .text.code	00000008 mbedtls_sha256_init
+6001cda4 g     F .text.code	00000008 mbedtls_ssl_conf_session_tickets_cb
+2002017a g     O .bss	00000001 EventResponder::runningFromYield
+600281c8 g     O .text.progmem	00000517 mbedtls_test_cli_crt_rsa
+60018848 g     F .text.code	0000004e mbedtls_sha512_ret
+00014654 g     F .text.itcm	0000001c _fnet_service_init
+60009cdc g     F .text.code	000000cc mbedtls_dhm_make_public
+20019000 g     O .bss	00000004 YawV
+60029258 g     O .text.progmem	00000004 mbedtls_test_ca_key_rsa_len
+0001e324 g     F .text.itcm	00000060 tempmonGetTemp
+6000b558 g     F .text.code	0000002e mbedtls_ecp_copy
+6000e8b8 g     F .text.code	0000004a mbedtls_hmac_drbg_seed_buf
+2000113c g     O .data	00000008 fnet_fec_eth_api
+600103b8 g     F .text.code	0000000a mbedtls_pem_init
+60003c48 g     F .text.code	0000007c mbedtls_mpi_shrink
+20020182 g     O .bss	00000001 bitStateOld
+0001c6e4 g     F .text.itcm	0000002c Print::write(unsigned char const*, unsigned int)
+00021e5c g     F .text.itcm	00000008 atol
+60007f64 g     F .text.code	00000080 mbedtls_cipher_auth_encrypt
+00021eec g     F .text.itcm	0000000c __errno
+20014984 g     O .bss	00004268 Keya_Bus
+0000501c g     F .text.itcm	00000050 setupNmeaOutput()
+00008f58 g     F .text.itcm	0000032c autosteerSetup()
+2002017f g     O .bss	00000001 _fnet_is_enabled
+60001000 g     O .text.headers	00000020 ImageVectorTable
+00012734 g     F .text.itcm	00000094 EthernetUDP::parsePacket()
+6001008c g     F .text.code	00000044 mbedtls_oid_get_extended_key_usage
+60016224 g     F .text.code	00000004 mbedtls_sha1_finish
+6001d200 g     F .text.code	00000006 mbedtls_ssl_conf_renegotiation_enforced
+000172d8 g     F .text.itcm	00000018 fnet_netif_set_ip4_gateway
+0001f718 g     F .text.itcm	000000a0 lround
+2001aa6c g     O .bss	00000004 EventResponder::firstInterrupt
+0001ec88 g     F .text.itcm	00000004 usb_transfer_status
+0002a5d8 g     F .text.itcm	00000004 __localeconv_l
+0001f5e8 g     F .text.itcm	00000090 sm_set_pool
+600219a4 g     F .text.code	000006d8 mbedtls_x509_crt_info
+000153f4 g     F .text.itcm	00000044 _fnet_eth_multicast_leave_ip4
+00000000  w      *UND*	00000000 ext_output2(CAN_message_t const&)
+60013864 g     F .text.code	000001b0 mbedtls_rsa_rsaes_oaep_decrypt
+2001fd0c g     O .bss	00000004 numSats
+60013a14 g     F .text.code	0000004c mbedtls_rsa_pkcs1_decrypt
+0000819c  w    F .text.itcm	00000114 FlexCAN_T4<(CAN_DEV_TABLE)1075642368, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::fifo_filter_match(unsigned long)
+60010970 g     F .text.code	00000010 mbedtls_pk_can_do
+60017038 g     F .text.code	00000004 mbedtls_sha256
+20020160 g     O .bss	00000001 Ethernet_running
+60013ff0 g     F .text.code	00000034 mbedtls_rsa_rsassa_pss_verify
+200201a7 g     O .bss	00000001 qos
+600090e8 g     F .text.code	000000b8 mbedtls_des3_crypt_cbc
+2000c2be g     O .data	00000001 NUM_CONFIGURABLE_PINS
+60012dd8 g     F .text.code	00000068 mbedtls_rsa_check_privkey
+000148dc g     F .text.itcm	00000064 fnet_tls_set_own_certificate
+0001b87c g     F .text.itcm	00000002 TwoWire::end()
+60010be4 g     F .text.code	0000000a mbedtls_pk_get_type
+00000394  w    F .text.itcm	00000024 Print::println(__FlashStringHelper const*)
+2000b2f4 g     O .data	00000004 AOGNtripPort
+0001cd50 g     F .text.itcm	0000001e String::String(String const&)
+0001ecfc  w    F .text.itcm	00000008 usb_serial_class::write(unsigned char const*, unsigned int)
+6001cd24 g     F .text.code	0000000e mbedtls_ssl_conf_endpoint
+60027b14 g     O .text.progmem	00000004 mbedtls_test_cli_key_rsa_len
+0002bd34 g     F .text.itcm	00000028 _fstat_r
+20000d80 g     O .data	00000370 digital_pin_to_info_PGM
+600047e4 g     F .text.code	000001da mbedtls_mpi_read_string
+00014ca4 g     F .text.itcm	00000016 _fnet_arp_release
+600084ac g     F .text.code	0000001c mbedtls_ctr_drbg_free
+0001cf2c g     F .text.itcm	00000024 String::indexOf(String const&, unsigned int) const
+000112c0 g     F .text.itcm	00000054 ADS1115_lite::triggerConversion()
+60008588 g     F .text.code	000000d0 mbedtls_ctr_drbg_random_with_add
+60003370 g     F .text.code	0000005a mbedtls_asn1_write_octet_string
+2001fbbc g     O .bss	00000004 lastIdActive
+2002036c g     O .bss	00000004 errno
+00021700 g     F .text.itcm	00000118 floor
+600303f8 g     O .text.progmem	00000050 TwoWire::i2c3_hardware
+00022dd8 g     F .text.itcm	00000004 __seofread
+0002bee8 g       .text.itcm	00000000 _etext
+0000121c  w    F .text.itcm	00000198 FlexCAN_T4<(CAN_DEV_TABLE)1075642368, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::setBaudRate(unsigned long, FLEXCAN_RXTX)
+2000ecdc g       .bss	00000000 _sbss
+6000f994 g     F .text.code	00000008 mbedtls_md5_update_ret
+20020298 g     O .bss	00000004 fnet_netif_list
+000057d4 g     F .text.itcm	000002ec TM171process()
+6000ee94 g     F .text.code	0000001c mbedtls_md
+200201c2 g     O .bss	00000001 wasZeroDone
+00001e54 g     F .text.itcm	0000009c RMC_Handler()
+6000b588 g     F .text.code	00000006 mbedtls_ecp_group_copy
+0000cdc8  w    F .text.itcm	00000288 FlexCAN_T4<(CAN_DEV_TABLE)1075675136, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::frame_distribution(CAN_message_t&)
+60014d8c g     F .text.code	00000038 mbedtls_sha1_starts_ret
+6000a164 g     F .text.code	00000004 mbedtls_ecdh_gen_public
+20018ff8 g     O .bss	00000004 TM171lastData
+00018a74 g     F .text.itcm	00000020 fnet_socket_addr_is_multicast
+6001d218 g     F .text.code	0000003a mbedtls_ssl_check_pending
+60002ad4 g     F .text.code	00000028 mbedtls_asn1_get_tag
+6000a6c4 g     F .text.code	00000150 mbedtls_ecdsa_verify
+600084cc g     F .text.code	00000004 mbedtls_ctr_drbg_set_entropy_len
+6001ea08 g     F .text.code	00000028 mbedtls_ssl_close_notify
+2001fdf0 g     O .bss	00000006 rmcMagVar
+60006ccc g     F .text.code	000003dc mbedtls_camellia_self_test
+0001bdac g     F .text.itcm	00000026 HardwareSerial::available()
+600025c0 g     F .text.code	00000004 mbedtls_aes_encrypt
+60016f58 g     F .text.code	00000004 mbedtls_sha256_finish
+0001d518 g     F .text.itcm	0000000c digitalRead
+60030574 g       *ABS*	00000000 _stextload
+60018be0 g     F .text.code	0000007c mbedtls_ssl_list_ciphersuites
+00010938 g     F .text.itcm	00000374 loop
+60004124 g     F .text.code	00000080 mbedtls_mpi_shift_r
+600095c4 g     F .text.code	0000001e mbedtls_des3_set2key_enc
+0001d6d0 g     F .text.itcm	000000e4 eepromemu_flash_write
+000044e0 g     F .text.itcm	000001ec loadConfigFromEEPROM()
+60006414 g     F .text.code	0000000a mbedtls_camellia_init
+2002019e g     O .bss	00000001 onHi
+60017254 g     F .text.code	0000000a mbedtls_sha512_clone
+0001eb40 g     F .text.itcm	00000064 usb_config_rx
+000151e8 g     F .text.itcm	00000090 _fnet_eth_input
+6001cfe0 g     F .text.code	0000003e mbedtls_ssl_conf_dh_param_ctx
+6001d938 g     F .text.code	000000c0 mbedtls_ssl_setup
+60008658 g     F .text.code	00000012 mbedtls_ctr_drbg_random
+0000df24  w    F .text.itcm	0000027c FlexCAN_T4<(CAN_DEV_TABLE)1075658752, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::readMB(CAN_message_t&)
+00008524  w    F .text.itcm	00000114 FlexCAN_T4<(CAN_DEV_TABLE)1075658752, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::fifo_filter_match(unsigned long)
+000055d4 g     F .text.itcm	000000a8 sendSectionStatus()
+6001dc8c g     F .text.code	00000034 mbedtls_ssl_reset_checksum
+60001e74 g     F .text.code	00000082 mbedtls_aes_crypt_cfb128
+60020c88 g     F .text.code	000000bc mbedtls_x509_serial_gets
+60005d6c g     F .text.code	000001cc mbedtls_mpi_gen_prime
+6000b3ec g     F .text.code	00000028 mbedtls_ecp_curve_info_from_grp_id
+60003ebc g     F .text.code	00000022 mbedtls_mpi_get_bit
+0001652c g     F .text.itcm	00000066 _fnet_ip4_getsockopt
+00008750  w    F .text.itcm	0000002c FlexCAN_T4<(CAN_DEV_TABLE)1075642368, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::struct2queueTx(CAN_message_t const&)
+60003fc8 g     F .text.code	0000006c mbedtls_mpi_read_binary
+6002207c g     F .text.code	00000094 mbedtls_x509_crt_verify_info
+0001c528 g     F .text.itcm	00000036 IPAddress::printTo(Print&) const
+6001cee4 g     F .text.code	00000078 mbedtls_ssl_set_hs_psk
+60016f60 g     F .text.code	000000d8 mbedtls_sha256_ret
+2001fec0 g     O .bss	00000004 sensorReading
+0001c398 g     F .text.itcm	00000004 HardwareSerial::write(unsigned char)
+60022110 g     F .text.code	00000012 mbedtls_x509_crt_check_key_usage
+600031d8 g     F .text.code	00000062 mbedtls_asn1_write_int
+60014d6c g     F .text.code	00000008 mbedtls_sha1_init
+20200010 g     O .bss.dma	00000004 EthernetClass::socket_addr
+6002b118 g     O .text.progmem	00000004 mbedtls_test_ca_key_ec_len
+2000c6c0 g     O NonCacheable	0000261c fnet_fec0_buf
+0001b9d4 g     F .text.itcm	000000e0 TwoWire::endTransmission(unsigned char)
+60014c50 g     F .text.code	0000011c mbedtls_rsa_validate_crt
+00020868 g     F .text.itcm	0000029c __ieee754_rem_pio2
+0001ced0 g     F .text.itcm	00000012 String::operator[](unsigned int) const
+00008c68 g     F .text.itcm	000002f0 sectionControlSetup()
+60007964 g     F .text.code	00000028 mbedtls_cipher_info_from_values
+60002b50 g     F .text.code	0000006a mbedtls_asn1_get_int
+6001db3c g     F .text.code	000000a8 mbedtls_ssl_free
+2000aeb8 g     O .data	00000008 KeyaPGN
+200006ac  w    O .data	00000024 vtable for FlexCAN_T4<(CAN_DEV_TABLE)1075642368, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>
+600214b0 g     F .text.code	0000004c mbedtls_x509_get_serial
+2001aa68 g     O .bss	00000004 EventResponder::lastInterrupt
+60026d6c g     O .text.progmem	00000da7 mbedtls_test_cas_pem
+6000866c g     F .text.code	00000052 mbedtls_ctr_drbg_seed_entropy_len
+0001d9a0 g     F .text.itcm	00000134 memcpy
+0002a43c g     F .text.itcm	00000180 __hexnan
+6001d738 g     F .text.code	0000008e mbedtls_ssl_handshake_free
+600161e8 g     F .text.code	00000034 mbedtls_sha1_starts
+00006b94 g     F .text.itcm	00000214 EthernetStart()
+60016228 g     F .text.code	00000004 mbedtls_sha1_process
+6001cfa4 g     F .text.code	0000003c mbedtls_ssl_conf_dh_param_bin
+00000d64 g     F .text.itcm	000002d0 BNO080::sendPacket(unsigned char, unsigned char)
+00011404 g     F .text.itcm	0000000c EthernetClass::timer_get_ms()
+60007914 g     F .text.code	0000002c mbedtls_cipher_info_from_string
+00001704  w    F .text.itcm	00000004 FlexCAN_T4<(CAN_DEV_TABLE)1075658752, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::getFirstTxBoxSize()
+60003750 g     F .text.code	000000d0 mbedtls_base64_self_test
+00029780 g     F .text.itcm	0000000c _cleanup_r
+0001199c g     F .text.itcm	0000003c EthernetClient::read(unsigned char*, unsigned int)
+00024a00 g     F .text.itcm	00001570 _svfprintf_r
+6001cd64 g     F .text.code	00000006 mbedtls_ssl_conf_dbg
+200200fc g     O .bss	00000004 systick_millis_count
+2000b2f0 g     O .data	00000004 AOGAutoSteerPort
+6000e9ec g     F .text.code	000000b8 mbedtls_hmac_drbg_random_with_add
+2000c1b8 g     O .data	00000024 fnet_udp_prot_if
+0001b998 g     F .text.itcm	0000003c TwoWire::wait_idle()
+00011920 g     F .text.itcm	0000001c EthernetClient::availableForWrite()
+000016f8  w    F .text.itcm	00000004 FlexCAN_T4<(CAN_DEV_TABLE)1075642368, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::getFirstTxBoxSize()
+000170d8 g     F .text.itcm	00000004 _fnet_malloc_max_netbuf
+00021b34 g     F .text.itcm	00000000 .hidden __aeabi_uldivmod
+20010240 g     O .bss	00000030 Eth_udpAutoSteer
+00014d38 g     F .text.itcm	0000014c _fnet_arp_input
+0002285c g     F .text.itcm	00000010 puts
+200201b8 g     O .bss	00000001 usb_configuration
+000097e8  w    F .text.itcm	0000002c FlexCAN_T4<(CAN_DEV_TABLE)1075675136, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::struct2queueTx(CAN_message_t const&)
+000011d4  w    F .text.itcm	00000004 CANListener::frameHandler(CAN_message_t&, int, unsigned char)
+0001300c g     F .text.itcm	00000080 fnet_cpu_isr_install
+0001f598 g     F .text.itcm	00000050 sm_align_pool
+60000000 g     O .text.headers	00000200 FlexSPI_NOR_Config
+000146ac g     F .text.itcm	00000054 fnet_link_init
+2001fbb8 g     O .bss	00000004 lastHydraulicTime
+200104d4 g     O .bss	00000200 GPStxbuffer
+00021f5c g     F .text.itcm	0000001c islower
+6001d31c g     F .text.code	0000004c mbedtls_ssl_get_max_frag_len
+20018bf8 g     O .bss	00000200 SerialImurxbuffer
+0000a37c  w    F .text.itcm	0000002c FlexCAN_T4<(CAN_DEV_TABLE)1075658752, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::struct2queueTx(CAN_message_t const&)
+2001fd04 g     O .bss	00000004 nmeaVtgTimer
+20010034 g     O .bss	00000200 Eth_NTRIP_packetBuffer
+2000c2c1 g     O .data	00000001 PGN_250_Size
+0002aff0 g     F .text.itcm	0000005c __ratio
+2002029c g     O .bss	00000004 fnet_netif_default
+2001fbac g     O .bss	00000004 keyaEncoderRaw
+200201bc g     O .bss	00000001 useTM171
+200010fc g     O .data	00000006 fnet_eth_null_addr
+00001080 g     F .text.itcm	0000000a BNO080::enableARVRStabilizedGameRotationVector(unsigned short)
+600304b4  w    O .text.progmem	00000018 usb_string_manufacturer_name
+0000506c g     F .text.itcm	00000140 SendNmea0183()
+6002add4 g     O .text.progmem	0000032d mbedtls_test_srv_crt_ec
+2000b304 g     O .data	00000004 GPGGA_FREQUENCY_HZ
+20020163 g     O .bss	00000001 KeyaCurrentSensorReading
+60018a04 g     F .text.code	00000014 mbedtls_ssl_cache_init
+0001709c g     F .text.itcm	00000010 _fnet_malloc
+60008c44 g     F .text.code	000004a4 mbedtls_des3_crypt_ecb
+000145fc g     F .text.itcm	00000040 fnet_service_register
+0002202c g     F .text.itcm	00000010 malloc
+0000a568 g     F .text.itcm	00000050 pressEnd()
+2001b514 g     O .bss	00000004 fPitch
+600074c8 g     F .text.code	0000006a mbedtls_ccm_star_auth_decrypt
+60030448 g     O .text.progmem	00000050 TwoWire::i2c1_hardware
+000170e8 g     F .text.itcm	00000028 _fnet_netif_drain
+0001e308  w    F .text.itcm	0000000a _fstat
+2000c2cd g     O .data	00000001 currentState
+2000bf78 g     O .data	00000004 emaRollAlpha
+0002a5bc g     F .text.itcm	0000001c iswspace
+0001760c g     F .text.itcm	00000034 fnet_netif_get_by_scope_id
+00000128  w    F .text.itcm	0000001e TwoWire::read()
+20200008 g     O .bss.dma	00000004 EthernetClass::socket_buf_len
+200002f8 g     O .data	000000c8 __mprec_tens
+6002376c g     F .text.code	000000ec usb_init
+60026d68 g     O .text.progmem	00000004 mbedtls_test_cas_pem_len
+20020164 g     O .bss	00000001 TM171DataSeen
+6000b43c g     F .text.code	00000028 mbedtls_ecp_curve_info_from_name
+200201c5 g     O .bss	00000001 workSwitch
+6001d3d4 g     F .text.code	00000008 mbedtls_ssl_config_init
+200102a0 g     O .bss	00000030 Eth_udpPAOGI
+2000bf8c g     O .data	00000008 endPress
+0000567c g     F .text.itcm	000000ac sendManualAutoStatus()
+00018ed8 g     F .text.itcm	00000010 fnet_memset_zero
+00017f8c g     F .text.itcm	0000005c fnet_socket_close
+00020c88 g     F .text.itcm	00000120 __kernel_cos
+00012048 g     F .text.itcm	00000130 EthernetServer::poll(void*)
+600018a4 g     F .text.code	00000120 mbedtls_aes_setkey_dec
+6000b4d4 g     F .text.code	00000062 mbedtls_ecp_group_free
+000114a4 g     F .text.itcm	00000260 EthernetClass::begin(unsigned char*, unsigned long, unsigned long)
+6001e124 g     F .text.code	00000034 mbedtls_ssl_update_handshake_status
+00006188 g     F .text.itcm	0000050c readBNO()
+6001d124 g     F .text.code	0000000a mbedtls_ssl_conf_max_version
+2001b0e4 g     O .bss	00000004 __malloc_top_pad
+00017110 g     F .text.itcm	00000024 fnet_netif_get_by_number
+60014318 g     F .text.code	0000010e mbedtls_rsa_copy
+00018f5c g     F .text.itcm	0000001a fnet_strcpy
+0002b920 g     F .text.itcm	0000003a __ssrefill_r
+2002034c g     O .bss	00000004 systick_safe_read
+2001aa5c g     O .bss	00000004 EthernetServer::tls_socket_ptr
+00015cbc g     F .text.itcm	00000018 _fnet_ip4_release
+00011204 g     F .text.itcm	00000004 ADS1115_lite::setSampleRate(unsigned char)
+0001b880 g     F .text.itcm	00000118 TwoWire::force_clock()
+00017368 g     F .text.itcm	00000016 fnet_netif_get_ip4_addr_type
+60013478 g     F .text.code	00000100 mbedtls_rsa_rsaes_pkcs1_v15_encrypt
+aaaaafff g       *ABS*	00000000 _flexram_bank_config
+6001703c g     F .text.code	00000204 mbedtls_sha256_self_test
+2000b2e8 g     O .data	00000000 .hidden __dso_handle
+0001d7b4 g     F .text.itcm	000000a8 eepromemu_flash_erase_sector
+00004354 g     F .text.itcm	00000084 BuildZDA0183()
+00021fd8 g     F .text.itcm	00000004 itoa
+000170ac g     F .text.itcm	00000020 _fnet_malloc_zero
+00004fbc g     F .text.itcm	00000060 checkMenuActivation()
+0002a5dc g     F .text.itcm	0000001c _localeconv_r
+60007464 g     F .text.code	00000036 mbedtls_ccm_encrypt_and_tag
+6000fe40 g     F .text.code	00000044 mbedtls_oid_get_attr_short_name
+0002b778 g     F .text.itcm	00000024 _strtoull_r
+00018418 g     F .text.itcm	00000110 fnet_socket_setopt
+00012ac8 g     F .text.itcm	0000001c EthernetClass::socketListen(unsigned char)
+6001d0dc g     F .text.code	00000040 mbedtls_ssl_conf_alpn_protocols
+0002aa24 g     F .text.itcm	00000012 __i2b
+00029afc g     F .text.itcm	00000304 __sfvwrite_r
+60002e44 g     F .text.code	00000032 mbedtls_asn1_get_alg_null
+00001700  w    F .text.itcm	00000004 FlexCAN_T4<(CAN_DEV_TABLE)1075658752, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::isFD()
+600068c8 g     F .text.code	000000c0 mbedtls_camellia_setkey_dec
+200201c0 g     O .bss	00000001 vgForcedOnLo
+20000000 g       .data	00000000 _sdata
+6003051c g     O .text.progmem	0000004b usb_config_descriptor_480
+00021b64 g     F .text.itcm	000002e2 .hidden __udivmoddi4
+0001ccb8 g     F .text.itcm	0000002a String::reserve(unsigned int)
+6002122c g     F .text.code	00000284 mbedtls_x509_get_time
+60016ec4 g     F .text.code	0000008c mbedtls_sha256_starts
+00022c9c g     F .text.itcm	00000024 _sbrk_r
+600286e0 g     O .text.progmem	00000004 mbedtls_test_srv_key_rsa_len
+0001873c g     F .text.itcm	000000c8 fnet_socket
+2000c234 g     O .data	00000004 mbedtls_test_srv_crt
+60016f50 g     F .text.code	00000006 mbedtls_sha256_update
+60023140 g     F .text.code	00000002 startup_default_early_hook
+60003f6c g     F .text.code	0000004e mbedtls_mpi_bitlen
+00012508  w    F .text.itcm	00000004 EthernetUDP::remotePort()
+6000a9f0 g     F .text.code	00000004 mbedtls_ecdsa_free
+00018dc4 g     F .text.itcm	00000102 fnet_memcpy
+20020179 g     O .bss	00000001 EthernetClass::link_status
+60001428 g     F .text.code	0000022c ResetHandler
+0001f31c g     F .text.itcm	00000020 usb_serial_getchar
+60012d8c g     F .text.code	0000004c mbedtls_rsa_check_pubkey
+0001666c g     F .text.itcm	0000004c _fnet_isr_handler
+20020360 g     O .bss	00000008 usb_cdc_line_coding
+6002dbc0 g     O .text.progmem	00000030 mbedtls_sha512_info
+20020152 g     O .bss	00000002 keyaEncPrev
+000171b4 g     F .text.itcm	00000030 fnet_netif_is_initialized
+0001370c g     F .text.itcm	00000024 _fnet_dhcp_add_option
+6002b288 g     O .text.progmem	00000004 mbedtls_test_ca_crt_ec_len
+0001d50c g     F .text.itcm	0000000a digitalWrite
+00012b58 g     F .text.itcm	0000008c EthernetClass::socketRecv(unsigned char, unsigned char*, short)
+2001aa70 g     O .bss	00000004 EventResponder::lastYield
+60017248 g     F .text.code	0000000a mbedtls_sha512_free
+0002b138 g     F .text.itcm	0000002c _read_r
+00011b50 g     F .text.itcm	000000e0 EthernetClient::connectPoll()
+6000faa0 g     F .text.code	00000006 mbedtls_md5_update
+0000242c  w    F .text.itcm	0000001c Print::write(char const*)
+600208fc g     F .text.code	00000114 mbedtls_ssl_parse_finished
+60010004 g     F .text.code	00000044 mbedtls_oid_get_md_alg
+00018f34 g     F .text.itcm	00000028 fnet_strnlen
+00018aa8 g     F .text.itcm	00000016 fnet_socket_addr_is_unspecified
+6000c4f0 g     F .text.code	000000c8 mbedtls_ecp_check_pub_priv
+00021f78 g     F .text.itcm	00000012 isspace
+600046dc g     F .text.code	00000106 mbedtls_mpi_mul_mpi
+0002bbf0 g     F .text.itcm	00000084 _fclose_r
+00014a60 g     F .text.itcm	00000020 fnet_tls_socket_close
+000043d8 g     F .text.itcm	00000108 saveConfigToEEPROM()
+20020350 g     O .bss	00000010 extmem_smalloc_pool
+2000c194 g     O .data	00000024 fnet_tcp_prot_if
+2001b0dc g     O .bss	00000004 __malloc_max_sbrked_mem
+000162a4 g     F .text.itcm	00000280 _fnet_ip4_output
+2002018a g     O .bss	00000001 engageCAN
+00017038 g     F .text.itcm	00000036 _fnet_netbuf_queue_del
+6000b590 g     F .text.code	0000002a mbedtls_ecp_set_zero
+200010f4 g     O .data	00000006 fnet_eth_broadcast
+0001d524 g     F .text.itcm	00000080 pinMode
+60009fa4 g     F .text.code	0000005c mbedtls_dhm_free
+00018d8c g     F .text.itcm	0000001c _fnet_stack_mutex_lock
+0001c7f8 g     F .text.itcm	00000174 Print::printFloat(double, unsigned char)
+00021428 g     F .text.itcm	000000b0 __kernel_sin
+60007fe4 g     F .text.code	00000088 mbedtls_cipher_auth_decrypt
+00025f70 g     F .text.itcm	00000e7a __ssvfscanf_r
+000126e4 g     F .text.itcm	00000050 EthernetUDP::beginMulticast(IPAddress, unsigned short)
+0001684c g     F .text.itcm	00000014 fnet_isr_init
+00012c18 g     F .text.itcm	0000001c EthernetClass::socketPeek(unsigned char)
+00002e48 g     F .text.itcm	000000d4 calcSteeringPID()
+60022f74 g     F .text.code	0000007c TwoWire::setSDA(unsigned char)
+6001e200 g     F .text.code	000005b8 mbedtls_ssl_write_record
+2000b720 g     O .data	00000140 Wire2
+6002084c g     F .text.code	000000b0 mbedtls_ssl_parse_change_cipher_spec
+60003bb0 g     F .text.code	0000000e mbedtls_mpi_init
+2000c248 g     O .data	00000004 portDestination
+600091a0 g     F .text.code	00000368 mbedtls_des_setkey
+2001fdc0 g     O .bss	00000017 relayState
+6006b400 g     O .text.csf	00000c00 hab_csf
+60011250 g     F .text.code	000001b4 mbedtls_pkcs12_pbe
+60003f30 g     F .text.code	0000003c mbedtls_mpi_lsb
+00018528 g     F .text.itcm	000001bc fnet_socket_getopt
+0000d050  w    F .text.itcm	000000d8 FlexCAN_T4<(CAN_DEV_TABLE)1075675136, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::readFIFO(CAN_message_t&)
+20280000 g       .text.csf	00000000 _heap_end
+6000ffcc g     F .text.code	00000038 mbedtls_oid_get_oid_by_sig_alg
+20200014 g     O .bss.dma	00000004 EthernetClass::socket_buf_index
+0002ae64 g     F .text.itcm	000000d0 __b2d
+000169f8 g     F .text.itcm	00000098 _fnet_netbuf_new
+60007994 g     F .text.code	00000020 mbedtls_cipher_free
+0002bee4 g       .ARM.exidx	00000000 __exidx_start
+70000000 g       .bss.extram	00000000 _extram_end
+0000ab48  w    F .text.itcm	0000027c FlexCAN_T4<(CAN_DEV_TABLE)1075642368, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::readMB(CAN_message_t&)
+00006694 g     F .text.itcm	0000006c CalculateChecksum()
+000170cc g     F .text.itcm	0000000c _fnet_malloc_max
+00017320 g     F .text.itcm	0000000c _fnet_netif_get_default
+60012b2c g     F .text.code	000000d8 mbedtls_rsa_export
+600121b0 g     F .text.code	00000248 mbedtls_pk_parse_key
+0001e314  w    F .text.itcm	00000004 _isatty
+00012518 g     F .text.itcm	00000018 EthernetUDP::write(unsigned char)
+2000c2cb g     O .data	00000001 __fdlib_version
+2000c21c g     O .data	00000010 manualInputMap
+2001aa64 g     O .bss	00000004 EventResponder::firstYield
+6000fd30 g     F .text.code	000000cc mbedtls_oid_get_numeric_string
+00011250 g     F .text.itcm	00000070 ADS1115_lite::getConversion()
+2001fed4 g     O .bss	00000004 speedPulseUpdateTimer
+2000c2cc g     O .data	00000001 autoModeIsOn
+6000e904 g     F .text.code	00000076 mbedtls_hmac_drbg_reseed
+00000020 g     F .text.itcm	00000020 flash_sector_not_erased
+20000d38 g     O .data	00000004 _global_impure_ptr
+00016d58 g     F .text.itcm	00000044 _fnet_netbuf_free_chain
+6001ed08 g     F .text.code	0000000e mbedtls_ssl_pk_alg_from_sig
+2001fbc4 g     O .bss	00000004 lastpushbutton
+000140b4 g     F .text.itcm	00000028 fnet_dhcp_cln_get_options
+60013708 g     F .text.code	0000015c mbedtls_rsa_rsaes_pkcs1_v15_decrypt
+000228bc g     F .text.itcm	000003de _realloc_r
+00000000  w      *UND*	00000000 ext_output3(CAN_message_t const&)
+00021ef8 g     F .text.itcm	00000050 __libc_init_array
+2001fed8 g     O .bss	00000004 steerAngleActual
+0001db28 g     F .text.itcm	00000350 dtostrf
+20020191 g     O .bss	00000001 imuTrigger
+0000011c  w    F .text.itcm	0000000c TwoWire::available()
+00011e00  w    F .text.itcm	0000006c EthernetClient::operator!=(EthernetClient const&)
+2002019b g     O .bss	00000001 nmeaoutput
+600108b8 g     F .text.code	0000001e mbedtls_pk_free
+2001b09c  w    O .bss	00000004 FlexCAN_T4<(CAN_DEV_TABLE)1075675136, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::flexcan_interrupt()::last_esr1
+6001889c g     F .text.code	00000168 mbedtls_sha512_self_test
+60012d88 g     F .text.code	00000004 mbedtls_rsa_get_len
+00011a98 g     F .text.itcm	000000b8 EthernetClient::connect(IPAddress, unsigned short)
+00016e88 g     F .text.itcm	0000015e _fnet_netbuf_cut_center
+0001cebc g     F .text.itcm	00000012 String::startsWith(String const&) const
+60010bd0 g     F .text.code	00000014 mbedtls_pk_get_name
+0000ef3c  w    F .text.itcm	000001a8 FlexCAN_T4<(CAN_DEV_TABLE)1075675136, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::events()
+0001261c g     F .text.itcm	0000000a EthernetUDP::endPacket(unsigned int)
+20000b34 g     O .data	00000100 __hexdig
+60002000 g     F .text.code	000004dc mbedtls_internal_aes_decrypt
+000172b8 g     F .text.itcm	0000001e fnet_netif_set_ip4_addr
+20010234 g     O .bss	00000008 Eth_ipDestination
+0002bd0c g     F .text.itcm	00000026 _fputwc_r
+600045dc g     F .text.code	0000004e mbedtls_mpi_add_mpi
+200002d0 g     O .data	00000028 __mprec_bigtens
+00011cd0  w    F .text.itcm	00000064 EthernetClient::operator!=(bool)
+0002a8f0 g     F .text.itcm	00000098 __s2b
+0000808c  w    F .text.itcm	00000088 FlexCAN_T4<(CAN_DEV_TABLE)1075675136, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::writeTxMailbox(unsigned char, CAN_message_t const&)
+0001739c g     F .text.itcm	00000030 _fnet_netif_get_hw_addr
+00015bb4 g     F .text.itcm	00000044 _fnet_ip4_route
+0001bab4 g     F .text.itcm	00000120 TwoWire::requestFrom(unsigned char, unsigned char, unsigned char)
+60018898 g     F .text.code	00000004 mbedtls_sha512
+600221bc g     F .text.code	00000410 mbedtls_x509_crt_verify_with_profile
+0001ece4  w    F .text.itcm	00000004 usb_serial_class::clear()
+6001d1b0 g     F .text.code	0000000e mbedtls_ssl_conf_truncated_hmac
+0001e2cc g     F .text.itcm	00000030 _sbrk
+6005c460 g       *ABS*	00000000 _sdataload
+0002acb8 g     F .text.itcm	00000042 __mcmp
+6001ce00 g     F .text.code	00000006 mbedtls_ssl_conf_ca_chain
+6000faac g     F .text.code	00000004 mbedtls_md5_process
+00015c44 g     F .text.itcm	00000034 _fnet_ip4_input
+60003190 g     F .text.code	00000048 mbedtls_asn1_write_bool
+2000b9a0 g     O .data	00000004 __brkval
+200201b7 g     O .bss	00000001 usb_cdc_line_rtsdtr
+6000e814 g     F .text.code	00000004 mbedtls_hmac_drbg_set_entropy_len
+2000c170 g     O .data	00000024 fnet_raw_prot_if
+00000040 g     F .text.itcm	00000080 flash_move
+6000e810 g     F .text.code	00000004 mbedtls_hmac_drbg_set_prediction_resistance
+200201aa g     O .bss	00000001 relay
+600238ac g     F .text.code	00000000 _init
+00011200 g     F .text.itcm	00000004 ADS1115_lite::setMux(unsigned short)
+6000fec8 g     F .text.code	00000044 mbedtls_oid_get_oid_by_pk_alg
+0001f058 g     F .text.itcm	00000002 usb_serial_reset
+60006988 g     F .text.code	00000190 mbedtls_camellia_crypt_ecb
+60010b0c g     F .text.code	0000002c mbedtls_pk_decrypt
+60009690 g     F .text.code	00000020 mbedtls_des3_set3key_dec
+00016794 g     F .text.itcm	00000010 fnet_isr_lock
+6000dd3c g     F .text.code	0000015e mbedtls_gcm_setkey
+2002019c g     O .bss	00000001 offHi
+60022db4 g     F .text.code	00000100 mbedtls_x509_crt_parse
+60029244 g     O .text.progmem	00000004 mbedtls_test_ca_pwd_rsa_len
+6001cdec g     F .text.code	0000000e mbedtls_ssl_conf_ciphersuites_for_version
+6000c4a4 g     F .text.code	0000001a mbedtls_ecp_gen_keypair
+20020197 g     O .bss	00000001 keyaEncInitDone
+2000c2ce g     O .data	00000001 mainByte
+0001cca8 g     F .text.itcm	0000000e String::~String()
+6001cd18 g     F .text.code	0000000a mbedtls_ssl_init
+60003018 g     F .text.code	00000078 mbedtls_asn1_write_mpi
+00012628 g     F .text.itcm	00000018 EthernetUDP::write(unsigned char const*, unsigned int)
+000249d4 g     F .text.itcm	0000002c strtol
+6001ecf0 g     F .text.code	00000018 mbedtls_ssl_sig_from_pk_alg
+2000bf2c g     O .data	00000004 asciiHex
+20000718 g     O .data	00000058 vtable for EthernetUDP
+0000b678 g     F .text.itcm	000000f0 sectionControlLoop()
+2000bf24 g     O .data	00000008 aogConfig
+00011728 g     F .text.itcm	0000001c EthernetClass::localIP()
+0001d85c g     F .text.itcm	00000114 eeprom_write_byte
+6000462c g     F .text.code	0000004e mbedtls_mpi_sub_mpi
+20001104 g     O .data	00000038 fnet_fec_api
+2000b358 g     O .data	0000000e PGN_253
+6001d260 g     F .text.code	00000014 mbedtls_ssl_get_verify_result
+00011d34  w    F .text.itcm	00000068 EthernetClient::operator==(bool)
+2000c2c6 g     O .data	00000001 SEND_GPZDA
+00007de4 g     F .text.itcm	00000220 CAN_Setup()
+6001ce08 g     F .text.code	00000004 mbedtls_ssl_conf_own_cert
+0001c51c g     F .text.itcm	0000000c IRQHandler_Serial8
+0001cd50 g     F .text.itcm	0000001e String::String(String const&)
+6001d0d4 g     F .text.code	00000006 mbedtls_ssl_conf_sni
+0000733c  w    F .text.itcm	00000370 FlexCAN_T4<(CAN_DEV_TABLE)1075675136, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::begin()
+000003b8 g     F .text.itcm	00000254 BNO080::parseInputReport()
+2000c214 g     O .data	00000006 mac
+6000ee50 g     F .text.code	00000006 mbedtls_md_get_name
+600304d0 g     O .text.progmem	0000004b usb_config_descriptor_12
+600226d0 g     F .text.code	000006e4 mbedtls_x509_crt_parse_der
+6001cd6c g     F .text.code	00000012 mbedtls_ssl_set_bio
+00020da8 g     F .text.itcm	0000067c __kernel_rem_pio2
+20000870 g     O .data	00000024 vtable for TwoWire
+00023988 g     F .text.itcm	00000e70 _strtod_l
+0002a40c g     F .text.itcm	00000030 __match
+60013e28 g     F .text.code	000001c8 mbedtls_rsa_rsassa_pss_verify_ext
+6001d02c g     F .text.code	00000004 mbedtls_ssl_conf_sig_hashes
+00017c7c g     F .text.itcm	000000f8 _fnet_socket_lookup
+200203a0 g       .bss	00000000 _ebss
+60009da8 g     F .text.code	000001fc mbedtls_dhm_calc_secret
+20020190 g     O .bss	00000001 hydLift
+2000b378 g     O .data	00000060 Serial3
+600086c0 g     F .text.code	00000014 mbedtls_ctr_drbg_seed
+00014078 g     F .text.itcm	00000006 fnet_dhcp_cln_is_enabled
+000166b8 g     F .text.itcm	00000044 _fnet_isr_vector_init
+00021830 g     F .text.itcm	0000011c rint
+6000a2cc g     F .text.code	0000004c mbedtls_ecdh_get_params
+00017bd0 g     F .text.itcm	00000028 _fnet_socket_list_del
+60002bbc g     F .text.code	00000062 mbedtls_asn1_get_bitstring
+000016ec  w    F .text.itcm	00000004 FlexCAN_T4<(CAN_DEV_TABLE)1075675136, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::getFirstTxBoxSize()
+00005ef0 g     F .text.itcm	00000294 azMenuLoop()
+2000b2ec g     O .data	00000004 ANTENNA_HEIGHT_M
+00011724 g     F .text.itcm	00000004 EthernetClass::hardwareStatus()
+600230ac g     F .text.code	0000003c TwoWire::configSCLpin(unsigned char)
+6001e96c g     F .text.code	0000009c mbedtls_ssl_write
+00017134 g     F .text.itcm	00000030 _fnet_netif_get_by_sockaddr
+600033cc g     F .text.code	000000b4 mbedtls_asn1_store_named_data
+000168a4 g     F .text.itcm	0000007c _fnet_mempool_free
+60020d44 g     F .text.code	00000004 mbedtls_x509_time_is_past
+000180b4 g     F .text.itcm	00000108 fnet_socket_accept
+600100d0 g     F .text.code	00000044 mbedtls_oid_get_oid_by_md
+6000de9c g     F .text.code	0000018a mbedtls_gcm_starts
+0001bd8c g     F .text.itcm	00000020 HardwareSerial::availableForWrite()
+2001b094  w    O .bss	00000004 FlexCAN_T4<(CAN_DEV_TABLE)1075642368, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::flexcan_interrupt()::last_esr1
+0001cdb0 g     F .text.itcm	00000070 String::append(char const*, unsigned int)
+0000301c g     F .text.itcm	000002bc isoTractorWorkSwitch(unsigned char)
+000171e4 g     F .text.itcm	000000d4 _fnet_netif_set_ip4_addr
+0001b1ec g     F .text.itcm	0000000c fnet_timer_get_ms
+0002a988 g     F .text.itcm	00000040 __hi0bits
+2001b924 g     O .bss	00000006 imuYawRate
+60029248 g     O .text.progmem	0000000d mbedtls_test_ca_pwd_rsa
+0001434c g     F .text.itcm	00000096 _fnet_dns_get_rr_name
+200102d0 g     O .bss	00000001 Ethernet
+600136c8 g     F .text.code	00000040 mbedtls_rsa_pkcs1_encrypt
+60013a60 g     F .text.code	000000f0 mbedtls_rsa_rsassa_pkcs1_v15_sign
+200201af g     O .bss	00000001 sectionout
+0001bc94 g     F .text.itcm	0000000c lpi2c3_isr()
+6000fdfc g     F .text.code	00000044 mbedtls_oid_get_x509_ext_type
+000076ac  w    F .text.itcm	000001f4 FlexCAN_T4<(CAN_DEV_TABLE)1075658752, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::enableFIFO(bool)
+00021e64 g     F .text.itcm	00000010 calloc
+6000bb5c g     F .text.code	00000074 mbedtls_ecp_point_read_binary
+00012b44 g     F .text.itcm	00000014 EthernetClass::socketDisconnect(unsigned char)
+00006da8  w    F .text.itcm	00000368 FlexCAN_T4<(CAN_DEV_TABLE)1075642368, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::begin()
+20203080 g       .bss.dma	00000000 _heap_start
+0001141c g     F .text.itcm	00000070 EthernetClass::link_callback(void*, fnet_bool_t, void*)
+2000c294 g     O .data	00000010 steerSettings
+6001d284 g     F .text.code	00000048 mbedtls_ssl_get_version
+000189fc g     F .text.itcm	00000078 _fnet_socket_buffer_read_address
+00018fe0 g     F .text.itcm	00000024 fnet_rand
+000176c0 g     F .text.itcm	0000003c _fnet_prot_release
+0000154c  w    F .text.itcm	00000198 FlexCAN_T4<(CAN_DEV_TABLE)1075658752, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::setBaudRate(unsigned long, FLEXCAN_RXTX)
+2000121c g     O .data	00000004 mbedtls_test_srv_key_len
+000126c0 g     F .text.itcm	00000024 EthernetUDP::peek()
+00024818 g     F .text.itcm	00000024 strtod
+60007404 g     F .text.code	0000004a mbedtls_ccm_setkey
+60010764 g     F .text.code	00000026 mbedtls_pem_free
+6000323c g     F .text.code	0000005a mbedtls_asn1_write_printable_string
+2001b8f8 g     O .bss	00000004 gpsReadyTime
+600084d4 g     F .text.code	0000008a mbedtls_ctr_drbg_reseed
+6001d368 g     F .text.code	0000000a mbedtls_ssl_get_peer_cert
+00017fe8 g     F .text.itcm	00000050 fnet_socket_shutdown
+00015170 g     F .text.itcm	0000002e _fnet_checksum_pseudo_netbuf_start
+600303a8 g     O .text.progmem	00000050 TwoWire::i2c4_hardware
+0001cce4 g     F .text.itcm	00000042 String::copy(char const*, unsigned int)
+200201a6 g     O .bss	00000001 pulseCount
+00005788 g     F .text.itcm	0000004c GoodCRC(unsigned char*, unsigned char)
+60001ef8 g     F .text.code	00000094 mbedtls_aes_crypt_cfb8
+60003e84 g     F .text.code	00000038 mbedtls_mpi_lset
+6000f0f4 g     F .text.code	0000000a mbedtls_md5_free
+0002b0f4 g     F .text.itcm	00000042 _putc_r
+6001078c g     F .text.code	00000108 mbedtls_pem_write_buffer
+0001ff00 g     F .text.itcm	000001dc __ieee754_atan2
+6001cd54 g     F .text.code	00000006 mbedtls_ssl_conf_verify
+000111fc g     F .text.itcm	00000004 ADS1115_lite::setGain(unsigned short)
+00000006 g       *ABS*	00000000 _itcm_block_count
+60018ce0 g     F .text.code	00000016 mbedtls_ssl_get_ciphersuite_sig_alg
+000086e8  w    F .text.itcm	00000068 Circular_Buffer<unsigned char, (unsigned short)256, (unsigned short)24>::write(unsigned char const*, unsigned short)
+0001c2c4 g     F .text.itcm	000000d2 HardwareSerial::write9bit(unsigned long)
+60007e68 g     F .text.code	0000003c mbedtls_cipher_write_tag
+00021e4c g     F .text.itcm	00000006 atof
+00018378 g     F .text.itcm	00000012 fnet_socket_recv
+2000bf84 g     O .data	00000008 endLift
+60021558 g     F .text.code	000000c4 mbedtls_x509_sig_alg_gets
+200201e0 g     O .bss	00000020 endpoint0_transfer_data
+6001aa7c g     F .text.code	00000008 mbedtls_ssl_conf_dtls_cookies
+00010da0 g     F .text.itcm	000000d8 parse_hex_line(char const*, char*, unsigned int*, unsigned int*, unsigned int*)
+2001b918 g     O .bss	00000006 imuRoll
+0001de78 g     F .text.itcm	000002b8 pwm_init
+2000bf34 g     O .data	00000028 azParams
+00014e84 g     F .text.itcm	000000a4 _fnet_arp_send_request
+000125a0 g     F .text.itcm	00000060 EthernetUDP::beginPacket(char const*, unsigned short)
+60010048 g     F .text.code	00000044 mbedtls_oid_get_md_hmac
+00012554 g     F .text.itcm	0000004c EthernetUDP::begin(unsigned short)
+6000ba84 g     F .text.code	0000002e mbedtls_ecp_point_read_string
+000175e8 g     F .text.itcm	00000010 _fnet_netif_signal_ip4_addr_conflict
+0000a518 g     F .text.itcm	00000050 liftGo()
+20020183 g     O .bss	00000001 bno08xAddress
+60012e7c g     F .text.code	0000008c mbedtls_rsa_public
+2000b348 g     O .data	0000000e PGN_250
+2002018f g     O .bss	00000001 guidanceStatusChanged
+00014940 g     F .text.itcm	00000056 fnet_tls_set_ca_certificate
+0000c5a8  w    F .text.itcm	00000720 FlexCAN_T4<(CAN_DEV_TABLE)1075642368, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::flexcan_interrupt()
+0001be64 g     F .text.itcm	0000001a HardwareSerial::flush()
+6000a9b0 g     F .text.code	0000003c mbedtls_ecdsa_from_keypair
+000078a0  w    F .text.itcm	000001f0 FlexCAN_T4<(CAN_DEV_TABLE)1075658752, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::begin()
+00002b48  w    F .text.itcm	000000f4 UdpHexStream::available()
+2000c2c2 g     O .data	00000001 PGN_253_Size
+00005b60 g     F .text.itcm	0000026c azMenuPrint()
+00008a98 g     F .text.itcm	00000034 updateAllCANRelays(unsigned char, unsigned char)
+20018ffc g     O .bss	00000004 TemperatureV
+00015438 g     F .text.itcm	00000044 _fnet_eth_multicast_join_ip4
+0001cca8 g     F .text.itcm	0000000e String::~String()
+6001eef4 g     F .text.code	00000134 mbedtls_ssl_write_finished
+6000c4c0 g     F .text.code	0000002e mbedtls_ecp_gen_key
+600109dc g     F .text.code	000000c8 mbedtls_pk_verify_ext
+600073fc g     F .text.code	00000008 mbedtls_ccm_init
+600235ec g     F .text.code	00000064 usb_pll_start
+2000c24c g     O .data	00000004 portMy
+0002ab68 g     F .text.itcm	000000a0 __pow5mult
+200201a8 g     O .bss	00000001 raiseTimer
+0001bca0 g     F .text.itcm	0000000c lpi2c4_isr()
+0000d3a4  w    F .text.itcm	00000720 FlexCAN_T4<(CAN_DEV_TABLE)1075675136, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::flexcan_interrupt()
+60004e08 g     F .text.code	0000002e mbedtls_mpi_div_int
+00016860 g     F .text.itcm	0000003a _fnet_mempool_init
+200006f4  w    O .data	00000024 vtable for FlexCAN_T4<(CAN_DEV_TABLE)1075675136, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>
+60014a50 g     F .text.code	00000200 mbedtls_rsa_validate_params
+200201ab g     O .bss	00000001 relayHi
+6001f668 g     F .text.code	000000dc mbedtls_ssl_dtls_replay_check
+0000a4c8 g     F .text.itcm	00000050 pressGo()
+60028d90 g     O .text.progmem	00000004 mbedtls_test_srv_crt_rsa_len
+0000de4c  w    F .text.itcm	000000d8 FlexCAN_T4<(CAN_DEV_TABLE)1075658752, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::readFIFO(CAN_message_t&)
+60007450 g     F .text.code	00000014 mbedtls_ccm_free
+00017b84 g     F .text.itcm	00000014 _fnet_socket_init
+00014f28 g     F .text.itcm	0000009c _fnet_arp_resolve
+20018bf4 g     O .bss	00000004 RollV
+60007a0c g     F .text.code	00000048 mbedtls_cipher_setkey
+000111d0 g     F .text.itcm	0000002c ADS1115_lite::ADS1115_lite(unsigned char)
+000135fc g     F .text.itcm	00000094 fnet_fec_multicast_join
+000049e0 g     F .text.itcm	000005dc processMenu()
+60018844 g     F .text.code	00000004 mbedtls_sha512_process
+000159c8 g     F .text.itcm	0000004c _fnet_ip_queue_append
+00000000  w      *UND*	00000000 __deregister_frame_info
+6001d6e0 g     F .text.code	0000001c mbedtls_ssl_sig_hash_set_add
+20020200 g     O .bss	00000020 endpoint0_transfer_ack
+20020368 g     O .bss	00000004 usb_cdc_line_rtsdtr_millis
+60010960 g     F .text.code	00000010 mbedtls_pk_get_bitlen
+0001ec3c g     F .text.itcm	00000028 usb_transmit
+6002b11c g     O .text.progmem	0000016a mbedtls_test_ca_key_ec
+60018cb4 g     F .text.code	0000002c mbedtls_ssl_get_ciphersuite_sig_pk_alg
+00017020 g     F .text.itcm	00000016 _fnet_netbuf_queue_add
+00016b1c g     F .text.itcm	00000034 _fnet_netbuf_free
+2001fdec g     O .bss	00000003 rmcMagEW
+00003de0 g     F .text.itcm	0000004c BuildChecksum0183(char*)
+0001bd6c g     F .text.itcm	00000020 systick_isr
+00018ac0 g     F .text.itcm	0000000c fnet_socket_addr_are_equal
+600049c0 g     F .text.code	0000001c mbedtls_mpi_mul_int
+6001d6cc g     F .text.code	00000014 mbedtls_ssl_sig_hash_set_find
+60005120 g     F .text.code	0000039a mbedtls_mpi_exp_mod
+00018d30 g     F .text.itcm	0000000e fnet_poll
+0001732c g     F .text.itcm	00000014 fnet_netif_get_ip4_addr
+6001d028 g     F .text.code	00000004 mbedtls_ssl_conf_curves
+60003d84 g     F .text.code	0000007e mbedtls_mpi_safe_cond_assign
+00018c44 g     F .text.itcm	000000ec fnet_init
+00021fa8 g     F .text.itcm	0000002e __itoa
+000154d4 g     F .text.itcm	0000003a _fnet_eth_is_connected
+2000b368 g     O .data	00000010 Serial
+6000166c g     F .text.code	00000238 mbedtls_aes_setkey_enc
+2001fbf8 g     O .bss	00000064 nmea
+200201be g     O .bss	00000001 vgAllOffTimerActive
+2000b310 g     O .data	00000004 GPRMC_INTERVAL_MS
+60016d90 g     F .text.code	00000132 mbedtls_sha256_finish_ret
+00017dd0 g     F .text.itcm	0000003c _fnet_socket_copy
+20020181 g     O .bss	00000001 bitState
+60007b74 g     F .text.code	000001f4 mbedtls_cipher_update
+6000b3a8 g     F .text.code	00000008 mbedtls_ecp_curve_list
+6000ed80 g     F .text.code	0000000a mbedtls_md_init
+60009b34 g     F .text.code	00000138 mbedtls_dhm_make_params
+0001cd8c g     F .text.itcm	0000000e String::operator=(String const&)
+000175f8 g     F .text.itcm	00000014 fnet_netif_get_scope_id
+20000824 g     O .data	00000024 vtable for HardwareSerial
+200006d0  w    O .data	00000024 vtable for FlexCAN_T4<(CAN_DEV_TABLE)1075658752, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>
+00015c78 g     F .text.itcm	00000044 _fnet_ip4_drain
+0001ed04  w    F .text.itcm	00000006 usb_serial_class::write(unsigned char)
+60018d24 g     F .text.code	00000038 mbedtls_ssl_get_ciphersuite_name
+60023140  w    F .text.code	00000002 startup_early_hook
+60010158 g     F .text.code	00000050 mbedtls_oid_get_pkcs12_pbe_alg
+0001fc98 g     F .text.itcm	00000264 __ieee754_asin
+2001fedc g     O .bss	00000004 steerAngleError
+6000f10c g     F .text.code	00000030 mbedtls_md5_starts_ret
+6000f99c g     F .text.code	000000d8 mbedtls_md5_finish_ret
+20020185 g     O .bss	00000001 canInputStates
+0001f250 g     F .text.itcm	00000044 usb_serial_peekchar
+60012618 g     F .text.code	00000010 mbedtls_platform_zeroize
+2001fd10 g     O .bss	00000004 pValue
+0001c504 g     F .text.itcm	0000000c IRQHandler_Serial3
+600162a0 g     F .text.code	00000118 mbedtls_sha1_self_test
+00011a04 g     F .text.itcm	00000030 EthernetClient::peek()
+0001f678 g     F .text.itcm	000000a0 cos
+6000c40c g     F .text.code	00000098 mbedtls_ecp_gen_keypair_base
+600041a4 g     F .text.code	000000c0 mbedtls_mpi_cmp_abs
+60010980 g     F .text.code	0000005c mbedtls_pk_verify
+00010cac g     F .text.itcm	0000006a read_ascii_line(Stream*, char*, int)
+00029888 g     F .text.itcm	00000002 __sfp_lock_acquire
+0002a770 g     F .text.itcm	00000000 memchr
+000176fc g     F .text.itcm	00000044 _fnet_prot_find
+0000d128  w    F .text.itcm	0000027c FlexCAN_T4<(CAN_DEV_TABLE)1075675136, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::readMB(CAN_message_t&)
+60012e40 g     F .text.code	0000003c mbedtls_rsa_check_pub_priv
+00008474  w    F .text.itcm	000000ae FlexCAN_T4<(CAN_DEV_TABLE)1075675136, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::filter_match(FLEXCAN_MAILBOX, unsigned long)
+0001d0b0 g     F .text.itcm	000002c4 set_arm_clock
+60005f38 g     F .text.code	00000444 mbedtls_mpi_self_test
+200200f8 g     O .bss	00000004 systick_cycle_count
+000013b4  w    F .text.itcm	00000198 FlexCAN_T4<(CAN_DEV_TABLE)1075675136, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::setBaudRate(unsigned long, FLEXCAN_RXTX)
+2000c2a4 g     O .data	00000016 usb_string_serial_number_default
+000016f4  w    F .text.itcm	00000004 FlexCAN_T4<(CAN_DEV_TABLE)1075642368, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::isFD()
+000117b4  w    F .text.itcm	00000004 EthernetClient::setConnectionTimeout(unsigned short)
+00010d18 g     F .text.itcm	00000086 process_hex_record(hex_info_t*)
+0002992c g     F .text.itcm	000001d0 _free_r
+000173cc g     F .text.itcm	00000020 fnet_netif_get_hw_addr
+6002b28c g     O .text.progmem	00000373 mbedtls_test_ca_crt_ec
+00012dec g     F .text.itcm	00000084 EthernetClass::socketSendUDP(unsigned char, unsigned int)
+00021ff4 g     F .text.itcm	0000001c __locale_mb_cur_max
+6001edb8 g     F .text.code	00000026 mbedtls_ssl_check_sig_hash
+6000d8cc g     F .text.code	00000020 mbedtls_entropy_free
+00013000 g     F .text.itcm	0000000c fnet_cpu_isr
+2001b138 g     O .bss	00000134 bno08x
+600032f4 g     F .text.code	0000007a mbedtls_asn1_write_bitstring
+6000b4b4 g     F .text.code	00000020 mbedtls_ecp_point_free
+6001e814 g     F .text.code	00000034 mbedtls_ssl_send_alert_message
+60018838 g     F .text.code	00000006 mbedtls_sha512_update
+0001ecf4  w    F .text.itcm	00000004 usb_serial_class::flush()
+00013f8c g     F .text.itcm	000000dc fnet_dhcp_cln_init
+6001d678 g     F .text.code	00000034 mbedtls_ssl_set_session
+2000b994 g     O .data	00000008 EthernetClass::_fnet_poll
+0002b89c g     F .text.itcm	00000082 _sungetc_r
+000113fc g     F .text.itcm	00000004 EthernetClass::teensy_mutex_init(void**)
+600079b4 g     F .text.code	00000058 mbedtls_cipher_setup
+60004444 g     F .text.code	00000030 mbedtls_mpi_cmp_int
+2001fbb0 g     O .bss	00000004 keyaZeroTicks
+2000bf18 g     O .data	00000004 __malloc_sbrk_base
+0001ecec  w    F .text.itcm	00000004 usb_serial_class::read()
+00002f1c g     F .text.itcm	00000100 isoTractorSetup()
+6002217c g     F .text.code	00000040 mbedtls_x509_crt_is_revoked
+00016c04 g     F .text.itcm	00000154 _fnet_netbuf_copy
+60017260 g     F .text.code	00000148 mbedtls_sha512_starts_ret
+00023734 g     F .text.itcm	0000021e strstr
+0001699c g     F .text.itcm	0000005a _fnet_mempool_malloc_max
+0002b3dc g     F .text.itcm	00000024 _strtoll_r
+6000bcd8 g     F .text.code	000001b0 mbedtls_ecp_check_pubkey
+200201b1 g     O .bss	00000001 switchByte
+00017e0c g     F .text.itcm	00000180 fnet_socket_connect
+00018f88 g     F .text.itcm	00000058 fnet_strtok_r
+0001f7b8 g     F .text.itcm	000000a0 sin
+0001c200 g     F .text.itcm	0000006c HardwareSerial::end()
+6002a8ac g     O .text.progmem	00000004 mbedtls_test_cli_key_ec_len
+0002286c g     F .text.itcm	00000040 rand
+60011404 g     F .text.code	00000104 mbedtls_pkcs5_pbkdf2_hmac
+0001e318  w    F .text.itcm	00000006 _lseek
+6001dc10 g     F .text.code	0000007c mbedtls_ssl_handshake_wrapup
+00018ad8 g     F .text.itcm	00000026 _fnet_socket_addr_route
+0002ac08 g     F .text.itcm	000000ae __lshift
+00008638  w    F .text.itcm	000000ae FlexCAN_T4<(CAN_DEV_TABLE)1075658752, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::filter_match(FLEXCAN_MAILBOX, unsigned long)
+600225f8 g     F .text.code	000000d8 mbedtls_x509_crt_free
+200201a9 g     O .bss	00000001 reading
+0001ec0c g     F .text.itcm	0000002e usb_prepare_transfer
+6000d8a8 g     F .text.code	00000024 mbedtls_entropy_init
+0001f968 g     F .text.itcm	00000004 atan2
+0001e13c g     F .text.itcm	00000190 unused_interrupt_vector
+60004ebc g     F .text.code	0000003c mbedtls_mpi_mod_int
+20020193 g     O .bss	00000001 isHeaderFound
+0002b79c g     F .text.itcm	00000100 __ssprint_r
+20020108 g     O .bss	00000004 usb_timer0_callback
+60023650 g     F .text.code	0000011c tempmon_init
+0001135c g     F .text.itcm	00000006 DNSClient::begin(IPAddress const&)
+6002a38c g     O .text.progmem	00000004 mbedtls_test_ca_crt_rsa_len
+0002ba58 g     F .text.itcm	0000005e _vasnprintf_r
+2000c2bf g     O .data	00000001 PGN_234_Size
+0001f594  w    F .text.itcm	00000002 serialEvent()
+20000894 g     O .data	0000000c vtable for IPAddress
+00017bb0 g     F .text.itcm	00000020 _fnet_socket_list_add
+000286c4 g     F .text.itcm	000000a4 __register_exitproc
+00005750 g     F .text.itcm	00000038 TM171setup()
+0001d650 g     F .text.itcm	00000080 eeprom_read_byte
+00002a94 g     F .text.itcm	00000038 SendUdp(unsigned char*, unsigned char, IPAddress, unsigned short)
+200201a3 g     O .bss	00000001 pgn
+000151a0 g     F .text.itcm	0000002e _fnet_checksum_pseudo_netbuf_end
+00021f8c g     F .text.itcm	0000001c isupper
+60018bac g     F .text.code	00000008 mbedtls_ssl_cache_set_max_entries
+2000c2c4 g     O .data	00000001 SEND_GPRMC
+000233dc g     F .text.itcm	000000a0 strncmp
+60010114 g     F .text.code	00000044 mbedtls_oid_get_cipher_alg
+6000a2a4 g     F .text.code	00000028 mbedtls_ecdh_read_params
+20020162 g     O .bss	00000001 GGA_Available
+2000b328 g     O .data	0000000e PGN_234
+00015cd4 g     F .text.itcm	0000005c _fnet_ip4_multicast_join
+60013b50 g     F .text.code	000001ac mbedtls_rsa_rsassa_pss_sign
+6001d16c g     F .text.code	0000000e mbedtls_ssl_conf_cert_req_ca_list
+60003cc4 g     F .text.code	0000008a mbedtls_mpi_copy
+0001ce40 g     F .text.itcm	0000001c operator+(StringSumHelper const&, char const*)
+6001d274 g     F .text.code	00000010 mbedtls_ssl_get_ciphersuite
+0001f2a8 g     F .text.itcm	00000074 usb_serial_flush_input
+2001aa40 g     O .bss	00000004 EthernetClass::socket_ptr
+2001aa60 g     O .bss	00000004 EthernetServer::_tls
+000119d8 g     F .text.itcm	0000002c EthernetClient::read()
+6001f424 g     F .text.code	00000084 mbedtls_ssl_handle_message_type
+0002aa38 g     F .text.itcm	00000130 __multiply
+000200e0 g     F .text.itcm	00000784 __ieee754_pow
+2001b510 g     O .bss	00000004 errorAbs
+0000877c  w    F .text.itcm	00000120 FlexCAN_T4<(CAN_DEV_TABLE)1075642368, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::write(CAN_message_t const&)
+0000a720  w    F .text.itcm	000000c8 FlexCAN_T4<(CAN_DEV_TABLE)1075642368, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::struct2queueRx(CAN_message_t const&)
+0001f970 g     F .text.itcm	00000280 pow
+6001d020 g     F .text.code	00000006 mbedtls_ssl_conf_dhm_min_bitlen
+00012510 g     F .text.itcm	00000006 EthernetUDP::available()
+0001f33c g     F .text.itcm	0000002c usb_serial_putchar
+00000025 g       *ABS*	00000000 _teensy_model_identifier
+2001b0f8 g     O .bss	00000008 adc
+2001fd00 g     O .bss	00000004 nmeaRmcTimer
+2001b0b4 g     O .bss	00000028 __malloc_current_mallinfo
+60009670 g     F .text.code	0000001e mbedtls_des3_set3key_enc
+0002af34 g     F .text.itcm	000000ba __d2b
+6000a9ec g     F .text.code	00000004 mbedtls_ecdsa_init
+200010f0 g     O .data	00000004 fnet_dhcp_magic_cookie
+600116fc g     F .text.code	00000118 mbedtls_pkcs5_self_test
+6000a618 g     F .text.code	000000ac mbedtls_ecdsa_sign_det
+2001aa74 g     O .bss	00000020 HardwareSerial::s_serials_with_serial_events
+6001cd34 g     F .text.code	0000000e mbedtls_ssl_conf_transport
+60023858 g     F .text.code	00000054 _reboot_Teensyduino_
+0000a3a8  w    F .text.itcm	00000120 FlexCAN_T4<(CAN_DEV_TABLE)1075658752, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::write(CAN_message_t const&)
+0001c5c8 g     F .text.itcm	000000c0 IntervalTimer::beginCycles(void (*)(), unsigned long)
+6001f860 g     F .text.code	000009e0 mbedtls_ssl_read_record_layer
+00008acc g     F .text.itcm	00000124 SetRelays()
+00012268 g     F .text.itcm	00000220 EthernetServer::available()
+60009508 g     F .text.code	0000000a mbedtls_des_setkey_enc
+00017340 g     F .text.itcm	00000014 fnet_netif_get_ip4_subnet_mask
+60023144 g     F .text.code	00000002 startup_default_middle_hook
+60020a10 g     F .text.code	000000c2 mbedtls_ssl_get_key_exchange_md_ssl_tls
+6001621c g     F .text.code	00000006 mbedtls_sha1_update
+000228ac g     F .text.itcm	00000010 realloc
+60003d50 g     F .text.code	00000034 mbedtls_mpi_swap
+60030388 g     O .text.progmem	00000010 mbedtls_x509_crt_profile_suiteb
+6001cdfc g     F .text.code	00000004 mbedtls_ssl_conf_cert_profile
+00011c30 g     F .text.itcm	000000a0 EthernetClient::connect(char const*, unsigned short, bool)
+0002b568 g     F .text.itcm	00000024 _strtoul_r
+60014dc4 g     F .text.code	000012b2 mbedtls_internal_sha1_process
+00011d9c  w    F .text.itcm	00000064 EthernetClient::operator bool()
+6000a36c g     F .text.code	00000030 mbedtls_ecdh_read_public
+6001cf64 g     F .text.code	00000040 mbedtls_ssl_conf_dh_param
+00007bc8  w    F .text.itcm	0000021c FlexCAN_T4<(CAN_DEV_TABLE)1075658752, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::setFIFOFilter(unsigned char, unsigned long, FLEXCAN_IDE const&, FLEXCAN_IDE const&)
+0001e4ec g     F .text.itcm	00000654 usb_isr
+00021ed4 g     F .text.itcm	0000000c __cxa_atexit
+60009cb4 g     F .text.code	00000028 mbedtls_dhm_read_public
+00008360  w    F .text.itcm	00000114 FlexCAN_T4<(CAN_DEV_TABLE)1075675136, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::fifo_filter_match(unsigned long)
+00012c8c g     F .text.itcm	00000080 EthernetClass::socketSend(unsigned char, unsigned char const*, unsigned short)
+00012640 g     F .text.itcm	00000038 EthernetUDP::read()
+20020180 g     O .bss	00000001 aog2Count
+60002ee0 g     F .text.code	000000ec mbedtls_asn1_write_len
+0000dbc4  w    F .text.itcm	00000288 FlexCAN_T4<(CAN_DEV_TABLE)1075658752, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::frame_distribution(CAN_message_t&)
+2000b30c g     O .data	00000004 GPRMC_FREQUENCY_HZ
+00028768 g     F .text.itcm	00000024 _close_r
+000117ac  w    F .text.itcm	00000004 EthernetClient::remotePort()
+6001d254 g     F .text.code	0000000c mbedtls_ssl_get_bytes_avail
+00011744 g     F .text.itcm	00000022 EthernetClass::setLocalIP(IPAddress)
+6000ef9c g     F .text.code	00000028 mbedtls_md_hmac_update
+0000dafc  w    F .text.itcm	000000c8 FlexCAN_T4<(CAN_DEV_TABLE)1075658752, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::struct2queueRx(CAN_message_t const&)
+00010e78 g     F .text.itcm	000001e8 update_firmware(Stream*, Stream*, unsigned long, unsigned long)
+6000bc34 g     F .text.code	00000058 mbedtls_ecp_tls_read_group
+00015150 g     F .text.itcm	0000001e _fnet_checksum_netbuf
+000124f8  w    F .text.itcm	00000010 EthernetUDP::remoteIP()
+60004080 g     F .text.code	000000a4 mbedtls_mpi_shift_l
+00017380 g     F .text.itcm	0000001a fnet_netif_set_ip4_addr_type
+00018d74 g     F .text.itcm	00000018 _fnet_mutex_unlock
+60004360 g     F .text.code	000000e2 mbedtls_mpi_cmp_mpi
+2000b324 g     O .data	00000004 NmeaOutputSerial
+60030498 g     O .text.progmem	00000001 _serialEvent3_default
+6001d6ac g     F .text.code	00000020 mbedtls_ssl_get_session
+000225e8 g     F .text.itcm	00000062 memcmp
+20000848  w    O .data	00000028 vtable for usb_serial_class
+00016ab0 g     F .text.itcm	0000006a _fnet_netbuf_to_buf
+0000b768 g     F .text.itcm	00000e40 autosteerLoop()
+6001d6fc g     F .text.code	00000006 mbedtls_ssl_sig_hash_set_const_hash
+6000e118 g     F .text.code	0000011c mbedtls_gcm_finish
+0001cd28 g     F .text.itcm	00000026 String::String(char const*)
+6000d664 g     F .text.code	00000110 mbedtls_ecp_group_load
+00014fe0 g     F .text.itcm	0000002a _fnet_arp_drain
+200201a5 g     O .bss	00000001 previous
+000154a8 g     F .text.itcm	0000002a _fnet_eth_phy_write
+600025c8 g     F .text.code	0000046c mbedtls_aes_self_test
+600030d0 g     F .text.code	0000005a mbedtls_asn1_write_oid
+6000bab4 g     F .text.code	000000a8 mbedtls_ecp_point_write_binary
+000016e4  w    F .text.itcm	00000004 FlexCAN_T4<(CAN_DEV_TABLE)1075675136, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::write(CANFD_message_t const&)
+2002019a g     O .bss	00000001 menuActive
+600084d0 g     F .text.code	00000004 mbedtls_ctr_drbg_set_reseed_interval
+2001fe3c g     O .bss	00000004 scale_cpu_cycles_to_microseconds
+6001ed90 g     F .text.code	00000026 mbedtls_ssl_check_curve
+6000a000 g     F .text.code	00000100 mbedtls_dhm_parse_dhm
+00022d5c g     F .text.itcm	00000058 sscanf
+000285fc g     F .text.itcm	000000c8 __swsetup_r
+60014024 g     F .text.code	00000084 mbedtls_rsa_pkcs1_verify
+6000ff94 g     F .text.code	00000020 mbedtls_oid_get_sig_alg
+6001ce0c g     F .text.code	000000d8 mbedtls_ssl_conf_psk
+60004474 g     F .text.code	000000d8 mbedtls_mpi_add_abs
+00021e48  w    F .text.itcm	00000002 .hidden __aeabi_ldiv0
+6000a220 g     F .text.code	00000084 mbedtls_ecdh_make_params
+0001e138  w    F .text.itcm	00000002 serialEvent8()
+000186e4 g     F .text.itcm	00000026 _fnet_socket_buffer_release
+60018d14 g     F .text.code	0000000e mbedtls_ssl_ciphersuite_uses_psk
+2000bffc g     O .data	00000034 fnet_fec0_if
+6000d924 g     F .text.code	00000002 mbedtls_entropy_gather
+0002b04c g     F .text.itcm	00000046 __copybits
+6000a168 g     F .text.code	00000064 mbedtls_ecdh_compute_shared
+6000a97c g     F .text.code	00000032 mbedtls_ecdsa_genkey
+6001296c g     F .text.code	00000074 mbedtls_rsa_import_raw
+20020188 g     O .bss	00000001 encEnable
+6002ace0 g     O .text.progmem	00000004 mbedtls_test_srv_key_ec_len
+6000749c g     F .text.code	0000002c mbedtls_ccm_star_encrypt_and_tag
+2000bb10 g     O .data	00000408 __malloc_av_
+2001aa48 g     O .bss	00000004 EthernetClass::stack_heap_ptr
+0000ae0c g     F .text.itcm	000007f4 isoLoop()
+60004e38 g     F .text.code	00000082 mbedtls_mpi_mod_mpi
+6000f0d8 g     F .text.code	00000014 mbedtls_md_process
+6002161c g     F .text.code	00000028 mbedtls_x509_key_size_helper
+00011140 g     F .text.itcm	00000012 firmware_buffer_free
+00022db4 g     F .text.itcm	00000022 __sread
+2001fbdc g     O .bss	00000003 lonEW
+6000edc0 g     F .text.code	00000048 mbedtls_md_setup
+6001f028 g     F .text.code	0000004c mbedtls_ssl_recv_flight_completed
+6000a814 g     F .text.code	000000aa mbedtls_ecdsa_write_signature
+600225cc g     F .text.code	00000020 mbedtls_x509_crt_verify
+6001ee70 g     F .text.code	00000014 mbedtls_ssl_write_version
+6002a99c g     O .text.progmem	00000004 mbedtls_test_cli_crt_ec_len
+0001f3d0 g     F .text.itcm	000000a4 usb_serial_flush_output
+000227b0 g     F .text.itcm	00000002 __malloc_lock
+600123f8 g     F .text.code	000000f4 mbedtls_pk_parse_subpubkey
+00016fe8 g     F .text.itcm	00000038 _fnet_netbuf_concat
+60007ea4 g     F .text.code	00000068 mbedtls_cipher_check_tag
+6001eeb8 g     F .text.code	0000003a mbedtls_ssl_send_flight_completed
+20001214 g     O .data	00000004 mbedtls_test_cli_crt_len
+6000eab8 g     F .text.code	00000018 mbedtls_hmac_drbg_free
+20020195 g     O .bss	00000001 isPGNFound
+0000e498  w    F .text.itcm	00000720 FlexCAN_T4<(CAN_DEV_TABLE)1075658752, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::flexcan_interrupt()
+2000c400 g     O .data	000002c0 _VectorsRam
+0001828c g     F .text.itcm	00000012 fnet_socket_send
+00029754 g     F .text.itcm	0000002c _fflush_r
+00017664 g     F .text.itcm	0000005c _fnet_prot_init
+00021e74 g     F .text.itcm	0000005e _calloc_r
+0001ce5c g     F .text.itcm	0000002c String::equals(char const*) const
+2000c2d0 g     O .data	00000001 velocityPWM_Pin
+60007f0c g     F .text.code	00000058 mbedtls_cipher_crypt
+6001cd5c g     F .text.code	00000006 mbedtls_ssl_conf_rng
+60010b38 g     F .text.code	0000002c mbedtls_pk_encrypt
+600057d8 g     F .text.code	00000214 mbedtls_mpi_gcd
+00011840 g     F .text.itcm	00000006 EthernetClient::close()
+00026dec g     F .text.itcm	00000080 __utoa
+000175bc g     F .text.itcm	0000002c _fnet_netif_release_all
+00016a90 g     F .text.itcm	00000020 _fnet_netbuf_from_buf
+000151dc g     F .text.itcm	0000000c fnet_error_set
+2000c2d2 g     O .data	00000001 yield_active_check_flags
+6000ee80 g     F .text.code	00000014 mbedtls_md_finish
+200201b9 g     O .bss	00000001 usb_high_speed
+00018f78 g     F .text.itcm	0000000e fnet_tolower
+6001cdd8 g     F .text.code	00000008 mbedtls_ssl_conf_session_cache
+20001218 g     O .data	00000004 mbedtls_test_srv_crt_len
+600163cc g     F .text.code	0000000a mbedtls_sha256_clone
+6000c2d4 g     F .text.code	0000004c mbedtls_ecp_mul
+00017d74 g     F .text.itcm	0000005c _fnet_socket_get_uniqueport
+6000e81c g     F .text.code	0000009a mbedtls_hmac_drbg_update
+600096b0 g     F .text.code	0000037c mbedtls_des_self_test
+2001b518 g     O .bss	00000004 fRoll
+6001cdb4 g     F .text.code	0000000e mbedtls_ssl_conf_dtls_anti_replay
+00022714 g     F .text.itcm	0000009a memset
+6000ecbc g     F .text.code	00000008 mbedtls_md_list
+00015328 g     F .text.itcm	00000032 _fnet_eth_change_addr_notify
+60010aa4 g     F .text.code	00000068 mbedtls_pk_sign
+6001cdcc g     F .text.code	0000000a mbedtls_ssl_conf_handshake_timeout
+2001fbe0 g     O .bss	0000000f longitude
+0001d990 g     F .text.itcm	00000010 main
+20020114 g     O .bss	0000000c vtgHeading
+20020156 g     O .bss	00000002 pwmDrive
+20020220 g     O .bss	00000078 fnet_ip4_multicast_list
+000128ac g     F .text.itcm	00000178 EthernetClass::socketBegin(unsigned char, unsigned short)
+00013510 g     F .text.itcm	000000ec fnet_fec_output
+60006be0 g     F .text.code	00000082 mbedtls_camellia_crypt_cfb128
+20001210 g     O .data	00000004 mbedtls_test_ca_crt_len
+00002a80  w    F .text.itcm	00000014 Print::println(long)
+2001b0e0 g     O .bss	00000004 __malloc_max_total_mem
+6001ed44 g     F .text.code	0000004c mbedtls_ssl_set_calc_verify_md
+00000958 g     F .text.itcm	000003a4 BNO080::receivePacket()
+600286e4 g     O .text.progmem	000006ab mbedtls_test_srv_key_rsa
+00011ff0 g     F .text.itcm	00000018 EthernetServer::write(unsigned char)
+00000808 g     F .text.itcm	00000150 BNO080::getData(unsigned short)
+000152ec g     F .text.itcm	00000024 _fnet_eth_init
+200201bf g     O .bss	00000001 vgForcedOnHi
+00015324 g     F .text.itcm	00000004 _fnet_eth_drain
+20200020 g     O .bss.dma	0000004b usb_descriptor_buffer
+60012f08 g     F .text.code	00000570 mbedtls_rsa_private
+2000c2c3 g     O .data	00000001 SEND_GPGGA
+60018c5c g     F .text.code	0000002c mbedtls_ssl_ciphersuite_from_string
+6000fa74 g     F .text.code	0000002c mbedtls_md5_starts
+2001b110 g     O .bss	0000000c altitude
+600025c4 g     F .text.code	00000004 mbedtls_aes_decrypt
+00011a34 g     F .text.itcm	00000064 EthernetClient::operator==(EthernetClient const&)
+6002b600 g     O .text.progmem	00000158 mbedtls_cipher_definitions
+6000a318 g     F .text.code	00000054 mbedtls_ecdh_make_public
+600185b0 g     F .text.code	00000282 mbedtls_sha512_finish_ret
+2001b104 g     O .bss	0000000a ageDGPS
+6001d5e0 g     F .text.code	00000028 mbedtls_ssl_session_free
+00012be4 g     F .text.itcm	00000034 EthernetClass::socketRecvAvailable(unsigned char)
+2001b11c g     O .bss	00000018 autoSteerUdpData
+6000ee48 g     F .text.code	00000006 mbedtls_md_get_type
+2002019f g     O .bss	00000001 onLo
+00022e38 g     F .text.itcm	00000008 __sclose
+6001d1c0 g     F .text.code	0000000e mbedtls_ssl_conf_cbc_record_splitting
+00021818 g     F .text.itcm	00000004 matherr
+0001ec8c g     F .text.itcm	00000058 usb_init_serialnumber
+000249b0 g     F .text.itcm	00000024 _strtol_r
+6000ffb4 g     F .text.code	00000018 mbedtls_oid_get_sig_alg_desc
+6000e234 g     F .text.code	0000004e mbedtls_gcm_crypt_and_tag
+600163c0 g     F .text.code	0000000a mbedtls_sha256_free
+60006420 g     F .text.code	0000000c mbedtls_camellia_free
+60023978 g       .text.code	00000000 __init_array_end
+000288b8 g     F .text.itcm	00000c84 _dtoa_r
+0002204c g     F .text.itcm	00000570 _malloc_r
+0001c26c g     F .text.itcm	00000034 HardwareSerial::addMemoryForRead(void*, unsigned int)
+2002017b g     O .bss	00000001 HardwareSerial::s_count_serials_with_serial_events
+6001dcc0 g     F .text.code	00000464 mbedtls_ssl_derive_keys
+000285b4 g     F .text.itcm	0000001a __ascii_wctomb
+0001d004 g     F .text.itcm	0000000a String::toInt() const
+2000c2d1 g     O .data	00000001 watchdogTimer
+00017988 g     F .text.itcm	00000188 _fnet_raw_input
+00007a90  w    F .text.itcm	00000138 FlexCAN_T4<(CAN_DEV_TABLE)1075658752, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::setFIFOFilter(FLEXCAN_FLTEN const&)
+6000e284 g     F .text.code	00000070 mbedtls_gcm_auth_decrypt
+00014aa4 g     F .text.itcm	00000010 fnet_tls_socket_set_hostname
+0002b9e0 g     F .text.itcm	00000078 __submore
+00001f2c  w    F .text.itcm	000000a4 UdpHexStream::write(unsigned char)
+00011494 g     F .text.itcm	00000010 EthernetClass::setSocketSize(unsigned int)
+600214fc g     F .text.code	0000005c mbedtls_x509_get_ext
+20000b24  w    O .data	00000010 SPIClass::beginTransaction(SPISettings)::clk_sel
+6000b490 g     F .text.code	00000024 mbedtls_ecp_keypair_init
+6000efc4 g     F .text.code	0000006c mbedtls_md_hmac_finish
+60001654 g     F .text.code	0000000a mbedtls_aes_init
+2000bf94 g     O .data	0000005c fnet_cpu_eth0_if
+0000060c g     F .text.itcm	0000011e BNO080::getQuat(float&, float&, float&, float&, float&, unsigned char&)
+0001d440 g     F .text.itcm	00000064 micros
+00021f48 g     F .text.itcm	00000012 isalnum
+00015c08 g     F .text.itcm	0000003a _fnet_ip4_set_socket_addr
+6000798c g     F .text.code	00000008 mbedtls_cipher_init
+0001cf08 g     F .text.itcm	00000022 String::indexOf(String const&) const
+60010894 g     F .text.code	00000018 mbedtls_pk_info_from_type
+00018a94 g     F .text.itcm	00000012 _fnet_socket_addr_is_broadcast
+60018d5c g     F .text.code	0000000c mbedtls_ssl_get_ciphersuite_id
+600086d4 g     F .text.code	000001e4 mbedtls_ctr_drbg_self_test
+00016594 g     F .text.itcm	000000d6 _fnet_ip4_setsockopt
+000124f0  w    F .text.itcm	00000006 EthernetUDP::read(char*, unsigned int)
+60020e44 g     F .text.code	0000010c mbedtls_x509_get_name
+60016f5c g     F .text.code	00000004 mbedtls_sha256_process
+0001bcac g     F .text.itcm	00000078 TwoWire::setClock(unsigned long)
+00029890 g     F .text.itcm	0000009c _malloc_trim_r
+0001838c g     F .text.itcm	0000008c fnet_socket_getpeername
+600304cc g     O .text.progmem	00000004 string0
+0001f368 g     F .text.itcm	00000018 usb_serial_write
+6001d704 g     F .text.code	00000032 mbedtls_ssl_transform_free
+00016e80 g     F .text.itcm	00000008 _fnet_netbuf_trim
+000216ec g     F .text.itcm	00000010 finite
+60023148  w    F .text.code	00000002 startup_late_hook
+6001d14c g     F .text.code	0000000e mbedtls_ssl_conf_encrypt_then_mac
+60012d7c g     F .text.code	0000000a mbedtls_rsa_set_padding
+0001b1d0 g     F .text.itcm	0000001c _fnet_timer_release
+000010bc g     F .text.itcm	00000110 BNO080::begin(unsigned char, TwoWire&, unsigned char)
+20020110 g     O .bss	00000004 vgAllOffSince
+60020240 g     F .text.code	00000062 mbedtls_ssl_read_record
+6002e300 g     O .text.progmem	00000030 mbedtls_eckeydh_info
+6000f0ec g     F .text.code	00000008 mbedtls_md5_init
+60007940 g     F .text.code	00000024 mbedtls_cipher_info_from_type
+6001cf5c g     F .text.code	00000006 mbedtls_ssl_conf_psk_cb
+0001ecf0  w    F .text.itcm	00000004 usb_serial_class::available()
+00022f68 g     F .text.itcm	000002dc strcmp
+60030572 g     O .text.progmem	00000001 _serialEvent_default
+6002e2a0 g     O .text.progmem	00000030 mbedtls_rsa_alt_info
+600078e0 g     F .text.code	00000034 mbedtls_cipher_list
+6001e848 g     F .text.code	00000008 mbedtls_ssl_send_fatal_handshake_failure
+2002019d g     O .bss	00000001 offLo
+6000f100 g     F .text.code	0000000a mbedtls_md5_clone
+00011108 g     F .text.itcm	00000038 flash_erase_block
+00009814  w    F .text.itcm	00000120 FlexCAN_T4<(CAN_DEV_TABLE)1075675136, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::write(CAN_message_t const&)
+6001eb48 g     F .text.code	00000022 mbedtls_ssl_write_change_cipher_spec
+6001f110 g     F .text.code	00000314 mbedtls_ssl_prepare_handshake_record
+0001b248 g     F .text.itcm	00000012 fnet_timer_poll
+20000000 g     O .data	00000280 endpoint_queue_head
+00000000  w      *UND*	00000000 ext_output1(CAN_message_t const&)
+6003049c  w    O .text.progmem	00000016 usb_string_product_name
+000189b0 g     F .text.itcm	0000004a _fnet_socket_buffer_read_record
+2001fbc8 g     O .bss	00000003 latNS
+2002018d g     O .bss	00000001 gotPacket
+0000a250 g     F .text.itcm	0000004c enableKeyaSteer()
+00021a6c g     F .text.itcm	0000001a copysign
+600185a8 g     F .text.code	00000008 mbedtls_sha512_update_ret
+0001d374 g     F .text.itcm	000000cc delay
+0000a350 g     F .text.itcm	0000002c motorDrive()
+2000c230 g     O .data	00000004 mbedtls_test_cli_crt
+00014068 g     F .text.itcm	0000000e fnet_dhcp_cln_release
+00014ab4 g     F .text.itcm	0000003c fnet_tls_socket_recv
+6000ee08 g     F .text.code	00000006 mbedtls_md_init_ctx
+20010270 g     O .bss	00000030 Eth_udpNtrip
+00014a80 g     F .text.itcm	00000024 fnet_tls_socket_connect
+000166fc g     F .text.itcm	0000003c fnet_event_init
+6000ecc4 g     F .text.code	000000a4 mbedtls_md_info_from_string
+0002bee0 g     F .fini	00000000 _fini
+60020f70 g     F .text.code	000001ec mbedtls_x509_get_rsassa_pss_params
+00018804 g     F .text.itcm	00000114 fnet_socket_bind
+0001cd9c g     F .text.itcm	00000014 String::operator=(char const*)
+0000ed94  w    F .text.itcm	000001a8 FlexCAN_T4<(CAN_DEV_TABLE)1075642368, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::events()
+00015a14 g     F .text.itcm	00000034 _fnet_ip_queue_read
+00012d0c g     F .text.itcm	00000068 EthernetClass::socketBufferData(unsigned char, unsigned short, unsigned char const*, unsigned short)
+600160f4 g     F .text.code	00000008 mbedtls_sha1_update_ret
+0001b810 g     F .text.itcm	00000030 TwoWire::write(unsigned char)
+60001020 g     O .text.headers	0000000c BootData
+6001eccc g     F .text.code	00000022 mbedtls_ssl_sig_from_pk
+000032d8 g     F .text.itcm	00000268 isoTractorJson(Print&)
+60018840 g     F .text.code	00000004 mbedtls_sha512_finish
+60002e78 g     F .text.code	00000028 mbedtls_asn1_find_named_data
+0001148c g     F .text.itcm	00000002 EthernetClass::teensy_mutex_lock(void**)
+000046cc g     F .text.itcm	000000f0 displayMenu()
+000214d8 g     F .text.itcm	00000204 atan
+600128fc g     F .text.code	0000006e mbedtls_rsa_import
+000181bc g     F .text.itcm	000000d0 fnet_socket_sendto
+0002b1e4 g     F .text.itcm	0000004c sprintf
+0001c740 g     F .text.itcm	0000001e Print::printf(char const*, ...)
+60020d48 g     F .text.code	00000004 mbedtls_x509_time_is_future
+0001c7e0 g     F .text.itcm	00000016 Print::print(long)
+0001e320 g     F .text.itcm	00000004 Panic_Temp_isr
+2020000c g     O .bss.dma	00000004 EthernetClass::socket_port
+000174f8 g     F .text.itcm	00000020 fnet_netif_init
+6000467c g     F .text.code	00000030 mbedtls_mpi_add_int
+00012c34 g     F .text.itcm	00000058 EthernetClass::socketSendAvailable(unsigned char)
+0002483c g     F .text.itcm	0000003c strtof
+2000b308 g     O .data	00000004 GPGGA_INTERVAL_MS
+0001b25c g     F .text.itcm	00000040 _fnet_timer_new
+00015510 g     F .text.itcm	000000fc _fnet_eth_phy_init
+60002ec0 g     F .text.code	00000020 mbedtls_asn1_free_named_data_list
+6000ead0 g     F .text.code	000001ec mbedtls_hmac_drbg_self_test
+000285d0 g     F .text.itcm	0000002c _write_r
+2000c22c g     O .data	00000004 mbedtls_test_ca_crt
+20000770  w    O .data	00000024 vtable for UdpHexStream
+200201ac g     O .bss	00000001 rpInitialized
+60006b18 g     F .text.code	000000c8 mbedtls_camellia_crypt_cbc
+0001f8bc g     F .text.itcm	000000ac asin
+0001c2a0 g     F .text.itcm	00000024 HardwareSerial::addMemoryForWrite(void*, unsigned int)
+00002c3c  w    F .text.itcm	00000100 UdpHexStream::peek()
+60010ba8 g     F .text.code	00000028 mbedtls_pk_debug
+0000ccc8  w    F .text.itcm	00000036 FlexCAN_T4<(CAN_DEV_TABLE)1075675136, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::mbCallbacks(FLEXCAN_MAILBOX const&, CAN_message_t const&)
+6000fb14 g     F .text.code	000000b0 mbedtls_md5_self_test
+600160fc g     F .text.code	000000ec mbedtls_sha1_finish_ret
+6002dc50 g     O .text.progmem	00000030 mbedtls_sha224_info
+0001cd28 g     F .text.itcm	00000026 String::String(char const*)
+60007534 g     F .text.code	0000001a mbedtls_ccm_auth_decrypt
+000151d0 g     F .text.itcm	0000000c fnet_error_get
+2000b300 g     O .data	00000004 GEOID_SEPARATION_M
+6000da08 g     F .text.code	00000008 mbedtls_entropy_update_manual
+20020178 g     O .bss	00000001 EthernetClass::socket_num
+0002b1d8 g     F .text.itcm	0000000c nanf
+6002ace4 g     O .text.progmem	000000e9 mbedtls_test_srv_key_ec
+2000bf20 g     O .data	00000004 _impure_ptr
+0000e1a0 g     F .text.itcm	000002f8 KeyaBus_Receive()
+00011794  w    F .text.itcm	00000006 EthernetClient::connectPoll(bool)
+6000ba3c g     F .text.code	00000012 mbedtls_ecp_is_zero
+00011060 g     F .text.itcm	00000078 firmware_buffer_init
+00015278 g     F .text.itcm	00000074 _fnet_eth_output
+0002960c g     F .text.itcm	00000148 __sflush_r
+00021950 g     F .text.itcm	0000011c scalbn
+0002a70c g     F .text.itcm	0000005c _mbrtowc_r
+2000b4a0 g     O .data	00000140 Wire
+20018bec g     O .bss	00000004 PitchV
+600129e0 g     F .text.code	0000014c mbedtls_rsa_complete
+00019004 g     F .text.itcm	00000010 fnet_srand
+0001c688 g     F .text.itcm	0000005c IntervalTimer::end()
+0001547c g     F .text.itcm	0000002a _fnet_eth_phy_read
+6000a1d8 g     F .text.code	00000048 mbedtls_ecdh_free
+00018954 g     F .text.itcm	0000005c _fnet_socket_buffer_append_address
+6002b104 g     O .text.progmem	00000004 mbedtls_test_ca_pwd_ec_len
+2000c1ec g     O .data	0000000b helloFromAutoSteer
+2001fbcc g     O .bss	0000000f latitude
+60009c6c g     F .text.code	00000048 mbedtls_dhm_set_group
+60023968 g       .text.code	00000000 __preinit_array_end
+2000bf80 g     O .data	00000004 emaRollSpikeMax
+200102d4 g     O .bss	00000200 GPSrxbuffer
+60006c64 g     F .text.code	00000066 mbedtls_camellia_crypt_ctr
+6000fe84 g     F .text.code	00000044 mbedtls_oid_get_pk_alg
+6001d0cc g     F .text.code	00000008 mbedtls_ssl_set_hs_authmode
+00001218 g     F .text.itcm	00000002 errorHandler()
+60020d4c g     F .text.code	000000f8 mbedtls_x509_self_test
+00014af0 g     F .text.itcm	0000003c fnet_tls_socket_send
+20200004 g     O .bss.dma	00000004 EthernetClass::socket_buf_receive
+00006700 g     F .text.itcm	00000154 BuildNmea()
+60018bb4 g     F .text.code	0000002c mbedtls_ssl_cache_free
+60020b64 g     F .text.code	00000124 mbedtls_x509_dn_gets
+000225bc g     F .text.itcm	0000002a __ascii_mbtowc
+60020f50 g     F .text.code	0000000e mbedtls_x509_get_alg_null
+6000bc8c g     F .text.code	0000004c mbedtls_ecp_tls_write_group
+0002ae10 g     F .text.itcm	00000054 __ulp
+00011490 g     F .text.itcm	00000002 EthernetClass::teensy_mutex_release(void**)
+600059ec g     F .text.code	000002fc mbedtls_mpi_inv_mod
+2000c2bc g     O .data	00000001 Autosteer_running
+000053a8 g     F .text.itcm	00000140 processVG()
+6001d0c0 g     F .text.code	0000000c mbedtls_ssl_set_hs_ca_chain
+60012cf4 g     F .text.code	00000088 mbedtls_rsa_export_crt
+0001b7f4  w    F .text.itcm	00000018 TwoWire::peek()
+0001c39c g     F .text.itcm	00000166 HardwareSerial::IRQHandler()
+0001b80c  w    F .text.itcm	00000002 TwoWire::flush()
+00009288 g     F .text.itcm	00000520 setup
+2000ae2c g     O .data	0000006c usb_descriptor_list
+00008114  w    F .text.itcm	00000088 FlexCAN_T4<(CAN_DEV_TABLE)1075658752, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::writeTxMailbox(unsigned char, CAN_message_t const&)
+6000e97c g     F .text.code	00000070 mbedtls_hmac_drbg_seed
+2001fee0 g     O .bss	00000004 steerAngleSetPoint
+200201b6 g     O .bss	00000001 uTurn
+60014d80 g     F .text.code	0000000a mbedtls_sha1_clone
+6000fab0 g     F .text.code	00000060 mbedtls_md5_ret
+6000bc04 g     F .text.code	00000030 mbedtls_ecp_tls_write_point
+2001fcfc g     O .bss	00000004 nmeaGgaTimer
+6001f744 g     F .text.code	0000011a mbedtls_ssl_dtls_replay_update
+600049dc g     F .text.code	0000042c mbedtls_mpi_div_mpi
+60003fbc g     F .text.code	0000000c mbedtls_mpi_size
+6001cdc4 g     F .text.code	00000006 mbedtls_ssl_conf_dtls_badmac_limit
+600088d8 g     F .text.code	0000000c mbedtls_des3_free
+000011d0  w    F .text.itcm	00000002 Print::flush()
+0000a608 g     F .text.itcm	000000e0 SetRelaysFendt()
+0001b29c g     F .text.itcm	0000002c _fnet_timer_free
+00005728 g     F .text.itcm	00000028 updatePinMapping(unsigned char*)
+60007b3c g     F .text.code	00000038 mbedtls_cipher_update_ad
+2000c1e4 g     O .data	00000008 goPress
+600024dc g     F .text.code	0000001c mbedtls_aes_crypt_ecb
+00012e78 g     F .text.itcm	00000004 fnet_htonl
+60014d74 g     F .text.code	0000000a mbedtls_sha1_free
+2000c1f8 g     O .data	0000000b helloFromIMU
+2001fbc0 g     O .bss	00000004 lastpush
+60001f8c g     F .text.code	00000074 mbedtls_aes_crypt_ctr
+60002d1c g     F .text.code	0000004a mbedtls_asn1_get_mpi
+00018b00 g     F .text.itcm	00000144 fnet_socket_poll
+2000b318 g     O .data	00000004 GPVTG_INTERVAL_MS
+200201a1 g     O .bss	00000001 parseState
+60003ee0 g     F .text.code	00000050 mbedtls_mpi_set_bit
+00021820 g     F .text.itcm	00000010 nan
+600035d8 g     F .text.code	00000178 mbedtls_base64_decode
+6001ee84 g     F .text.code	00000034 mbedtls_ssl_read_version
+2001aa50 g     O .bss	00000008 EthernetClass::_dnsServerAddress
+000167f8 g     F .text.itcm	00000054 fnet_event_raise
+20020196 g     O .bss	00000001 isRaise
+6002dc80 g     O .text.progmem	00000030 mbedtls_sha1_info
+000118ec g     F .text.itcm	00000034 EthernetClient::stop()
+60002ff0 g     F .text.code	00000028 mbedtls_asn1_write_raw_buffer
+60018e80 g     F .text.code	00001950 mbedtls_ssl_handshake_client_step
+000173ec g     F .text.itcm	0000004e _fnet_netif_set_hw_addr
+2001b920 g     O .bss	00000004 imuTimer
+6000e30c g     F .text.code	000004dc mbedtls_gcm_self_test
+2001b904 g     O .bss	00000004 highLowPerDeg
+60014904 g     F .text.code	000000ce mbedtls_rsa_deduce_private_exponent
+60005ce8 g     F .text.code	00000082 mbedtls_mpi_is_prime
+00020b04 g     F .text.itcm	00000184 __ieee754_sqrt
+20020144 g     O .bss	00000004 yaw
+0002a624 g     F .text.itcm	0000005e __swhatbuf_r
+00003ef0 g     F .text.itcm	000000d4 decimalToNMEA(double, char*, unsigned int, char*, unsigned char)
+20050000 g       .text.csf	00000000 _estack
+2001b520 g     O .bss	0000000c fixTime
+600225ec g     F .text.code	0000000a mbedtls_x509_crt_init
+0001f380 g     F .text.itcm	00000050 usb_serial_write_buffer_free
+60013d40 g     F .text.code	000000e8 mbedtls_rsa_rsassa_pkcs1_v15_verify
+6000b414 g     F .text.code	00000028 mbedtls_ecp_curve_info_from_tls_id
+6001629c g     F .text.code	00000004 mbedtls_sha1
+60018ad8 g     F .text.code	000000d4 mbedtls_ssl_cache_set
+0000a5b8 g     F .text.itcm	00000050 liftEnd()
+0001e134  w    F .text.itcm	00000002 serialEvent7()
+00011974 g     F .text.itcm	00000028 EthernetClient::write(unsigned char const*, unsigned int)
+2001fdd8 g     O .bss	00000004 relayTime
+60023028 g     F .text.code	00000084 TwoWire::setSCL(unsigned char)
+6003049a g     O .text.progmem	00000001 _serialEvent8_default
+00012e70 g     F .text.itcm	00000006 fnet_htons
+6001eb9c g     F .text.code	00000130 mbedtls_ssl_psk_derive_premaster
+6000a8e4 g     F .text.code	00000098 mbedtls_ecdsa_read_signature
+6001d11c g     F .text.code	00000006 mbedtls_ssl_get_alpn_protocol
+0001f05c g     F .text.itcm	00000108 usb_serial_configure
+0001b840 g     F .text.itcm	0000003a TwoWire::write(unsigned char const*, unsigned int)
+60002c6c g     F .text.code	000000b0 mbedtls_asn1_get_sequence_of
+6002a390 g     O .text.progmem	0000051b mbedtls_test_ca_crt_rsa
+60008900 g     F .text.code	0000002c mbedtls_des_key_check_key_parity
+20020186 g     O .bss	00000001 canInputStates2
+0001c730  w    F .text.itcm	0000000e _write
+600088b8 g     F .text.code	00000008 mbedtls_des_init
+60011020 g     F .text.code	00000008 mbedtls_pkcs12_pbe_sha1_rc4_128
+2000c238 g     O .data	00000004 mbedtls_test_srv_key
+2000c6c0 g       .data	00000000 _edata
+200201bb g     O .bss	00000001 useBNO08x
+00017b98 g     F .text.itcm	00000018 _fnet_socket_set_error
+2000b49c g     O .data	00000004 SerialImu
+00018acc g     F .text.itcm	0000000a _fnet_socket_addr_copy
+2000b438 g     O .data	00000060 Serial8
+2002018b g     O .bss	00000001 external_psram_size
+6000e028 g     F .text.code	000000ee mbedtls_gcm_update
+00017164 g     F .text.itcm	00000050 _fnet_netif_release
+6000ff0c g     F .text.code	00000044 mbedtls_oid_get_ec_grp
+6000bbd0 g     F .text.code	00000034 mbedtls_ecp_tls_read_point
+00017584 g     F .text.itcm	00000018 fnet_netif_is_connected
+6000ee10 g     F .text.code	00000030 mbedtls_md_clone
+6000a8c0 g     F .text.code	00000022 mbedtls_ecdsa_write_signature_det
+6000e2f4 g     F .text.code	00000016 mbedtls_gcm_free
+2001b908 g     O .bss	00000006 imuHeading
+0002bc74 g     F .text.itcm	00000098 __fputwc
+00012488 g     F .text.itcm	00000068 EthernetServer::write(unsigned char const*, unsigned int)
+000097a8 g     F .text.itcm	00000040 readCANInputs()
+0001ecf8  w    F .text.itcm	00000004 usb_serial_class::availableForWrite()
+6001aa84 g     F .text.code	00000048 mbedtls_ssl_set_client_transport_id
+2001fdbc g     O .bss	00000004 pitch
+6001f074 g     F .text.code	0000009c mbedtls_ssl_resend
+00001214  w    F .text.itcm	00000002 UdpHexStream::flush()
+0001bc88 g     F .text.itcm	0000000c lpi2c1_isr()
+0001193c g     F .text.itcm	00000038 EthernetClient::flush()
+6001cd44 g     F .text.code	0000000e mbedtls_ssl_conf_authmode
+0001befc g     F .text.itcm	00000040 nvic_execution_priority()
+6000b484 g     F .text.code	0000000c mbedtls_ecp_group_init
+000159c4 g     F .text.itcm	00000004 fnet_inet_aton
+2001fdf8 g     O .bss	00000004 roll
+0000a7e8  w    F .text.itcm	00000288 FlexCAN_T4<(CAN_DEV_TABLE)1075642368, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::frame_distribution(CAN_message_t&)
+6001d3a8 g     F .text.code	0000002c mbedtls_ssl_handshake
+000051ac g     F .text.itcm	0000016c processManualMode()
+6000b3b0 g     F .text.code	0000003c mbedtls_ecp_grp_id_list
+60018a18 g     F .text.code	000000be mbedtls_ssl_cache_get
+00018da8 g     F .text.itcm	0000001c _fnet_stack_mutex_unlock
+0001dad8 g     F .text.itcm	0000004e ultoa
+00000798 g     F .text.itcm	00000070 BNO080::waitForSPI()
+6001d17c g     F .text.code	00000034 mbedtls_ssl_conf_max_frag_len
+00014cf8 g     F .text.itcm	00000040 fnet_arp_get_mac
+6001d1f0 g     F .text.code	0000000e mbedtls_ssl_conf_legacy_renegotiation
+6001cd88 g     F .text.code	0000001c mbedtls_ssl_set_timer_cb
+60022eb4 g     F .text.code	000000c0 TwoWire::begin()
+00014c44 g     F .text.itcm	00000060 _fnet_arp_init
+2001b4fc g     O .bss	00000004 emaYawAlpha
+00018d40 g     F .text.itcm	0000001c _fnet_mutex_init
+00012ae4 g     F .text.itcm	00000060 EthernetClass::socketConnect(unsigned char, unsigned char*, unsigned short)
+60016d88 g     F .text.code	00000008 mbedtls_sha256_update_ret
+2001b900 g     O .bss	00000004 gpsSpeedUpdateTimer
+6000f030 g     F .text.code	00000038 mbedtls_md_hmac_reset
+60017240 g     F .text.code	00000008 mbedtls_sha512_init
+0001d010 g     F .text.itcm	00000014 String::toFloat() const
+00001034 g     F .text.itcm	0000004c BNO080::setFeatureCommand(unsigned char, unsigned short, unsigned long)
+60020f60 g     F .text.code	0000000e mbedtls_x509_get_alg
+2000bf30 g     O .data	00000004 autsteerLastTime
+000111d0 g     F .text.itcm	0000002c ADS1115_lite::ADS1115_lite(unsigned char)
+00022ddc g     F .text.itcm	0000003c __swrite
+00018ee8 g     F .text.itcm	00000032 fnet_memcmp
+0001463c g     F .text.itcm	00000018 fnet_service_unregister
+0001bd24 g     F .text.itcm	00000044 EventResponder::runFromInterrupt()
+0001c99c g     F .text.itcm	00000040 Stream::readStringUntil(char, unsigned int)
+2000bf1c g     O .data	00000004 __malloc_trim_threshold
+000016fc  w    F .text.itcm	00000004 FlexCAN_T4<(CAN_DEV_TABLE)1075658752, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::write(CANFD_message_t const&)
+0001ece8  w    F .text.itcm	00000004 usb_serial_class::peek()
+60018834 g     F .text.code	00000004 mbedtls_sha512_starts
+000167a4 g     F .text.itcm	00000054 fnet_isr_unlock
+00021ee0 g     F .text.itcm	0000000a fcvtf
+60022124 g     F .text.code	00000058 mbedtls_x509_crt_check_extended_key_usage
+6001ed30 g     F .text.code	00000014 mbedtls_ssl_hash_from_md_alg
+600095e4 g     F .text.code	00000020 mbedtls_des3_set2key_dec
+600149d4 g     F .text.code	0000007c mbedtls_rsa_deduce_crt
+0001759c g     F .text.itcm	00000020 fnet_netif_set_callback_on_ip4_addr_conflict
+6001d030 g     F .text.code	00000084 mbedtls_ssl_set_hostname
+200201a0 g     O .bss	00000001 packetLength
+2001b4f4 g     O .bss	00000004 emaPitchAlpha
+6000ee6c g     F .text.code	00000014 mbedtls_md_update
+2000c1dc g     O .data	00000008 goLift
+000082b0  w    F .text.itcm	000000ae FlexCAN_T4<(CAN_DEV_TABLE)1075642368, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::filter_match(FLEXCAN_MAILBOX, unsigned long)
+00005dcc g     F .text.itcm	00000124 azMenuSetup()
+00029e00 g     F .text.itcm	00000052 _fwalk_reent
+0002acfc g     F .text.itcm	00000114 __mdiff
+6001e850 g     F .text.code	00000058 mbedtls_ssl_renegotiate
+00015a48 g     F .text.itcm	00000040 _fnet_ip_setsockopt
+00012864 g     F .text.itcm	00000048 EthernetClass::socketClose(unsigned char)
+6001d2cc g     F .text.code	00000050 mbedtls_ssl_get_record_expansion
+6000ee40 g     F .text.code	00000006 mbedtls_md_get_size
+6000da10 g     F .text.code	0000019c mbedtls_entropy_self_test
+0000cd00  w    F .text.itcm	000000c8 FlexCAN_T4<(CAN_DEV_TABLE)1075675136, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::struct2queueRx(CAN_message_t const&)
+00006a00 g     F .text.itcm	00000118 emaParamsLoad()
+0001bdd4 g     F .text.itcm	00000090 HardwareSerial::read()
+20020189 g     O .bss	00000001 endDown
+00012678 g     F .text.itcm	00000046 EthernetUDP::read(unsigned char*, unsigned int)
+60020ad4 g     F .text.code	00000090 mbedtls_ssl_get_key_exchange_md_tls1_2
+0000a29c g     F .text.itcm	000000b4 SteerKeya(int)
+6002b108 g     O .text.progmem	0000000d mbedtls_test_ca_pwd_ec
+00017640 g     F .text.itcm	00000024 _fnet_netif_get_by_scope_id
+6000c5b8 g     F .text.code	00000334 mbedtls_ecp_self_test
+000117dc g     F .text.itcm	00000018 EthernetClient::write(unsigned char)
+2001b51c g     O .bss	00000002 fixQuality
+2001fda4 g     O .bss	00000018 pin
+6000faa8 g     F .text.code	00000004 mbedtls_md5_finish
+2001b4f0 g     O .bss	00000004 emaGpsHdg
+00012530 g     F .text.itcm	00000002 EthernetUDP::flush()
+6002119c g     F .text.code	00000090 mbedtls_x509_get_sig_alg
+00014998 g     F .text.itcm	00000062 fnet_tls_release
+00008bf0 g     F .text.itcm	00000078 initSectionCAN()
+0002988c g     F .text.itcm	00000002 __sfp_lock_release
+6000642c g     F .text.code	0000049c mbedtls_camellia_setkey_enc
+0000a6e8  w    F .text.itcm	00000036 FlexCAN_T4<(CAN_DEV_TABLE)1075642368, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::mbCallbacks(FLEXCAN_MAILBOX const&, CAN_message_t const&)
+00017518 g     F .text.itcm	0000000c _fnet_netif_join_ip4_multicast
+0000f6a0 g     F .text.itcm	00001298 webConfigLoop()
+60003bc0 g     F .text.code	00000026 mbedtls_mpi_free
+00003880 g     F .text.itcm	00000390 isoTractorWebPost(String const&)
+00016920 g     F .text.itcm	0000007c _fnet_mempool_malloc
+0002b164 g     F .text.itcm	00000072 __sccl
+00021e54 g     F .text.itcm	00000008 atoi
+60030378 g     O .text.progmem	00000010 mbedtls_x509_crt_profile_default
+6000f068 g     F .text.code	00000070 mbedtls_md_hmac
+60003090 g     F .text.code	00000040 mbedtls_asn1_write_null
+2000c240 g     O .data	00000003 networkAddress
+20000c34 g     O .data	00000101 _ctype_
+60030398 g     O .text.progmem	00000010 mbedtls_x509_crt_profile_next
+00017740 g     F .text.itcm	00000038 _fnet_prot_drain
+00018ec8 g     F .text.itcm	0000000e fnet_memset
+00011314 g     F .text.itcm	00000048 DNSClient::fnet_dns_callback(fnet_dns_resolved_addr_t const*, unsigned long, char const*, void*)
+00011400 g     F .text.itcm	00000002 EthernetClass::teensy_mutex_unlock(void**)
+0001e2fc  w    F .text.itcm	00000004 _read
+60023968 g       .text.code	00000000 __init_array_start
+00021e48  w    F .text.itcm	00000002 .hidden __aeabi_idiv0
+6001aacc g     F .text.code	00001b18 mbedtls_ssl_handshake_server_step
+600124ec g     F .text.code	0000012c mbedtls_pk_parse_public_key
+2002018e g     O .bss	00000001 guidanceStatus
+6000eaa4 g     F .text.code	00000012 mbedtls_hmac_drbg_random
+60008954 g     F .text.code	00000238 mbedtls_des_crypt_ecb
+6001d3dc g     F .text.code	0000018c mbedtls_ssl_config_defaults
+0001d024 g     F .text.itcm	0000008c analogRead
+2000b2f8 g     O .data	00000004 F_BUS_ACTUAL
+00014fc4 g     F .text.itcm	0000001a fnet_arp_send_request
+6000a39c g     F .text.code	0000006c mbedtls_ecdh_calc_secret
+60007550 g     F .text.code	00000188 mbedtls_ccm_self_test
+60010908 g     F .text.code	00000058 mbedtls_pk_setup_rsa_alt
+2001fec4 g     O .bss	00000004 sensorSample
+60009ad0 g     F .text.code	00000008 mbedtls_dhm_init
+2001aa58 g     O .bss	00000004 EthernetServer::server_port
+00014154 g     F .text.itcm	000001f8 fnet_dns_init
+20020120 g     O .bss	00000024 webServer
+00000cfc g     F .text.itcm	00000056 BNO080::getReadings()
+2001b910 g     O .bss	00000006 imuPitch
+600024f8 g     F .text.code	000000c8 mbedtls_aes_crypt_cbc
+200012ac g     O .data	0000002a pin_to_channel
+2001023c g     O .bss	00000004 Eth_myip
+00012600 g     F .text.itcm	00000010 EthernetUDP::beginPacket(IPAddress, unsigned short)
+6000e808 g     F .text.code	00000008 mbedtls_hmac_drbg_init
+6000e818 g     F .text.code	00000004 mbedtls_hmac_drbg_set_reseed_interval
+0001179c  w    F .text.itcm	00000010 EthernetClient::remoteIP()
+0001689c g     F .text.itcm	00000006 _fnet_mempool_release
+2002014e g     O .bss	00000002 helloSteerPosition
+00011208 g     F .text.itcm	00000048 ADS1115_lite::testConnection()
+00011154 g     F .text.itcm	0000007c flash_write_block
+60003e04 g     F .text.code	00000080 mbedtls_mpi_safe_cond_swap
+2000b338 g     O .data	0000000e PGN_237
+6001e158 g     F .text.code	000000a8 mbedtls_ssl_flush_output
+0000b600 g     F .text.itcm	00000078 pollCANMessages()
+0000aa70  w    F .text.itcm	000000d8 FlexCAN_T4<(CAN_DEV_TABLE)1075642368, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::readFIFO(CAN_message_t&)
+0001c96c g     F .text.itcm	00000030 Stream::timedRead()
+6000ff50 g     F .text.code	00000044 mbedtls_oid_get_oid_by_ec_grp
+0002a684 g     F .text.itcm	00000088 __smakebuf_r
+00000000 g       .text.itcm	00000000 _stext
+00013690 g     F .text.itcm	0000007c fnet_fec_multicast_leave
+2000c204 g     O .data	0000000b helloFromMachine
+2000b99c g     O .data	00000004 IntervalTimer::nvic_priorites
+0001cee4 g     F .text.itcm	00000022 String::indexOf(char, unsigned int) const
+00023300 g     F .text.itcm	000000dc strlen
+00014670 g     F .text.itcm	0000000c fnet_service_mutex_lock
+60007d68 g     F .text.code	00000100 mbedtls_cipher_finish
+00022010 g     F .text.itcm	00000006 __locale_ctype_ptr_l
+2000b3d8 g     O .data	00000060 Serial7
+00016d9c g     F .text.itcm	000000e4 _fnet_netbuf_pullup
+6000eeb0 g     F .text.code	000000ec mbedtls_md_hmac_starts
+00009934 g     F .text.itcm	0000004c disableKeyaSteer()
+0001b1b4 g     F .text.itcm	0000001c _fnet_timer_init
+20000794 g     O .data	00000070 vtable for EthernetClient
+2001b8fc g     O .bss	00000004 gpsSpeed
+000182a0 g     F .text.itcm	000000d8 fnet_socket_recvfrom
+00017308 g     F .text.itcm	00000018 fnet_netif_get_default
+00011410  w    F .text.itcm	0000000c IntervalTimer::~IntervalTimer()
+200201a4 g     O .bss	00000001 prevGuidanceStatus
+6001eb6c g     F .text.code	00000030 mbedtls_ssl_optimize_checksum
+00029efc g     F .text.itcm	00000510 __gethex
+6003049c g     O .text.progmem	00000016 usb_string_product_name_default
+200106d4 g     O .bss	00000005 HDOP
+00002d3c  w    F .text.itcm	0000010c UdpHexStream::read()
+00026eb8 g     F .text.itcm	00000018 vdprintf
+200106dc g     O .bss	00000040 ImuData
+60007a54 g     F .text.code	0000008c mbedtls_cipher_set_padding_mode
+2001fbb4 g     O .bss	00000004 lastCANInputPoll
+600128e0 g     F .text.code	0000001a mbedtls_rsa_init
+0002bb30 g     F .text.itcm	00000014 __sprint_r
+60013cfc g     F .text.code	00000044 mbedtls_rsa_pkcs1_sign
+200201c1 g     O .bss	00000001 vgIsOpen
+00022e8c g     F .text.itcm	000000ce strchr
+600108d8 g     F .text.code	00000030 mbedtls_pk_setup
+200201c3 g     O .bss	00000001 watchdogKeya
+2001fec8 g     O .bss	0000000a speedKnots
+2000c030 g     O .data	00000024 fnet_icmp4_prot_if
+60023144  w    F .text.code	00000002 startup_middle_hook
+6000a100 g     F .text.code	00000064 mbedtls_dhm_self_test
+0000dac4  w    F .text.itcm	00000036 FlexCAN_T4<(CAN_DEV_TABLE)1075658752, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::mbCallbacks(FLEXCAN_MAILBOX const&, CAN_message_t const&)
+6002314c g     F .text.code	000000e4 configure_cache
+000140dc g     F .text.itcm	00000010 fnet_dhcp_cln_set_response_timeout
+2000c2bd g     O .data	00000001 Brand
+0001d970 g     F .text.itcm	0000001e eeprom_write_block
+00012008 g     F .text.itcm	00000040 EthernetServer::operator bool()
+00012610 g     F .text.itcm	0000000c EthernetUDP::endPacket()
+00014cbc g     F .text.itcm	0000003c _fnet_arp_lookup
+2000b498 g     O .data	00000004 SerialGPS
+2001b0f0 g     O .bss	00000004 _fnet_timer_api
+2001aa44 g     O .bss	00000004 EthernetClass::socket_size
+2000bf60 g     O .data	00000004 currentTime
+00016524 g     F .text.itcm	00000006 _fnet_ip4_maximum_packet
+000170dc g     F .text.itcm	0000000c _fnet_mem_release
+00018f1c g     F .text.itcm	00000018 fnet_strlen
+600108ac g     F .text.code	0000000a mbedtls_pk_init
+00000000  w      *UND*	00000000 _Jv_RegisterClasses
+200201b2 g     O .bss	00000001 tram
+6002115c g     F .text.code	00000040 mbedtls_x509_get_sig
+6000454c g     F .text.code	00000090 mbedtls_mpi_sub_abs
+600054bc g     F .text.code	00000044 mbedtls_mpi_fill_random
+00014794 g     F .text.itcm	00000148 fnet_tls_init
+20020194 g     O .bss	00000001 isLower
+0001bf3c g     F .text.itcm	000002c4 HardwareSerial::begin(unsigned long, unsigned short)
+200201bd g     O .bss	00000001 vgActive
+00026ed0 g     F .text.itcm	00001678 _vfprintf_r
+60020498 g     F .text.code	000003b4 mbedtls_ssl_parse_certificate
+6000d928 g     F .text.code	000000e0 mbedtls_entropy_func
+60023968 g       .text.code	00000000 __preinit_array_start
+0001ec64 g     F .text.itcm	00000024 usb_receive
+6002add0 g     O .text.progmem	00000004 mbedtls_test_srv_crt_ec_len
+00003c84 g     F .text.itcm	0000015c recalculateIntervals()
+6000ed68 g     F .text.code	00000018 mbedtls_md_info_from_type
+00015d30 g     F .text.itcm	00000012 _fnet_ip4_multicast_leave_entry
+00005ac0 g     F .text.itcm	000000a0 TM171detectOnPort(HardwareSerial*, unsigned long)
+20020187 g     O .bss	00000001 dataLength
+6002e2d0 g     O .text.progmem	00000030 mbedtls_ecdsa_info
+2001fc5c g     O .bss	000000a0 nmea0183Buffer
+600035c4 g     F .text.code	00000012 mbedtls_base64_encode
+6001cdac g     F .text.code	00000006 mbedtls_ssl_conf_export_keys_cb
+0001ce20 g     F .text.itcm	0000001e String::append(char)
+6001ede0 g     F .text.code	00000090 mbedtls_ssl_check_cert_usage
+6000892c g     F .text.code	00000028 mbedtls_des_key_check_weak
+0002a9c8 g     F .text.itcm	0000005a __lo0bits
+6000d8ec g     F .text.code	00000038 mbedtls_entropy_add_source
+2000c2c5 g     O .data	00000001 SEND_GPVTG
+6000ed8c g     F .text.code	00000034 mbedtls_md_free
+20200000 g     O .bss.dma	00000004 EthernetClass::socket_buf_transmit
+00017354 g     F .text.itcm	00000014 fnet_netif_get_ip4_dns
+600281c4 g     O .text.progmem	00000004 mbedtls_test_cli_crt_rsa_len
+00016738 g     F .text.itcm	0000005c fnet_isr_unregister
+0006c000 g       *ABS*	00000000 _flashimagelen
+00021a94 g     F .text.itcm	00000000 .hidden __aeabi_ldivmod
+000071c8 g     F .text.itcm	00000174 isoSetup()
+2001071c g     O .bss	00004268 K_Bus
+60004f90 g     F .text.code	00000128 mbedtls_mpi_write_string
+60014118 g     F .text.code	00000200 mbedtls_rsa_gen_key
+0001e130  w    F .text.itcm	00000002 serialEvent3()
+00021a88 g     F .text.itcm	0000000a __aeabi_atexit
+000117b8 g     F .text.itcm	00000024 EthernetClient::connect(IPAddress, unsigned short, bool)
+60002ea0 g     F .text.code	00000020 mbedtls_asn1_free_named_data
+2001b098  w    O .bss	00000004 FlexCAN_T4<(CAN_DEV_TABLE)1075658752, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::flexcan_interrupt()::last_esr1
+00000000  w      *UND*	00000000 __register_frame_info
+0001f564 g     F .text.itcm	00000030 rtc_get
+6000c298 g     F .text.code	0000003c mbedtls_ecp_check_privkey
+6002dbf0 g     O .text.progmem	00000030 mbedtls_sha384_info
+00011e6c g     F .text.itcm	00000184 EthernetClient::available()
+60007ae0 g     F .text.code	00000044 mbedtls_cipher_set_iv
+00012534 g     F .text.itcm	00000020 EthernetUDP::stop()
+60010b64 g     F .text.code	00000044 mbedtls_pk_check_pair
+70000000 g       .bss.extram	00000000 _extram_start
+0001bd68 g     F .text.itcm	00000004 pendablesrvreq_isr
+6001d1d0 g     F .text.code	0000000e mbedtls_ssl_conf_session_tickets
+6001d13c g     F .text.code	0000000e mbedtls_ssl_conf_fallback
+00011364 g     F .text.itcm	00000098 DNSClient::getHostByName(char const*, IPAddress&, unsigned short)
+00012d74 g     F .text.itcm	00000078 EthernetClass::socketStartUDP(unsigned char, unsigned char*, unsigned short)
+000011cc  w    F .text.itcm	00000004 Print::availableForWrite()
+2000b9a4 g     O .data	0000016c __global_locale
+00015a88 g     F .text.itcm	0000003a _fnet_ip_getsockopt
+60009514 g     F .text.code	0000003e mbedtls_des_setkey_dec
+6001d374 g     F .text.code	00000034 mbedtls_ssl_handshake_step
+6000f13c g     F .text.code	000007dc mbedtls_internal_md5_process
+0001870c g     F .text.itcm	00000030 _fnet_socket_release
+600088e4 g     F .text.code	0000001c mbedtls_des_key_set_parity
+6000312c g     F .text.code	00000064 mbedtls_asn1_write_algorithm_identifier
+00006854 g     F .text.itcm	000001ac GGA_Handler()
+0001c510 g     F .text.itcm	0000000c IRQHandler_Serial7
+0001f164 g     F .text.itcm	000000ec usb_serial_read
+6002e360 g     O .text.progmem	00000030 mbedtls_rsa_info
+0001c760 g     F .text.itcm	0000007e Print::printNumber(unsigned long, unsigned char, unsigned char)
+00017524 g     F .text.itcm	0000000c _fnet_netif_leave_ip4_multicast
+20018df8 g     O .bss	00000200 SerialImutxbuffer
+00003540 g     F .text.itcm	00000340 isoTractorHtml(Print&)
+0001eba4 g     F .text.itcm	00000068 usb_config_tx
+0001e300  w    F .text.itcm	00000006 _close
+60028d94 g     O .text.progmem	000004ad mbedtls_test_srv_crt_rsa
+2000b314 g     O .data	00000004 GPVTG_FREQUENCY_HZ
+6000fb10 g     F .text.code	00000004 mbedtls_md5
+0002203c g     F .text.itcm	00000010 free
+60018c88 g     F .text.code	0000002c mbedtls_ssl_ciphersuite_from_id
+0002a870 g     F .text.itcm	00000080 __multadd
+6001d5d8 g     F .text.code	00000008 mbedtls_ssl_session_init
+0002a85c g     F .text.itcm	00000012 _Bfree
+00003fc8 g     F .text.itcm	0000015c applyRollPitchCorrection(double&, double&)
+200201c4 g     O .bss	00000001 workCAN
+2000c2a4  w    O .data	00000016 usb_string_serial_number
+00011848 g     F .text.itcm	000000a4 EthernetClient::connect(char const*, unsigned short)
+600163d8 g     F .text.code	00000090 mbedtls_sha256_starts_ret
+000016e8  w    F .text.itcm	00000004 FlexCAN_T4<(CAN_DEV_TABLE)1075675136, (FLEXCAN_RXQUEUE_TABLE)256, (FLEXCAN_TXQUEUE_TABLE)256>::isFD()
+
+

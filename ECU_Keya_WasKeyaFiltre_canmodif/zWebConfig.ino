@@ -159,6 +159,8 @@ static void handlePost(const String& body)
   }
 }
 
+isoTractorWebPost(body);
+
   Serial.print("[WEB] Sauv. useBno="); Serial.print(azParams.useBno);
   Serial.print(" useGps=");            Serial.print(azParams.useGps);
   Serial.print(" beta=");              Serial.println(azParams.beta, 3);
@@ -462,6 +464,8 @@ static void sendPage(EthernetClient& c)
     "Si l'angle AOG est trop grand : augmenter. Trop petit : diminuer. "
     "Formule : (tours_moteur x 65535) / angle_total_deg.");
 
+isoTractorHtml(c);
+
   // ================================================================
   // SECTION 5 : FILTRES EMA BNO
   // ================================================================
@@ -567,7 +571,11 @@ void webConfigLoop()
   bool     headersDone = false;
   String   line        = "";
 
+<<<<<<< Updated upstream
   while (client.connected() && (millis() - t < 200))
+=======
+   while (client.connected() && (millis() - t < 100))
+>>>>>>> Stashed changes
   {
     if (!client.available()) continue;
     char ch = client.read();
@@ -599,9 +607,16 @@ void webConfigLoop()
     }
   }
 
-  if (isPost && body.length() > 0) {
+  if (requestLine.length() == 0) { client.stop(); return; }   // connexion vide
+
+  if (requestLine.startsWith("GET /tractor")) {
+    sendOK(client, "application/json");
+    isoTractorJson(client);
+  } else if (isPost && body.length() > 0) {
     handlePost(body);
     sendRedirect(client);
+  } else if (requestLine.startsWith("GET /favicon")) {
+    sendOK(client, "text/plain");
   } else {
     sendPage(client);
   }

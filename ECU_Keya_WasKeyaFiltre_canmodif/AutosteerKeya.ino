@@ -346,6 +346,7 @@ void autosteerLoop()
 
 		//read all the switches
 		workSwitch = digitalRead(WORKSW_PIN);  // read work switch
+    workSwitch = isoTractorWorkSwitch(workSwitch);
     if (workCAN == 1) workSwitch = 0;         // If CAN workswitch is on, set workSwitch ON
 
 		if (steerConfig.SteerSwitch == 1)         //steer switch on - off

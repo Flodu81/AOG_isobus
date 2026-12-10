@@ -332,6 +332,7 @@ void pollCANMessages()
 #if (SC_OUTPUT_MODE == SC_CAN)
     CAN_message_t rx;
     while (Sc_Bus.read(rx))
+    isoOnFrame(rx);
     {
         if (rx.id == SC_CAN_ID_READ_INPUTS)
         {

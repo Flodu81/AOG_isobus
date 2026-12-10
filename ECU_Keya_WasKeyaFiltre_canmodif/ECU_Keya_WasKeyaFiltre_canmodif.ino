@@ -158,8 +158,8 @@ FlexCAN_T4<CAN2, RX_SIZE_256, TX_SIZE_256> K_Bus;    //Tractor / Control Bus
 FlexCAN_T4<CAN3, RX_SIZE_256, TX_SIZE_256> isoCan;  //ISO Bus 
 FlexCAN_T4<CAN1, RX_SIZE_256, TX_SIZE_256> Keya_Bus;
 
-#define ISO_CAN_BASE CAN3    //Numero Can isoCan pour isobus
-#define ISO_CAN_BUS_NUM 3    //Numero Can isoCan pour isobus
+#define ISO_CAN_BASE CAN3   //Numero Can isoCan pour isobus
+#define ISO_CAN_BUS_NUM 3   //Numero Can isoCan pour isobus
 
 auto& Sc_Bus = isoCan; // Choix de l'affectation du CAN pour le section control
 
@@ -231,7 +231,12 @@ void setup()
   Serial.println("\r\nStarting Ethernet...");
   EthernetStart();
 
+<<<<<<< Updated upstream
   isoSetup(); 
+=======
+  isoSetup(); //Isobus udp
+  isoTractorSetup();
+>>>>>>> Stashed changes
 
   Serial.println("\r\nStarting IMU...");
   //test if CMPS working
